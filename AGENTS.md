@@ -9,7 +9,7 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 Current state (December 2026):
 
 - 23 fields, 440 specialties (the taxonomy is intentionally larger than current coverage).
-- 199 resources.
+- 200 resources.
 - 25 resource types.
 - 13 filters.
 - 249 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.

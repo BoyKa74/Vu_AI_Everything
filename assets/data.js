@@ -13206,6 +13206,59 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-199"
+    },
+    {
+      "name": "100x Engineer Skill",
+      "desc": "Skill cho coding agent biến prompt thành code production-ready: chia khối, kiểm chứng hình thức, review bằng model thứ hai và báo cáo test.",
+      "descEn": "A coding-agent skill that turns prompts into formally verified, production-ready code, with a second-model review and a ship report.",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "owner": "DeadInternetStudios",
+      "repo": "100x-engineer-skill",
+      "categories": [
+        "developer-ai-engineer",
+        "developer-full-stack-developer",
+        "developer-code-reviewer",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "ai-skill",
+        "plugin"
+      ],
+      "tags": [
+        "skill",
+        "coding",
+        "formal-verification",
+        "code-review",
+        "claude-code",
+        "cursor",
+        "codex"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "beta",
+        "updated": "2026-12"
+      },
+      "id": "res-200"
     }
   ]
 };
