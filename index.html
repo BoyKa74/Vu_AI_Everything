@@ -228,6 +228,36 @@
     </div>
   </aside>
 
+  <div id="resource-backdrop" class="modal-backdrop" hidden></div>
+  <section id="resource-modal" class="resource-modal" role="dialog" aria-modal="true" aria-labelledby="resource-title" hidden>
+    <button id="resource-close" class="drawer-close resource-close" type="button" aria-label="Đóng chi tiết" data-i18n-aria="closeDetails">
+      <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+    <div class="resource-head">
+      <span id="resource-icon" class="resource-icon-wrap" aria-hidden="true"></span>
+      <div class="resource-heading">
+        <p id="resource-owner" class="resource-owner"></p>
+        <h2 id="resource-title"></h2>
+      </div>
+    </div>
+    <p id="resource-desc" class="resource-desc"></p>
+    <div id="resource-types" class="resource-types"></div>
+    <div id="resource-cats" class="resource-cats"></div>
+    <div id="resource-stats" class="resource-stats">
+      <div><b id="resource-stars">—</b><span data-i18n="stars">sao</span></div>
+      <div><b id="resource-forks">—</b><span data-i18n="forks">fork</span></div>
+    </div>
+    <div class="resource-usage">
+      <h3 data-i18n="usageTitle">Cách dùng</h3>
+      <p id="resource-usage"></p>
+      <a id="resource-guide" class="resource-guide" href="#" target="_blank" rel="noopener noreferrer"><span data-i18n="readGuide">Đọc hướng dẫn</span><span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="resource-actions">
+      <a id="resource-link" class="btn btn-primary resource-link" href="#" target="_blank" rel="noopener noreferrer"><span id="resource-link-label">Mở nguồn</span><span aria-hidden="true">↗</span></a>
+      <a id="resource-star" class="btn btn-ghost resource-star" href="#" target="_blank" rel="noopener noreferrer"><span data-i18n="starRepo">Tặng sao</span></a>
+    </div>
+  </section>
+
   <noscript>
     <p class="noscript">Trang này cần JavaScript để lọc danh mục. Bật JavaScript rồi tải lại.</p>
   </noscript>

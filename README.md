@@ -24,9 +24,16 @@
 
 </details>
 
+<details>
+<summary>Resource detail preview</summary>
+
+![AI Everything — resource detail](assets/preview-details.png)
+
+</details>
+
 ## What this is
 
-AI Everything is a **static, open catalog** of AI resources across many fields — not a re-host of the resources themselves. Every card opens the original GitHub repo or official source.
+AI Everything is a **static, open catalog** of AI resources across many fields — not a re-host of the resources themselves. Click a card to open its details, then use the source button to visit the original GitHub repo or official page.
 
 The current catalog is **199 resources across 23 fields and 440 specialties**, with **25 resource types** and **13 filters**. Resource coverage is growing: specialties that do not have resources yet are still displayed and marked as being updated, so contributors can see where help is needed.
 
@@ -39,10 +46,11 @@ The current catalog is **199 resources across 23 fields and 440 specialties**, w
 - **Many-to-many by design.** A resource is stored once and can belong to many specialties and fields. For example, a browser-automation tool can appear in Developer → QA, Automation → Browser Automation, and a marketing workflow without duplicating the record.
 - **Bilingual descriptions and UI.** Vietnamese and English descriptions; the interface switches between VI and EN and remembers the choice.
 - **Light and dark themes.** The design keeps its editorial, icon-led character in both themes.
-- **Fast, local search.** Search works without diacritics (`bao mat` finds `bảo mật`) and matches names, descriptions, categories, types and metadata in both languages.
+- **Resource details.** Click any card to open a detail dialog with live GitHub stars/forks (cached), a type-aware “how to use” hint, the guide link, and prominent **Open on GitHub** / **Star repo** buttons.
+- **Fast, local search.** Search works without diacritics (`bao mat` finds `bảo mật`) and matches names, descriptions, categories and resource types in both languages. Metadata is available through the 13 filters.
 - **Shareable filter state.** Filters and search are encoded in the URL hash, for example:
   `#domain=marketing&cat=marketing-seo-specialist&types=ai-tool&pricing=free&q=seo`
-- **Every card links to the source.** No content is copied into this repository; external licenses and trademarks stay with their owners.
+- **Every detail links to the source.** No content is copied into this repository; external licenses and trademarks stay with their owners. Cards open details first; the source is one button away.
 - **No build step.** Vanilla HTML, CSS and JavaScript. GitHub Pages can serve the repository root directly.
 
 ## Quick start

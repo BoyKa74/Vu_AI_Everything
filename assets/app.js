@@ -82,6 +82,36 @@
       switchToLight: "Chuyển sang giao diện sáng",
       switchToDark: "Chuyển sang giao diện tối",
       langSwitch: "Chuyển sang tiếng Anh",
+      closeDetails: "Đóng chi tiết",
+      usageTitle: "Cách dùng",
+      readGuide: "Đọc hướng dẫn",
+      openGithub: "Mở trên GitHub",
+      openWebsite: "Mở trang chủ",
+      website: "Website",
+      usageWebsite: "Mở trang chủ, tạo tài khoản và làm theo hướng dẫn trên trang.",
+      usageSkill: "Mở repo, đọc SKILL.md rồi thêm skill vào agent bạn đang dùng.",
+      usageAgent: "Mở repo, đọc hướng dẫn cài subagent/agent rồi thêm vào agent của bạn.",
+      usageMcp: "Cài server theo README, sau đó thêm cấu hình MCP vào client (Claude Code, Cursor, Codex...).",
+      usageTool: "Mở repo/trang chủ, đọc README và làm theo hướng dẫn cài đặt.",
+      usageSdk: "Cài qua package manager và làm theo quickstart trong README.",
+      usageFramework: "Cài qua package manager và làm theo quickstart trong README.",
+      usageLibrary: "Cài qua package manager và làm theo quickstart trong README.",
+      usageWorkflow: "Chạy theo README (self-host hoặc cloud) rồi kết nối vào công việc của bạn.",
+      usagePlatform: "Tạo tài khoản hoặc self-host theo README; xem quickstart.",
+      usageModel: "Mở model card, kiểm tra license rồi tải/chạy theo hướng dẫn.",
+      usageDataset: "Mở dataset card, kiểm tra license rồi tải theo hướng dẫn.",
+      usageDocs: "Mở nguồn và đọc theo thứ tự; xem phần Getting started.",
+      usageTemplate: "Mở repo, copy mẫu và áp dụng vào agent/dự án của bạn.",
+      usageExtension: "Cài theo README/marketplace rồi bật trong IDE/trình duyệt.",
+      usagePlugin: "Cài theo README/marketplace rồi bật trong công cụ.",
+      usageRule: "Mở repo, copy rule vào cấu hình agent/công cụ.",
+      usagePrompt: "Mở repo, chọn prompt phù hợp và copy vào agent/công cụ.",
+      usageBenchmark: "Xem README để chạy benchmark và đọc kết quả.",
+      usageMemory: "Cài theo README và cấu hình làm memory layer cho agent.",
+      usageHook: "Mở repo, làm theo hướng dẫn cài hook cho agent.",
+      usageCommunity: "Mở repo, xem README và chọn mục phù hợp.",
+      usageApi: "Xem API reference trong README để lấy endpoint và auth.",
+      usageDefault: "Mở nguồn, đọc README và làm theo hướng dẫn.",
       typeMore: "+{n}"
     },
     en: {
@@ -136,6 +166,36 @@
       switchToLight: "Switch to light theme",
       switchToDark: "Switch to dark theme",
       langSwitch: "Switch to Vietnamese",
+      closeDetails: "Close details",
+      usageTitle: "How to use",
+      readGuide: "Read the guide",
+      openGithub: "Open on GitHub",
+      openWebsite: "Open website",
+      website: "Website",
+      usageWebsite: "Open the site, create an account, and follow its onboarding.",
+      usageSkill: "Open the repo, read SKILL.md, then add the skill to your agent.",
+      usageAgent: "Open the repo, follow the install guide, then add the agent/subagent to your setup.",
+      usageMcp: "Install the server from the README, then add the MCP config to your client (Claude Code, Cursor, Codex...).",
+      usageTool: "Open the repo/site, read the README, and follow the installation steps.",
+      usageSdk: "Install with your package manager and follow the quickstart in the README.",
+      usageFramework: "Install with your package manager and follow the quickstart in the README.",
+      usageLibrary: "Install with your package manager and follow the quickstart in the README.",
+      usageWorkflow: "Run it from the README (self-hosted or cloud), then connect it to your workflow.",
+      usagePlatform: "Create an account or self-host from the README; see the quickstart.",
+      usageModel: "Open the model card, check the license, then download and run it as documented.",
+      usageDataset: "Open the dataset card, check the license, then download it as documented.",
+      usageDocs: "Open the source and read it in order; start with Getting started.",
+      usageTemplate: "Open the repo, copy the template, and adapt it to your agent or project.",
+      usageExtension: "Install from the README/marketplace and enable it in your IDE or browser.",
+      usagePlugin: "Install from the README/marketplace and enable it in your tool.",
+      usageRule: "Open the repo, copy the rule into your agent/tool configuration.",
+      usagePrompt: "Open the repo, pick the prompt, and copy it into your agent/tool.",
+      usageBenchmark: "Read the README to run the benchmark and inspect the results.",
+      usageMemory: "Install from the README and configure it as the memory layer for your agent.",
+      usageHook: "Open the repo and follow the install guide for agent hooks.",
+      usageCommunity: "Open the repo, read the README, and pick the entries that fit.",
+      usageApi: "Read the API reference in the README for endpoints and auth.",
+      usageDefault: "Open the source, read the README, and follow the guide.",
       typeMore: "+{n}"
     }
   };
@@ -258,16 +318,6 @@
       var type = TYPE_BY_ID[tid];
       if (type) parts.push(type.name, type.nameVi, type.short);
     });
-    FACETS.forEach(function (facet) {
-      var raw = item.meta[facet.id];
-      var values = Array.isArray(raw) ? raw : [raw];
-      values.forEach(function (value) {
-        if (!value) return;
-        var option = findOption(facet, value);
-        parts.push(value);
-        if (option) parts.push(option.name, option.nameVi);
-      });
-    });
     return normalizeWords(parts.join(" "));
   }
 
@@ -365,6 +415,30 @@
   var ghWrap = ghBtn.parentElement;
   var drawerOpen = false;
   var lastFocus = null;
+  var resourceModal = document.getElementById("resource-modal");
+  var resourceBackdrop = document.getElementById("resource-backdrop");
+  var resourceClose = document.getElementById("resource-close");
+  var resourceIcon = document.getElementById("resource-icon");
+  var resourceTitle = document.getElementById("resource-title");
+  var resourceOwner = document.getElementById("resource-owner");
+  var resourceDesc = document.getElementById("resource-desc");
+  var resourceTypes = document.getElementById("resource-types");
+  var resourceCats = document.getElementById("resource-cats");
+  var resourceStats = document.getElementById("resource-stats");
+  var resourceStars = document.getElementById("resource-stars");
+  var resourceForks = document.getElementById("resource-forks");
+  var resourceUsage = document.getElementById("resource-usage");
+  var resourceGuide = document.getElementById("resource-guide");
+  var resourceLink = document.getElementById("resource-link");
+  var resourceLinkLabel = document.getElementById("resource-link-label");
+  var resourceStar = document.getElementById("resource-star");
+  var resourceOpen = false;
+  var resourceLastFocus = null;
+  var resourceRequestId = 0;
+  var ITEM_BY_ID = {};
+  ITEMS.forEach(function (entry) { ITEM_BY_ID[entry.id] = entry; });
+  var repoStatsCache = {};
+  try { repoStatsCache = JSON.parse(sessionStorage.getItem("aie-resource-stats") || "{}") || {}; } catch (error) {}
 
   var COUNTS = {
     types: {},
@@ -423,7 +497,7 @@
     var typeLabel = primary ? typeShort(primary) : "";
     var color = primary ? primary.color : "neutral";
     return (
-      '<a class="card" href="' + esc(item.url) + '" target="_blank" rel="noopener noreferrer" title="' +
+      '<button class="card" type="button" data-resource="' + esc(item.id) + '" aria-haspopup="dialog" title="' +
       esc(item.owner + "/" + item.repo) + '" style="--i:' + Math.min(item._index, 18) + '">' +
       '<div class="card-top">' + iconHTML(item) +
       '<span class="code">' + String(item._index).padStart(3, "0") + "</span></div>" +
@@ -436,7 +510,7 @@
       '<span class="go" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none">' +
       '<path d="M3 9 9 3M9 3H4.3M9 3v4.7" stroke="currentColor" stroke-width="1.4" ' +
       'stroke-linecap="round" stroke-linejoin="round"/></svg></span>' +
-      "</div></a>"
+      "</div></button>"
     );
   }
 
@@ -804,13 +878,182 @@
     }
   }
 
+  function updateBodyLock() {
+    document.body.classList.toggle("is-locked", drawerOpen || resourceOpen);
+  }
+
+  function githubInfo(item) {
+    var info = { host: "", isGithub: false, repo: null };
+    try {
+      var parsed = new URL(item.url);
+      info.host = parsed.hostname.replace(/^www\./, "");
+      info.isGithub = info.host === "github.com";
+      if (!info.isGithub) return info;
+      var parts = parsed.pathname.split("/").filter(Boolean);
+      if (parts.length < 2) return info;
+      var blocked = { features: 1, marketplace: 1, topics: 1, sponsors: 1, orgs: 1, settings: 1, login: 1, apps: 1, collections: 1, trending: 1 };
+      if (blocked[parts[0].toLowerCase()]) return info;
+      var owner = parts[0];
+      var repo = parts[1].replace(/\.git$/i, "");
+      info.repo = { owner: owner, repo: repo, root: "https://github.com/" + owner + "/" + repo };
+    } catch (error) {}
+    return info;
+  }
+
+  function usageFor(item, info) {
+    if (!info.repo) return t("usageWebsite");
+    var primary = item.types[0];
+    var keys = {
+      "ai-skill": "usageSkill", "ai-agent": "usageAgent", "mcp-server": "usageMcp",
+      "ai-tool": "usageTool", "sdk": "usageSdk", "framework": "usageFramework",
+      "library": "usageLibrary", "workflow": "usageWorkflow", "ai-platform": "usagePlatform",
+      "ai-model": "usageModel", "dataset": "usageDataset", "documentation": "usageDocs",
+      "tutorial": "usageDocs", "course": "usageDocs", "template": "usageTemplate",
+      "extension": "usageExtension", "plugin": "usagePlugin", "ai-rule": "usageRule",
+      "prompt": "usagePrompt", "benchmark": "usageBenchmark", "ai-memory": "usageMemory",
+      "ai-hook": "usageHook", "community": "usageCommunity", "github-repo": "usageCommunity",
+      "api": "usageApi"
+    };
+    return t(keys[primary] || "usageDefault");
+  }
+
+  function fmtNumber(value) {
+    return typeof value === "number" ? value.toLocaleString(lang === "vi" ? "vi-VN" : "en-US") : "—";
+  }
+
+  function setResourceStats(stats) {
+    resourceStars.textContent = stats ? fmtNumber(stats.stars) : "—";
+    resourceForks.textContent = stats ? fmtNumber(stats.forks) : "—";
+  }
+
+  function loadRepoStats(repo, callback) {
+    var key = repo.owner + "/" + repo.repo;
+    var now = Date.now();
+    var cached = repoStatsCache[key];
+    if (cached && now - cached.t < 3600 * 1000) {
+      callback(cached);
+      return;
+    }
+    var apiUrl = "https://api.github.com/repos/" + encodeURIComponent(repo.owner) + "/" + encodeURIComponent(repo.repo);
+    fetch(apiUrl, { headers: { Accept: "application/vnd.github+json" } })
+      .then(function (response) { return response.ok ? response.json() : null; })
+      .then(function (data) {
+        if (!data || typeof data.stargazers_count !== "number") { callback(null); return; }
+        var stats = { t: now, stars: data.stargazers_count, forks: data.forks_count };
+        repoStatsCache[key] = stats;
+        try { sessionStorage.setItem("aie-resource-stats", JSON.stringify(repoStatsCache)); } catch (error) {}
+        callback(stats);
+      })
+      .catch(function () { callback(null); });
+  }
+
+  function renderResource(item) {
+    var info = githubInfo(item);
+    resourceIcon.innerHTML = iconHTML(item);
+    resourceTitle.textContent = item.name;
+    resourceDesc.textContent = itemDesc(item);
+    resourceOwner.textContent = info.repo
+      ? "GitHub · " + info.repo.owner + "/" + info.repo.repo
+      : info.isGithub ? "GitHub" : t("website") + " · " + info.host;
+
+    resourceTypes.innerHTML = item.types.map(function (tid) {
+      var type = TYPE_BY_ID[tid];
+      return '<span class="type" style="--c:var(--' + esc(type.color) + ')"><span class="dot"></span>' +
+        esc(typeName(type)) + "</span>";
+    }).join("");
+
+    var cats = item.categories.slice(0, 4).map(function (cid) { return CATEGORY_BY_ID[cid]; }).filter(Boolean);
+    resourceCats.innerHTML = cats.map(function (category) {
+      return '<span class="resource-cat">' + esc(category.name) + "</span>";
+    }).join("");
+    if (item.categories.length > cats.length) {
+      resourceCats.innerHTML += '<span class="resource-cat">+' + (item.categories.length - cats.length) + "</span>";
+    }
+
+    resourceLink.href = item.url;
+    resourceLinkLabel.textContent = t(info.isGithub ? "openGithub" : "openWebsite");
+    resourceStar.hidden = !info.repo;
+    resourceGuide.hidden = !info.isGithub;
+    resourceGuide.href = info.repo ? info.repo.root + "#readme" : item.url;
+    resourceUsage.textContent = usageFor(item, info);
+    resourceStats.hidden = !info.repo;
+
+    resourceRequestId += 1;
+    var requestId = resourceRequestId;
+    if (info.repo) {
+      var cached = repoStatsCache[info.repo.owner + "/" + info.repo.repo];
+      if (cached && Date.now() - cached.t < 3600 * 1000) {
+        setResourceStats(cached);
+      } else {
+        resourceStars.textContent = "…";
+        resourceForks.textContent = "…";
+        loadRepoStats(info.repo, function (stats) {
+          if (requestId !== resourceRequestId) return;
+          setResourceStats(stats);
+        });
+      }
+      resourceStar.href = info.repo.root;
+    } else {
+      setResourceStats(null);
+    }
+  }
+
+  function openResource(id, trigger) {
+    var item = ITEM_BY_ID[id];
+    if (!item) return;
+    resourceOpen = true;
+    resourceLastFocus = trigger || document.activeElement;
+    renderResource(item);
+    resourceBackdrop.hidden = false;
+    resourceModal.hidden = false;
+    updateBodyLock();
+    window.requestAnimationFrame(function () {
+      resourceBackdrop.classList.add("is-open");
+      resourceModal.classList.add("is-open");
+    });
+    resourceClose.focus({ preventScroll: true });
+  }
+
+  function closeResource() {
+    if (!resourceOpen) return;
+    resourceOpen = false;
+    resourceRequestId += 1;
+    resourceModal.classList.remove("is-open");
+    resourceBackdrop.classList.remove("is-open");
+    updateBodyLock();
+    window.setTimeout(function () {
+      if (!resourceOpen) {
+        resourceModal.hidden = true;
+        resourceBackdrop.hidden = true;
+      }
+    }, 180);
+    if (resourceLastFocus && resourceLastFocus.focus) resourceLastFocus.focus({ preventScroll: true });
+  }
+
+  function trapResourceFocus(event) {
+    if (event.key !== "Tab" || !resourceOpen) return;
+    var focusable = resourceModal.querySelectorAll(
+      'button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])'
+    );
+    if (!focusable.length) return;
+    var first = focusable[0];
+    var last = focusable[focusable.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  }
+
   function openDrawer() {
     if (drawerOpen) return;
     drawerOpen = true;
     lastFocus = document.activeElement;
     filterDrawer.hidden = false;
     filterBackdrop.hidden = false;
-    document.body.classList.add("is-locked");
+    updateBodyLock();
     filterOpen.setAttribute("aria-expanded", "true");
     window.requestAnimationFrame(function () {
       filterDrawer.classList.add("is-open");
@@ -825,7 +1068,7 @@
     filterDrawer.classList.remove("is-open");
     filterBackdrop.classList.remove("is-open");
     filterOpen.setAttribute("aria-expanded", "false");
-    document.body.classList.remove("is-locked");
+    updateBodyLock();
     window.setTimeout(function () {
       if (!drawerOpen) {
         filterDrawer.hidden = true;
@@ -905,6 +1148,16 @@
     render();
     if (lastStats) applyRepoStats(lastStats.stars, lastStats.forks);
   }
+
+  grid.addEventListener("click", function (event) {
+    var card = event.target.closest("[data-resource]");
+    if (!card) return;
+    openResource(card.getAttribute("data-resource"), card);
+  });
+
+  resourceClose.addEventListener("click", closeResource);
+  resourceBackdrop.addEventListener("click", closeResource);
+  resourceModal.addEventListener("keydown", trapResourceFocus);
 
   domainList.addEventListener("click", function (event) {
     var button = event.target.closest("[data-domain]");
@@ -1033,6 +1286,10 @@
 
   document.addEventListener("keydown", function (event) {
     if (event.key === "Escape") {
+      if (resourceOpen) {
+        closeResource();
+        return;
+      }
       if (drawerOpen) {
         closeDrawer();
         return;
@@ -1055,7 +1312,7 @@
     }
     var target = event.target;
     var typing = target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA" || target.isContentEditable);
-    if (event.key === "/" && !typing && !drawerOpen && !event.metaKey && !event.ctrlKey && !event.altKey) {
+    if (event.key === "/" && !typing && !drawerOpen && !resourceOpen && !event.metaKey && !event.ctrlKey && !event.altKey) {
       event.preventDefault();
       searchEl.focus();
     }

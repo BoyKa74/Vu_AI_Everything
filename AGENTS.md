@@ -94,6 +94,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - Language: all UI strings live in the `I18N` object in `app.js`; dynamic labels use the data's `nameVi` fields. Add both VI and EN strings.
 - Type colors map to CSS variables (`--amber`, `--green`, `--violet`, `--blue`, `--coral`, `--yellow`, `--teal`, `--cyan`, `--neutral`, `--orange`).
 - Cards use the GitHub owner avatar by default; `icon` can be a brand slug, letter tile or image. Keep the white/paper icon tile and the orange accent.
+- Cards are buttons (`data-resource`) that open the resource detail dialog, not direct links. The dialog shows GitHub stars/forks (cached per repo), types/categories, a type-aware usage hint, the README/guide link, and **Open on GitHub** / **Star repo** actions. The header GitHub popover belongs to the catalog repo, not individual resources.
 - Favor deep links and shareable filter state (`#domain=...&cat=...&types=...&q=...`).
 - The header GitHub popover fetches `https://api.github.com/repos/BoyKa74/Vu_AI_Everything` for stars/forks; failures are non-fatal.
 - Keep the catalogue's text warm and specific. Avoid generic AI-marketing language.
@@ -112,6 +113,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-01 — first build.** Built the initial developer-focused catalog (13 roles, 110 resources), dark editorial design, filters, bilingual-ready shell.
 - **2026-12-01 — expansion.** Rebuilt the taxonomy to 23 fields / 440 specialties; added 25 resource types and 13 filters; moved to many-to-many categories; expanded Developer to 21 specialties including SEO/GEO; added resources for developer infrastructure, SEO/marketing, content, social, video, image, design, audio, 3D, automation, data, education, research, finance, documents, cybersecurity, e-commerce, business, legal, health, architecture, productivity, translation, AI models/platforms and proprietary tools.
 - **2026-12-01 — experience.** Added VI/EN descriptions and UI, light/dark themes, domain rail, filter drawer, deep-link state, GitHub star popover with stars/forks/usage, README, contributor updater, validator + CI, CODEOWNERS, PR template, `llms.txt`, Schema.org data and this memory file.
+- **2026-12-01 — resource detail dialog.** Cards now open a dialog instead of navigating: stars/forks from the resource's GitHub repo (sessionStorage cache, 1 hour), type/category context, a type-aware “how to use” hint, a README/guide link, and Open on GitHub / Star repo actions. The header GitHub popover remains the catalog repo's star CTA.
 - **Open owner action.** Branch protection is documented but must be enabled in GitHub by the owner. The repository is prepared for it; no code change is needed.
 - **Open data work.** 249/440 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 
