@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="vi" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Everything — AI tooling for every field</title>
+  <meta name="description" content="A living catalog of 199 AI skills, agents, MCP servers, tools and resources across 23 fields. Explore 25 resource types and 13 filters with Vietnamese/English descriptions.">
+  <meta name="author" content="BoyKa74">
+  <link rel="canonical" href="https://boyka74.github.io/Vu_AI_Everything/">
+  <meta name="theme-color" content="#09090b">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="AI Everything — AI tooling for every field">
+  <meta property="og:description" content="A living catalog of 199 AI resources across 23 fields, with 25 resource types and 13 filters.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://boyka74.github.io/Vu_AI_Everything/">
+  <meta property="og:image" content="https://boyka74.github.io/Vu_AI_Everything/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="AI Everything catalog">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="vi_VN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI Everything — AI tooling for every field">
+  <meta name="twitter:description" content="199 AI resources across 23 fields, with 25 resource types and 13 filters.">
+  <meta name="twitter:image" content="https://boyka74.github.io/Vu_AI_Everything/assets/og-image.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "AI Everything",
+      "url": "https://boyka74.github.io/Vu_AI_Everything/",
+      "description": "A living catalog of AI skills, agents, MCP servers, tools and resources across 23 fields.",
+      "inLanguage": ["vi", "en"],
+      "isAccessibleForFree": true,
+      "author": { "@type": "Person", "name": "BoyKa74", "url": "https://github.com/BoyKa74" },
+      "keywords": ["AI tools", "AI skills", "AI agents", "MCP servers", "AI catalog", "developer tools", "SEO for AI"]
+    }
+  </script>
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem("aie-theme");
+        if (theme === "light" || theme === "dark") document.documentElement.dataset.theme = theme;
+      } catch (error) {}
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Bỏ qua điều hướng</a>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="./" aria-label="AI Everything">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5v19M3.5 7.2l17 9.6M20.5 7.2l-17 9.6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        </span>
+        <span class="wordmark">AI Everything</span>
+      </a>
+
+      <div class="head-actions">
+        <button id="lang-toggle" class="icon-btn lang-btn" type="button" aria-label="Switch language" title="Switch language">VI</button>
+        <button id="theme-toggle" class="icon-btn theme-toggle" type="button" aria-label="Toggle light and dark theme" title="Toggle light and dark theme">
+          <svg class="icon sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          <svg class="icon moon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.2 14.2A8.4 8.4 0 0 1 9.8 3.8 8.5 8.5 0 1 0 20.2 14.2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </button>
+
+        <div class="gh-wrap">
+          <button id="gh-btn" class="gh-btn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="gh-popover" title="GitHub">
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.23 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+            <span class="gh-btn-label">GitHub</span>
+            <span id="gh-stars-inline" class="gh-count" hidden>—</span>
+            <svg class="chev" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div id="gh-popover" class="gh-popover" hidden>
+            <p class="gh-pop-kicker">GitHub</p>
+            <p class="gh-pop-title">AI Everything</p>
+            <p class="gh-pop-note" data-i18n="starNote">Nếu thấy hữu ích, tặng repo một ngôi sao nhé. Chúc bạn một ngày tốt lành!</p>
+            <div class="gh-stats">
+              <div><b id="gh-stars">—</b><span data-i18n="stars">sao</span></div>
+              <div><b id="gh-forks">—</b><span data-i18n="forks">fork</span></div>
+            </div>
+            <a class="gh-cta" href="https://github.com/BoyKa74/Vu_AI_Everything" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.7 1.9 3.9 4.3.6-3.1 3 .8 4.3L8 11.5l-3.9 2 .8-4.3-3.1-3 4.3-.6L8 1.7Z"/></svg>
+              <span data-i18n="starRepo">Star repo</span>
+            </a>
+            <div class="gh-pop-links">
+              <a href="https://github.com/BoyKa74/Vu_AI_Everything/fork" target="_blank" rel="noopener noreferrer"><span data-i18n="forkRepo">Fork repo</span><span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/BoyKa74/Vu_AI_Everything/blob/main/README.md" target="_blank" rel="noopener noreferrer"><span data-i18n="usage">Hướng dẫn dùng</span><span aria-hidden="true">↗</span></a>
+              <a href="https://github.com/BoyKa74/Vu_AI_Everything/issues" target="_blank" rel="noopener noreferrer"><span data-i18n="contribute">Góp ý / đóng góp</span><span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero wrap" aria-labelledby="hero-title">
+    <p class="eyebrow"><span class="asterisk">*</span> <span data-i18n="heroEyebrow">Catalog cho mọi lĩnh vực</span></p>
+    <h1 id="hero-title" data-i18n-html="heroTitle">Mọi skill AI.<br>Một chỗ.</h1>
+    <p class="lede" data-i18n="heroLede">Đồ nghề AI cho 23 lĩnh vực: developer, content, marketing, video, thiết kế, dữ liệu và hơn thế. Tổng hợp từ GitHub và nguồn chính thức, mở thẳng về nguồn gốc.</p>
+    <p class="meta">
+      <span><b id="stat-domains">23</b> <span data-i18n="fieldsShort">lĩnh vực</span></span>
+      <i aria-hidden="true">/</i>
+      <span><b id="stat-categories">440</b> <span data-i18n="specialtiesShort">chuyên môn</span></span>
+      <i aria-hidden="true">/</i>
+      <span><b id="stat-resources">199</b> <span data-i18n="items">mục</span></span>
+      <i class="meta-updated" aria-hidden="true">/</i>
+      <span class="meta-updated" data-i18n="updatedLabel">cập nhật 12.2026</span>
+    </p>
+  </section>
+
+  <section class="domains wrap" aria-labelledby="domains-title">
+    <div class="domains-head">
+      <span class="domains-label" id="domains-title" data-i18n="fields">Lĩnh vực</span>
+      <span class="domains-total" id="domain-total">23</span>
+    </div>
+    <div id="domain-list" class="domain-list" role="group" aria-label="Lọc theo lĩnh vực" data-i18n-group="domainsAria"></div>
+  </section>
+
+  <main id="main" class="wrap layout">
+    <aside class="rail" aria-label="Bộ lọc chuyên môn" data-i18n-group="railAria">
+      <div class="rail-head">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 7 4 12l5 5M15 7l5 5-5 5M17.5 4l-3 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <div class="rail-heading">
+          <span id="rail-domain">Developer</span>
+          <span class="rail-sub" id="rail-sub">21 chuyên môn</span>
+        </div>
+      </div>
+      <div id="category-list" class="role-list" role="group" aria-label="Lọc theo chuyên môn" data-i18n-group="categoriesAria"></div>
+      <p class="rail-note" data-i18n="railNote">Mỗi thẻ mở nguồn gốc. Dùng Bộ lọc để lọc 25 loại tài nguyên và 13 thuộc tính.</p>
+    </aside>
+
+    <section class="catalog" aria-labelledby="catalog-title">
+      <div class="toolbar">
+        <div class="toolbar-info">
+          <h2 id="catalog-title" class="catalog-title">Developer</h2>
+          <p class="result-line">
+            <span id="result-count" aria-live="polite">—</span>
+            <button id="reset" class="reset" type="button" hidden data-i18n="clearFilters">Xoá lọc</button>
+          </p>
+        </div>
+        <div class="toolbar-actions">
+          <div class="search">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6" stroke="currentColor" stroke-width="1.7"/><path d="m15.2 15.2 4.3 4.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <label class="sr-only" for="search" data-i18n="searchLabel">Tìm skill, tool, MCP</label>
+            <input id="search" type="search" placeholder="Tìm skill, tool, MCP…" autocomplete="off" spellcheck="false" data-i18n-placeholder="searchPlaceholder">
+            <button id="search-clear" class="search-clear" type="button" aria-label="Xoá tìm kiếm" data-i18n-aria="clearSearch" hidden>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </button>
+            <kbd aria-hidden="true">/</kbd>
+          </div>
+          <button id="filter-open" class="filter-open" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="filter-drawer">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8M14 4v6M8 14v6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <span data-i18n="filters">Bộ lọc</span>
+            <span id="filter-count" class="filter-count" hidden>0</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="active-filters" class="active-filters" hidden>
+        <span class="active-label" data-i18n="activeFilters">Đang lọc</span>
+      </div>
+
+      <div id="grid" class="grid"></div>
+
+      <div id="empty" class="empty" hidden>
+        <span class="empty-mark" aria-hidden="true">*</span>
+        <h3 id="empty-title">Không tìm thấy mục nào</h3>
+        <p id="empty-desc">Thử từ khoá khác, hoặc bỏ bộ lọc để xem toàn bộ danh mục.</p>
+        <div class="empty-actions">
+          <button class="btn" id="empty-primary" type="button">Xoá bộ lọc</button>
+          <button class="btn btn-ghost" id="empty-secondary" type="button" hidden>Xem tất cả chuyên môn</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot wrap">
+    <div class="foot-left">
+      <span class="mark mark-small" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2.5v19M3.5 7.2l17 9.6M20.5 7.2l-17 9.6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+      </span>
+      <div>
+        <p data-i18n="footerNote">Tổng hợp và liên kết tới nguồn gốc. Nội dung, license và nhãn hiệu thuộc về tác giả tương ứng.</p>
+        <p class="foot-star">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="m8 1.7 1.9 3.9 4.3.6-3.1 3 .8 4.3L8 11.5l-3.9 2 .8-4.3-3.1-3 4.3-.6L8 1.7Z"/></svg>
+          <span data-i18n="footerStar">Nếu thấy hữu ích, tặng repo một ngôi sao. Chúc bạn một ngày tốt lành.</span>
+          <a href="https://github.com/BoyKa74/Vu_AI_Everything" target="_blank" rel="noopener noreferrer">Star ↗</a>
+        </p>
+      </div>
+    </div>
+    <div class="foot-right">
+      <a href="https://github.com/BoyKa74/Vu_AI_Everything" target="_blank" rel="noopener noreferrer">BoyKa74 / Vu_AI_Everything</a>
+      <span aria-hidden="true">·</span>
+      <span>12.2026</span>
+    </div>
+  </footer>
+
+  <div id="filter-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="filter-drawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="filter-title" hidden>
+    <div class="drawer-head">
+      <div>
+        <p class="drawer-kicker" data-i18n="drawerKicker">25 loại tài nguyên · 13 thuộc tính</p>
+        <h2 id="filter-title" data-i18n="filters">Bộ lọc</h2>
+      </div>
+      <button id="filter-close" class="drawer-close" type="button" aria-label="Đóng bộ lọc" data-i18n-aria="closeFilters">
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="drawer-body">
+      <section class="filter-section">
+        <h3 data-i18n="resourceTypes">Loại tài nguyên</h3>
+        <div id="type-chips" class="type-chips"></div>
+      </section>
+      <section class="filter-section">
+        <h3 data-i18n="properties">Thuộc tính</h3>
+        <div id="facet-list" class="facet-list"></div>
+      </section>
+    </div>
+    <div class="drawer-foot">
+      <button id="facet-reset" class="btn btn-ghost" type="button" data-i18n="clearAll">Bỏ chọn tất cả</button>
+      <button id="filter-done" class="btn btn-primary" type="button" data-i18n="done">Xong</button>
+    </div>
+  </aside>
+
+  <noscript>
+    <p class="noscript">Trang này cần JavaScript để lọc danh mục. Bật JavaScript rồi tải lại.</p>
+  </noscript>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+# AGENTS.md — project memory
+
+This is the durable context for AI coding agents working on **AI Everything** (`BoyKa74/Vu_AI_Everything`). Read this before changing the project, and append to the memory log when a structural decision is made.
+
+## What this project is
+
+AI Everything is a **static, open catalog of AI resources** for 23 fields. It is not a re-host: each card links to the original GitHub repo or official source. The site is vanilla HTML/CSS/JS with no build step and is designed for GitHub Pages.
+
+Current state (December 2026):
+
+- 23 fields, 440 specialties (the taxonomy is intentionally larger than current coverage).
+- 199 resources.
+- 25 resource types.
+- 13 filters.
+- 249 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
+- Data lives in `assets/data.js`; the UI is `index.html` + `assets/styles.css` + `assets/app.js`.
+
+## What the owner asked for (keep these decisions)
+
+- Keep the existing editorial, dark, icon-led visual language. Do not replace it with a generic template or a frontend framework.
+- Expand beyond the original developer catalog into all 23 fields and the listed specialties.
+- Add the Developer roles beyond the original 13, including the SEO/GEO role, plus a dedicated SEO-for-AI resource set.
+- Support **many-to-many** between resources and categories: one resource record, multiple specialties/fields, no duplicate records.
+- Show **25 resource types** and **13 filters**, even when some values have zero items.
+- Add **English descriptions** alongside Vietnamese and a **VI/EN language toggle**.
+- Add **light/dark themes**.
+- Make the GitHub area a friendly **star CTA**: header popover with stars, forks, star/fork links, usage guide, and a warm “have a wonderful day” message.
+- The repo is public, but contributions must go through a PR and maintainer approval; main should be protected against destructive pushes.
+- The README should explain fork/usage/contribution and show **clickable contributor avatars** linked to GitHub profiles.
+- Keep an AI-readable memory of the project and its long conversation context (this file, plus `CLAUDE.md`).
+- Add SEO-for-AI signals: `llms.txt`, Schema.org JSON-LD, explicit metadata.
+
+## File map
+
+| Path | Purpose |
+|---|---|
+| `index.html` | Static shell, header/hero/domain rail/catalog/filter drawer, metadata, JSON-LD |
+| `assets/styles.css` | Design system, components, light/dark themes, responsive rules |
+| `assets/app.js` | Rendering, filtering, URL state, i18n, theme, GitHub popover, drawer |
+| `assets/data.js` | Canonical taxonomy and resources (`window.CATALOG = {...}`) |
+| `assets/preview-dark.png` / `preview-light.png` | README previews |
+| `assets/og-image.png` | Social preview |
+| `scripts/validate_catalog.py` | Data validator used locally and in CI |
+| `scripts/update_contributors.py` | Updates the README contributor avatar block |
+| `.github/workflows/validate.yml` | CI validation on PRs and main |
+| `.github/CODEOWNERS` | Routes reviews to the maintainer |
+| `.github/PULL_REQUEST_TEMPLATE.md` | Contribution checklist |
+| `llms.txt` | AI crawler map of the project |
+| `robots.txt` / `sitemap.xml` | Crawling signals |
+| `README.md` | Bilingual project guide |
+
+## Data model and rules
+
+`assets/data.js` is the single source of truth. It contains:
+
+- `domains`: 23 objects with `id`, `name`, `code`, `keywords`, `categories`.
+- `categories`: under each domain, with `id`, `name`, `code`, `keywords`.
+- `types`: 25 objects with `id`, `name`, `nameVi`, `short`, `color`.
+- `facets`: 13 objects with `id`, `name`, `nameVi`, `options`.
+- `items`: resources with:
+  - `id`, `name`, `desc` (VI), `descEn` (EN), `url`, `owner`, `repo`;
+  - `categories` (array, many-to-many);
+  - `types` (array; the first is the card's primary type);
+  - `tags` (array);
+  - `meta` (all 13 keys, exactly matching the facet IDs);
+  - optional `icon`.
+
+Meta rules:
+
+- `pricing`, `license`, `provider`, `popularity`, `verification`, `security`, `difficulty`, `status`, `updated` are single strings.
+- `platforms`, `deployment`, `ai`, `languages` are arrays (a resource may support several values).
+- Values must be IDs from the matching facet options. Do not invent new values without editing the facet and validator.
+- Every item needs both Vietnamese and English descriptions.
+- The URL must be an absolute `https://` URL; names and URLs must be unique.
+- Prefer `official` when the source owner is the vendor/project home; `community` otherwise.
+- Use `unaudited` unless there is a concrete audit to cite.
+- `types[0]` decides the card badge; additional types are still filterable.
+
+Never duplicate an item to place it in multiple fields. Add another category ID to the existing item instead.
+
+## Add or change a resource
+
+1. Open `assets/data.js` and find the right `domains → categories` IDs.
+2. Add one item to `items` with both descriptions, a source URL, categories, types and all 13 meta keys.
+3. Run `python3 scripts/validate_catalog.py`.
+4. Open a PR using the template.
+
+The validator checks required fields, unique names/URLs, category/type IDs, facet values, icon shapes, and taxonomy consistency. It also warns about empty specialties and unused types.
+
+## UI conventions
+
+- No frameworks, no build step. Keep it runnable with `python3 -m http.server`.
+- Theme: default dark; `data-theme` on `<html>` drives the light overrides. Use the CSS variables; do not hard-code theme colors in new components.
+- Language: all UI strings live in the `I18N` object in `app.js`; dynamic labels use the data's `nameVi` fields. Add both VI and EN strings.
+- Type colors map to CSS variables (`--amber`, `--green`, `--violet`, `--blue`, `--coral`, `--yellow`, `--teal`, `--cyan`, `--neutral`, `--orange`).
+- Cards use the GitHub owner avatar by default; `icon` can be a brand slug, letter tile or image. Keep the white/paper icon tile and the orange accent.
+- Favor deep links and shareable filter state (`#domain=...&cat=...&types=...&q=...`).
+- The header GitHub popover fetches `https://api.github.com/repos/BoyKa74/Vu_AI_Everything` for stars/forks; failures are non-fatal.
+- Keep the catalogue's text warm and specific. Avoid generic AI-marketing language.
+
+## Contribution and security rules
+
+- Public repo; contributors must fork and open a PR. Do not push to `main` from a contribution.
+- The maintainer must enable branch protection (Settings → Branches / Rulesets): require a PR, 1 approval, Code Owners review, the **Validate catalog** status check, block force pushes and restrict deletions.
+- `CODEOWNERS` routes every review to the maintainer.
+- The CI validator must pass. Do not bypass it.
+- Do not add secrets, credentials, trackers or copied third-party content.
+- The contributor avatar block is updated by running `scripts/update_contributors.py`; the maintainer reviews and commits the README change. There is deliberately no auto-push workflow, because main is protected.
+
+## Memory log
+
+- **2026-12-01 — first build.** Built the initial developer-focused catalog (13 roles, 110 resources), dark editorial design, filters, bilingual-ready shell.
+- **2026-12-01 — expansion.** Rebuilt the taxonomy to 23 fields / 440 specialties; added 25 resource types and 13 filters; moved to many-to-many categories; expanded Developer to 21 specialties including SEO/GEO; added resources for developer infrastructure, SEO/marketing, content, social, video, image, design, audio, 3D, automation, data, education, research, finance, documents, cybersecurity, e-commerce, business, legal, health, architecture, productivity, translation, AI models/platforms and proprietary tools.
+- **2026-12-01 — experience.** Added VI/EN descriptions and UI, light/dark themes, domain rail, filter drawer, deep-link state, GitHub star popover with stars/forks/usage, README, contributor updater, validator + CI, CODEOWNERS, PR template, `llms.txt`, Schema.org data and this memory file.
+- **Open owner action.** Branch protection is documented but must be enabled in GitHub by the owner. The repository is prepared for it; no code change is needed.
+- **Open data work.** 249/440 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
+
+## Roadmap
+
+1. Fill the empty specialties with genuinely relevant, verified resources (2–4 per specialty is a good target).
+2. Add more real proprietary/freemium examples if the owner wants the pricing facets to be more diverse.
+3. Optionally add a PAT-driven contributor-update workflow (the current updater is manual by design for branch-protection safety).
+4. Keep the README stats, OG image and meta description in sync when the catalog count changes.
+5. Consider a link-health CI job with conservative rate limits; do not make the build depend on live third-party URLs.
+
+## Guardrails for future agents
+
+- Do not rewrite the visual system, the data model or the vanilla stack without explicit owner approval.
+- Do not delete existing resources to make room for new ones; sort/curate instead.
+- Do not remove the bilingual descriptions, the light theme, the star CTA or the contribution protections.
+- Always run `python3 scripts/validate_catalog.py` after data changes.
+- Check the site in both themes, both languages, and at desktop/tablet/mobile widths.

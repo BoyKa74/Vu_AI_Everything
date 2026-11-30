@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://boyka74.github.io/Vu_AI_Everything/sitemap.xml

@@ -1,0 +1,13211 @@
+window.CATALOG = {
+  "updated": "12.2026",
+  "domains": [
+    {
+      "id": "developer",
+      "name": "Developer",
+      "code": "DEV",
+      "keywords": "Lập trình viên, dev, code, software",
+      "categories": [
+        {
+          "id": "developer-frontend-developer",
+          "name": "Frontend Developer",
+          "code": "DEV-01",
+          "keywords": "Frontend Developer"
+        },
+        {
+          "id": "developer-backend-developer",
+          "name": "Backend Developer",
+          "code": "DEV-02",
+          "keywords": "Backend Developer"
+        },
+        {
+          "id": "developer-full-stack-developer",
+          "name": "Full-Stack Developer",
+          "code": "DEV-03",
+          "keywords": "Full-Stack Developer"
+        },
+        {
+          "id": "developer-mobile-developer",
+          "name": "Mobile Developer",
+          "code": "DEV-04",
+          "keywords": "Mobile Developer"
+        },
+        {
+          "id": "developer-qa-tester",
+          "name": "QA / Tester",
+          "code": "DEV-05",
+          "keywords": "QA / Tester"
+        },
+        {
+          "id": "developer-ui-ux-designer",
+          "name": "UI/UX Designer",
+          "code": "DEV-06",
+          "keywords": "UI/UX Designer"
+        },
+        {
+          "id": "developer-security-engineer",
+          "name": "Security Engineer",
+          "code": "DEV-07",
+          "keywords": "Security Engineer"
+        },
+        {
+          "id": "developer-devops-engineer",
+          "name": "DevOps Engineer",
+          "code": "DEV-08",
+          "keywords": "DevOps Engineer"
+        },
+        {
+          "id": "developer-database-engineer",
+          "name": "Database Engineer",
+          "code": "DEV-09",
+          "keywords": "Database Engineer"
+        },
+        {
+          "id": "developer-software-architect",
+          "name": "Software Architect",
+          "code": "DEV-10",
+          "keywords": "Software Architect"
+        },
+        {
+          "id": "developer-ai-engineer",
+          "name": "AI Engineer",
+          "code": "DEV-11",
+          "keywords": "AI Engineer"
+        },
+        {
+          "id": "developer-game-developer",
+          "name": "Game Developer",
+          "code": "DEV-12",
+          "keywords": "Game Developer"
+        },
+        {
+          "id": "developer-code-reviewer",
+          "name": "Code Reviewer",
+          "code": "DEV-13",
+          "keywords": "Code Reviewer"
+        },
+        {
+          "id": "developer-cloud-engineer",
+          "name": "Cloud Engineer",
+          "code": "DEV-14",
+          "keywords": "Cloud Engineer"
+        },
+        {
+          "id": "developer-api-developer",
+          "name": "API Developer",
+          "code": "DEV-15",
+          "keywords": "API Developer"
+        },
+        {
+          "id": "developer-performance-engineer",
+          "name": "Performance Engineer",
+          "code": "DEV-16",
+          "keywords": "Performance Engineer"
+        },
+        {
+          "id": "developer-site-reliability-engineer-sre",
+          "name": "Site Reliability Engineer (SRE)",
+          "code": "DEV-17",
+          "keywords": "Site Reliability Engineer (SRE)"
+        },
+        {
+          "id": "developer-blockchain-developer",
+          "name": "Blockchain Developer",
+          "code": "DEV-18",
+          "keywords": "Blockchain Developer"
+        },
+        {
+          "id": "developer-embedded-systems-developer",
+          "name": "Embedded Systems Developer",
+          "code": "DEV-19",
+          "keywords": "Embedded Systems Developer"
+        },
+        {
+          "id": "developer-technical-writer",
+          "name": "Technical Writer",
+          "code": "DEV-20",
+          "keywords": "Technical Writer"
+        },
+        {
+          "id": "developer-seo-geo-engineer",
+          "name": "SEO / GEO Engineer",
+          "code": "DEV-21",
+          "keywords": "SEO / GEO Engineer"
+        }
+      ]
+    },
+    {
+      "id": "content",
+      "name": "Content Creation & Writing",
+      "code": "WRITE",
+      "keywords": "Nội dung, viết lách, content, writing, copywriting",
+      "categories": [
+        {
+          "id": "content-content-writer",
+          "name": "Content Writer",
+          "code": "WRITE-01",
+          "keywords": "Content Writer"
+        },
+        {
+          "id": "content-copywriter",
+          "name": "Copywriter",
+          "code": "WRITE-02",
+          "keywords": "Copywriter"
+        },
+        {
+          "id": "content-blog-writer",
+          "name": "Blog Writer",
+          "code": "WRITE-03",
+          "keywords": "Blog Writer"
+        },
+        {
+          "id": "content-article-writer",
+          "name": "Article Writer",
+          "code": "WRITE-04",
+          "keywords": "Article Writer"
+        },
+        {
+          "id": "content-seo-content-writer",
+          "name": "SEO Content Writer",
+          "code": "WRITE-05",
+          "keywords": "SEO Content Writer"
+        },
+        {
+          "id": "content-script-writer",
+          "name": "Script Writer",
+          "code": "WRITE-06",
+          "keywords": "Script Writer"
+        },
+        {
+          "id": "content-creative-writer",
+          "name": "Creative Writer",
+          "code": "WRITE-07",
+          "keywords": "Creative Writer"
+        },
+        {
+          "id": "content-ghostwriter",
+          "name": "Ghostwriter",
+          "code": "WRITE-08",
+          "keywords": "Ghostwriter"
+        },
+        {
+          "id": "content-book-writer",
+          "name": "Book Writer",
+          "code": "WRITE-09",
+          "keywords": "Book Writer"
+        },
+        {
+          "id": "content-email-writer",
+          "name": "Email Writer",
+          "code": "WRITE-10",
+          "keywords": "Email Writer"
+        },
+        {
+          "id": "content-technical-writer",
+          "name": "Technical Writer",
+          "code": "WRITE-11",
+          "keywords": "Technical Writer"
+        },
+        {
+          "id": "content-product-description-writer",
+          "name": "Product Description Writer",
+          "code": "WRITE-12",
+          "keywords": "Product Description Writer"
+        },
+        {
+          "id": "content-storytelling",
+          "name": "Storytelling",
+          "code": "WRITE-13",
+          "keywords": "Storytelling"
+        },
+        {
+          "id": "content-content-research",
+          "name": "Content Research",
+          "code": "WRITE-14",
+          "keywords": "Content Research"
+        },
+        {
+          "id": "content-content-planning",
+          "name": "Content Planning",
+          "code": "WRITE-15",
+          "keywords": "Content Planning"
+        },
+        {
+          "id": "content-content-editing",
+          "name": "Content Editing",
+          "code": "WRITE-16",
+          "keywords": "Content Editing"
+        },
+        {
+          "id": "content-proofreading",
+          "name": "Proofreading",
+          "code": "WRITE-17",
+          "keywords": "Proofreading"
+        },
+        {
+          "id": "content-content-repurposing",
+          "name": "Content Repurposing",
+          "code": "WRITE-18",
+          "keywords": "Content Repurposing"
+        },
+        {
+          "id": "content-ai-content-humanization",
+          "name": "AI Content Humanization",
+          "code": "WRITE-19",
+          "keywords": "AI Content Humanization"
+        },
+        {
+          "id": "content-content-localization",
+          "name": "Content Localization",
+          "code": "WRITE-20",
+          "keywords": "Content Localization"
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "name": "Digital Marketing",
+      "code": "MKT",
+      "keywords": "Tiếp thị, quảng cáo, marketing, SEO, growth",
+      "categories": [
+        {
+          "id": "marketing-seo-specialist",
+          "name": "SEO Specialist",
+          "code": "MKT-01",
+          "keywords": "SEO Specialist"
+        },
+        {
+          "id": "marketing-sem-specialist",
+          "name": "SEM Specialist",
+          "code": "MKT-02",
+          "keywords": "SEM Specialist"
+        },
+        {
+          "id": "marketing-content-marketing",
+          "name": "Content Marketing",
+          "code": "MKT-03",
+          "keywords": "Content Marketing"
+        },
+        {
+          "id": "marketing-affiliate-marketing",
+          "name": "Affiliate Marketing",
+          "code": "MKT-04",
+          "keywords": "Affiliate Marketing"
+        },
+        {
+          "id": "marketing-email-marketing",
+          "name": "Email Marketing",
+          "code": "MKT-05",
+          "keywords": "Email Marketing"
+        },
+        {
+          "id": "marketing-social-media-marketing",
+          "name": "Social Media Marketing",
+          "code": "MKT-06",
+          "keywords": "Social Media Marketing"
+        },
+        {
+          "id": "marketing-influencer-marketing",
+          "name": "Influencer Marketing",
+          "code": "MKT-07",
+          "keywords": "Influencer Marketing"
+        },
+        {
+          "id": "marketing-performance-marketing",
+          "name": "Performance Marketing",
+          "code": "MKT-08",
+          "keywords": "Performance Marketing"
+        },
+        {
+          "id": "marketing-growth-marketing",
+          "name": "Growth Marketing",
+          "code": "MKT-09",
+          "keywords": "Growth Marketing"
+        },
+        {
+          "id": "marketing-brand-marketing",
+          "name": "Brand Marketing",
+          "code": "MKT-10",
+          "keywords": "Brand Marketing"
+        },
+        {
+          "id": "marketing-product-marketing",
+          "name": "Product Marketing",
+          "code": "MKT-11",
+          "keywords": "Product Marketing"
+        },
+        {
+          "id": "marketing-digital-advertising",
+          "name": "Digital Advertising",
+          "code": "MKT-12",
+          "keywords": "Digital Advertising"
+        },
+        {
+          "id": "marketing-google-ads",
+          "name": "Google Ads",
+          "code": "MKT-13",
+          "keywords": "Google Ads"
+        },
+        {
+          "id": "marketing-facebook-ads",
+          "name": "Facebook Ads",
+          "code": "MKT-14",
+          "keywords": "Facebook Ads"
+        },
+        {
+          "id": "marketing-tiktok-ads",
+          "name": "TikTok Ads",
+          "code": "MKT-15",
+          "keywords": "TikTok Ads"
+        },
+        {
+          "id": "marketing-marketing-automation",
+          "name": "Marketing Automation",
+          "code": "MKT-16",
+          "keywords": "Marketing Automation"
+        },
+        {
+          "id": "marketing-market-research",
+          "name": "Market Research",
+          "code": "MKT-17",
+          "keywords": "Market Research"
+        },
+        {
+          "id": "marketing-competitor-analysis",
+          "name": "Competitor Analysis",
+          "code": "MKT-18",
+          "keywords": "Competitor Analysis"
+        },
+        {
+          "id": "marketing-keyword-research",
+          "name": "Keyword Research",
+          "code": "MKT-19",
+          "keywords": "Keyword Research"
+        },
+        {
+          "id": "marketing-conversion-rate-optimization",
+          "name": "Conversion Rate Optimization",
+          "code": "MKT-20",
+          "keywords": "Conversion Rate Optimization"
+        },
+        {
+          "id": "marketing-lead-generation",
+          "name": "Lead Generation",
+          "code": "MKT-21",
+          "keywords": "Lead Generation"
+        },
+        {
+          "id": "marketing-marketing-analytics",
+          "name": "Marketing Analytics",
+          "code": "MKT-22",
+          "keywords": "Marketing Analytics"
+        },
+        {
+          "id": "marketing-aso-app-store-optimization",
+          "name": "ASO (App Store Optimization)",
+          "code": "MKT-23",
+          "keywords": "ASO (App Store Optimization)"
+        },
+        {
+          "id": "marketing-geo-generative-engine-optimization",
+          "name": "GEO (Generative Engine Optimization)",
+          "code": "MKT-24",
+          "keywords": "GEO (Generative Engine Optimization)"
+        },
+        {
+          "id": "marketing-aeo-answer-engine-optimization",
+          "name": "AEO (Answer Engine Optimization)",
+          "code": "MKT-25",
+          "keywords": "AEO (Answer Engine Optimization)"
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "name": "Social Media Management",
+      "code": "SOCIAL",
+      "keywords": "Mạng xã hội, social media, cộng đồng",
+      "categories": [
+        {
+          "id": "social-social-media-manager",
+          "name": "Social Media Manager",
+          "code": "SOCIAL-01",
+          "keywords": "Social Media Manager"
+        },
+        {
+          "id": "social-content-scheduling",
+          "name": "Content Scheduling",
+          "code": "SOCIAL-02",
+          "keywords": "Content Scheduling"
+        },
+        {
+          "id": "social-automated-posting",
+          "name": "Automated Posting",
+          "code": "SOCIAL-03",
+          "keywords": "Automated Posting"
+        },
+        {
+          "id": "social-facebook-management",
+          "name": "Facebook Management",
+          "code": "SOCIAL-04",
+          "keywords": "Facebook Management"
+        },
+        {
+          "id": "social-instagram-management",
+          "name": "Instagram Management",
+          "code": "SOCIAL-05",
+          "keywords": "Instagram Management"
+        },
+        {
+          "id": "social-tiktok-management",
+          "name": "TikTok Management",
+          "code": "SOCIAL-06",
+          "keywords": "TikTok Management"
+        },
+        {
+          "id": "social-youtube-management",
+          "name": "YouTube Management",
+          "code": "SOCIAL-07",
+          "keywords": "YouTube Management"
+        },
+        {
+          "id": "social-linkedin-management",
+          "name": "LinkedIn Management",
+          "code": "SOCIAL-08",
+          "keywords": "LinkedIn Management"
+        },
+        {
+          "id": "social-x-twitter-management",
+          "name": "X / Twitter Management",
+          "code": "SOCIAL-09",
+          "keywords": "X / Twitter Management"
+        },
+        {
+          "id": "social-threads-management",
+          "name": "Threads Management",
+          "code": "SOCIAL-10",
+          "keywords": "Threads Management"
+        },
+        {
+          "id": "social-pinterest-management",
+          "name": "Pinterest Management",
+          "code": "SOCIAL-11",
+          "keywords": "Pinterest Management"
+        },
+        {
+          "id": "social-community-management",
+          "name": "Community Management",
+          "code": "SOCIAL-12",
+          "keywords": "Community Management"
+        },
+        {
+          "id": "social-comment-management",
+          "name": "Comment Management",
+          "code": "SOCIAL-13",
+          "keywords": "Comment Management"
+        },
+        {
+          "id": "social-social-listening",
+          "name": "Social Listening",
+          "code": "SOCIAL-14",
+          "keywords": "Social Listening"
+        },
+        {
+          "id": "social-hashtag-research",
+          "name": "Hashtag Research",
+          "code": "SOCIAL-15",
+          "keywords": "Hashtag Research"
+        },
+        {
+          "id": "social-trend-analysis",
+          "name": "Trend Analysis",
+          "code": "SOCIAL-16",
+          "keywords": "Trend Analysis"
+        },
+        {
+          "id": "social-social-media-analytics",
+          "name": "Social Media Analytics",
+          "code": "SOCIAL-17",
+          "keywords": "Social Media Analytics"
+        },
+        {
+          "id": "social-social-media-content-planning",
+          "name": "Social Media Content Planning",
+          "code": "SOCIAL-18",
+          "keywords": "Social Media Content Planning"
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "name": "Video & Film Production",
+      "code": "VIDEO",
+      "keywords": "Video, phim, film, dựng video, production",
+      "categories": [
+        {
+          "id": "video-text-to-video",
+          "name": "Text-to-Video",
+          "code": "VIDEO-01",
+          "keywords": "Text-to-Video"
+        },
+        {
+          "id": "video-image-to-video",
+          "name": "Image-to-Video",
+          "code": "VIDEO-02",
+          "keywords": "Image-to-Video"
+        },
+        {
+          "id": "video-video-to-video",
+          "name": "Video-to-Video",
+          "code": "VIDEO-03",
+          "keywords": "Video-to-Video"
+        },
+        {
+          "id": "video-ai-video-generation",
+          "name": "AI Video Generation",
+          "code": "VIDEO-04",
+          "keywords": "AI Video Generation"
+        },
+        {
+          "id": "video-video-editing",
+          "name": "Video Editing",
+          "code": "VIDEO-05",
+          "keywords": "Video Editing"
+        },
+        {
+          "id": "video-video-enhancement",
+          "name": "Video Enhancement",
+          "code": "VIDEO-06",
+          "keywords": "Video Enhancement"
+        },
+        {
+          "id": "video-video-upscaling",
+          "name": "Video Upscaling",
+          "code": "VIDEO-07",
+          "keywords": "Video Upscaling"
+        },
+        {
+          "id": "video-video-restoration",
+          "name": "Video Restoration",
+          "code": "VIDEO-08",
+          "keywords": "Video Restoration"
+        },
+        {
+          "id": "video-video-stabilization",
+          "name": "Video Stabilization",
+          "code": "VIDEO-09",
+          "keywords": "Video Stabilization"
+        },
+        {
+          "id": "video-video-background-removal",
+          "name": "Video Background Removal",
+          "code": "VIDEO-10",
+          "keywords": "Video Background Removal"
+        },
+        {
+          "id": "video-video-object-removal",
+          "name": "Video Object Removal",
+          "code": "VIDEO-11",
+          "keywords": "Video Object Removal"
+        },
+        {
+          "id": "video-video-color-grading",
+          "name": "Video Color Grading",
+          "code": "VIDEO-12",
+          "keywords": "Video Color Grading"
+        },
+        {
+          "id": "video-video-compression",
+          "name": "Video Compression",
+          "code": "VIDEO-13",
+          "keywords": "Video Compression"
+        },
+        {
+          "id": "video-video-translation",
+          "name": "Video Translation",
+          "code": "VIDEO-14",
+          "keywords": "Video Translation"
+        },
+        {
+          "id": "video-video-dubbing",
+          "name": "Video Dubbing",
+          "code": "VIDEO-15",
+          "keywords": "Video Dubbing"
+        },
+        {
+          "id": "video-lip-sync",
+          "name": "Lip Sync",
+          "code": "VIDEO-16",
+          "keywords": "Lip Sync"
+        },
+        {
+          "id": "video-subtitle-caption-generation",
+          "name": "Subtitle & Caption Generation",
+          "code": "VIDEO-17",
+          "keywords": "Subtitle & Caption Generation"
+        },
+        {
+          "id": "video-ai-avatar-talking-head",
+          "name": "AI Avatar & Talking Head",
+          "code": "VIDEO-18",
+          "keywords": "AI Avatar & Talking Head"
+        },
+        {
+          "id": "video-faceless-video-creation",
+          "name": "Faceless Video Creation",
+          "code": "VIDEO-19",
+          "keywords": "Faceless Video Creation"
+        },
+        {
+          "id": "video-short-form-video-creation",
+          "name": "Short-Form Video Creation",
+          "code": "VIDEO-20",
+          "keywords": "Short-Form Video Creation"
+        },
+        {
+          "id": "video-long-form-video-creation",
+          "name": "Long-Form Video Creation",
+          "code": "VIDEO-21",
+          "keywords": "Long-Form Video Creation"
+        },
+        {
+          "id": "video-youtube-video-production",
+          "name": "YouTube Video Production",
+          "code": "VIDEO-22",
+          "keywords": "YouTube Video Production"
+        },
+        {
+          "id": "video-tiktok-video-production",
+          "name": "TikTok Video Production",
+          "code": "VIDEO-23",
+          "keywords": "TikTok Video Production"
+        },
+        {
+          "id": "video-video-advertising",
+          "name": "Video Advertising",
+          "code": "VIDEO-24",
+          "keywords": "Video Advertising"
+        },
+        {
+          "id": "video-product-video-creation",
+          "name": "Product Video Creation",
+          "code": "VIDEO-25",
+          "keywords": "Product Video Creation"
+        },
+        {
+          "id": "video-film-production",
+          "name": "Film Production",
+          "code": "VIDEO-26",
+          "keywords": "Film Production"
+        },
+        {
+          "id": "video-documentary-production",
+          "name": "Documentary Production",
+          "code": "VIDEO-27",
+          "keywords": "Documentary Production"
+        },
+        {
+          "id": "video-screen-recording",
+          "name": "Screen Recording",
+          "code": "VIDEO-28",
+          "keywords": "Screen Recording"
+        },
+        {
+          "id": "video-video-summarization",
+          "name": "Video Summarization",
+          "code": "VIDEO-29",
+          "keywords": "Video Summarization"
+        },
+        {
+          "id": "video-video-storyboarding",
+          "name": "Video Storyboarding",
+          "code": "VIDEO-30",
+          "keywords": "Video Storyboarding"
+        },
+        {
+          "id": "video-video-script-generation",
+          "name": "Video Script Generation",
+          "code": "VIDEO-31",
+          "keywords": "Video Script Generation"
+        },
+        {
+          "id": "video-motion-graphics",
+          "name": "Motion Graphics",
+          "code": "VIDEO-32",
+          "keywords": "Motion Graphics"
+        },
+        {
+          "id": "video-visual-effects-vfx",
+          "name": "Visual Effects (VFX)",
+          "code": "VIDEO-33",
+          "keywords": "Visual Effects (VFX)"
+        },
+        {
+          "id": "video-video-analytics",
+          "name": "Video Analytics",
+          "code": "VIDEO-34",
+          "keywords": "Video Analytics"
+        },
+        {
+          "id": "video-video-repurposing",
+          "name": "Video Repurposing",
+          "code": "VIDEO-35",
+          "keywords": "Video Repurposing"
+        },
+        {
+          "id": "video-automated-video-publishing",
+          "name": "Automated Video Publishing",
+          "code": "VIDEO-36",
+          "keywords": "Automated Video Publishing"
+        }
+      ]
+    },
+    {
+      "id": "image",
+      "name": "Image & Photography",
+      "code": "IMAGE",
+      "keywords": "Hình ảnh, nhiếp ảnh, image, photo, ảnh",
+      "categories": [
+        {
+          "id": "image-text-to-image",
+          "name": "Text-to-Image",
+          "code": "IMAGE-01",
+          "keywords": "Text-to-Image"
+        },
+        {
+          "id": "image-image-to-image",
+          "name": "Image-to-Image",
+          "code": "IMAGE-02",
+          "keywords": "Image-to-Image"
+        },
+        {
+          "id": "image-image-editing",
+          "name": "Image Editing",
+          "code": "IMAGE-03",
+          "keywords": "Image Editing"
+        },
+        {
+          "id": "image-photo-retouching",
+          "name": "Photo Retouching",
+          "code": "IMAGE-04",
+          "keywords": "Photo Retouching"
+        },
+        {
+          "id": "image-image-enhancement",
+          "name": "Image Enhancement",
+          "code": "IMAGE-05",
+          "keywords": "Image Enhancement"
+        },
+        {
+          "id": "image-image-upscaling",
+          "name": "Image Upscaling",
+          "code": "IMAGE-06",
+          "keywords": "Image Upscaling"
+        },
+        {
+          "id": "image-image-restoration",
+          "name": "Image Restoration",
+          "code": "IMAGE-07",
+          "keywords": "Image Restoration"
+        },
+        {
+          "id": "image-image-colorization",
+          "name": "Image Colorization",
+          "code": "IMAGE-08",
+          "keywords": "Image Colorization"
+        },
+        {
+          "id": "image-background-removal",
+          "name": "Background Removal",
+          "code": "IMAGE-09",
+          "keywords": "Background Removal"
+        },
+        {
+          "id": "image-object-removal",
+          "name": "Object Removal",
+          "code": "IMAGE-10",
+          "keywords": "Object Removal"
+        },
+        {
+          "id": "image-object-replacement",
+          "name": "Object Replacement",
+          "code": "IMAGE-11",
+          "keywords": "Object Replacement"
+        },
+        {
+          "id": "image-product-photography",
+          "name": "Product Photography",
+          "code": "IMAGE-12",
+          "keywords": "Product Photography"
+        },
+        {
+          "id": "image-portrait-generation",
+          "name": "Portrait Generation",
+          "code": "IMAGE-13",
+          "keywords": "Portrait Generation"
+        },
+        {
+          "id": "image-fashion-photography",
+          "name": "Fashion Photography",
+          "code": "IMAGE-14",
+          "keywords": "Fashion Photography"
+        },
+        {
+          "id": "image-real-estate-photography",
+          "name": "Real Estate Photography",
+          "code": "IMAGE-15",
+          "keywords": "Real Estate Photography"
+        },
+        {
+          "id": "image-image-compression",
+          "name": "Image Compression",
+          "code": "IMAGE-16",
+          "keywords": "Image Compression"
+        },
+        {
+          "id": "image-image-recognition",
+          "name": "Image Recognition",
+          "code": "IMAGE-17",
+          "keywords": "Image Recognition"
+        },
+        {
+          "id": "image-ocr-text-extraction",
+          "name": "OCR & Text Extraction",
+          "code": "IMAGE-18",
+          "keywords": "OCR & Text Extraction"
+        },
+        {
+          "id": "image-stock-image-generation",
+          "name": "Stock Image Generation",
+          "code": "IMAGE-19",
+          "keywords": "Stock Image Generation"
+        },
+        {
+          "id": "image-image-style-transfer",
+          "name": "Image Style Transfer",
+          "code": "IMAGE-20",
+          "keywords": "Image Style Transfer"
+        },
+        {
+          "id": "image-photo-manipulation",
+          "name": "Photo Manipulation",
+          "code": "IMAGE-21",
+          "keywords": "Photo Manipulation"
+        },
+        {
+          "id": "image-ai-virtual-try-on",
+          "name": "AI Virtual Try-On",
+          "code": "IMAGE-22",
+          "keywords": "AI Virtual Try-On"
+        }
+      ]
+    },
+    {
+      "id": "graphic",
+      "name": "Graphic Design",
+      "code": "DESIGN",
+      "keywords": "Thiết kế đồ hoạ, graphic design, UI, UX, branding",
+      "categories": [
+        {
+          "id": "graphic-logo-design",
+          "name": "Logo Design",
+          "code": "DESIGN-01",
+          "keywords": "Logo Design"
+        },
+        {
+          "id": "graphic-brand-identity-design",
+          "name": "Brand Identity Design",
+          "code": "DESIGN-02",
+          "keywords": "Brand Identity Design"
+        },
+        {
+          "id": "graphic-poster-design",
+          "name": "Poster Design",
+          "code": "DESIGN-03",
+          "keywords": "Poster Design"
+        },
+        {
+          "id": "graphic-banner-design",
+          "name": "Banner Design",
+          "code": "DESIGN-04",
+          "keywords": "Banner Design"
+        },
+        {
+          "id": "graphic-social-media-design",
+          "name": "Social Media Design",
+          "code": "DESIGN-05",
+          "keywords": "Social Media Design"
+        },
+        {
+          "id": "graphic-thumbnail-design",
+          "name": "Thumbnail Design",
+          "code": "DESIGN-06",
+          "keywords": "Thumbnail Design"
+        },
+        {
+          "id": "graphic-presentation-design",
+          "name": "Presentation Design",
+          "code": "DESIGN-07",
+          "keywords": "Presentation Design"
+        },
+        {
+          "id": "graphic-infographic-design",
+          "name": "Infographic Design",
+          "code": "DESIGN-08",
+          "keywords": "Infographic Design"
+        },
+        {
+          "id": "graphic-packaging-design",
+          "name": "Packaging Design",
+          "code": "DESIGN-09",
+          "keywords": "Packaging Design"
+        },
+        {
+          "id": "graphic-business-card-design",
+          "name": "Business Card Design",
+          "code": "DESIGN-10",
+          "keywords": "Business Card Design"
+        },
+        {
+          "id": "graphic-print-design",
+          "name": "Print Design",
+          "code": "DESIGN-11",
+          "keywords": "Print Design"
+        },
+        {
+          "id": "graphic-advertising-design",
+          "name": "Advertising Design",
+          "code": "DESIGN-12",
+          "keywords": "Advertising Design"
+        },
+        {
+          "id": "graphic-illustration",
+          "name": "Illustration",
+          "code": "DESIGN-13",
+          "keywords": "Illustration"
+        },
+        {
+          "id": "graphic-typography",
+          "name": "Typography",
+          "code": "DESIGN-14",
+          "keywords": "Typography"
+        },
+        {
+          "id": "graphic-icon-design",
+          "name": "Icon Design",
+          "code": "DESIGN-15",
+          "keywords": "Icon Design"
+        },
+        {
+          "id": "graphic-vector-graphics",
+          "name": "Vector Graphics",
+          "code": "DESIGN-16",
+          "keywords": "Vector Graphics"
+        },
+        {
+          "id": "graphic-product-design",
+          "name": "Product Design",
+          "code": "DESIGN-17",
+          "keywords": "Product Design"
+        },
+        {
+          "id": "graphic-ui-design",
+          "name": "UI Design",
+          "code": "DESIGN-18",
+          "keywords": "UI Design"
+        },
+        {
+          "id": "graphic-ux-design",
+          "name": "UX Design",
+          "code": "DESIGN-19",
+          "keywords": "UX Design"
+        },
+        {
+          "id": "graphic-web-design",
+          "name": "Web Design",
+          "code": "DESIGN-20",
+          "keywords": "Web Design"
+        },
+        {
+          "id": "graphic-design-system",
+          "name": "Design System",
+          "code": "DESIGN-21",
+          "keywords": "Design System"
+        },
+        {
+          "id": "graphic-mockup-generation",
+          "name": "Mockup Generation",
+          "code": "DESIGN-22",
+          "keywords": "Mockup Generation"
+        }
+      ]
+    },
+    {
+      "id": "audio",
+      "name": "Audio & Music",
+      "code": "AUDIO",
+      "keywords": "Âm thanh, âm nhạc, audio, music, giọng nói",
+      "categories": [
+        {
+          "id": "audio-text-to-speech",
+          "name": "Text-to-Speech",
+          "code": "AUDIO-01",
+          "keywords": "Text-to-Speech"
+        },
+        {
+          "id": "audio-speech-to-text",
+          "name": "Speech-to-Text",
+          "code": "AUDIO-02",
+          "keywords": "Speech-to-Text"
+        },
+        {
+          "id": "audio-voice-cloning",
+          "name": "Voice Cloning",
+          "code": "AUDIO-03",
+          "keywords": "Voice Cloning"
+        },
+        {
+          "id": "audio-voice-generation",
+          "name": "Voice Generation",
+          "code": "AUDIO-04",
+          "keywords": "Voice Generation"
+        },
+        {
+          "id": "audio-voice-changing",
+          "name": "Voice Changing",
+          "code": "AUDIO-05",
+          "keywords": "Voice Changing"
+        },
+        {
+          "id": "audio-music-generation",
+          "name": "Music Generation",
+          "code": "AUDIO-06",
+          "keywords": "Music Generation"
+        },
+        {
+          "id": "audio-songwriting",
+          "name": "Songwriting",
+          "code": "AUDIO-07",
+          "keywords": "Songwriting"
+        },
+        {
+          "id": "audio-lyrics-generation",
+          "name": "Lyrics Generation",
+          "code": "AUDIO-08",
+          "keywords": "Lyrics Generation"
+        },
+        {
+          "id": "audio-music-composition",
+          "name": "Music Composition",
+          "code": "AUDIO-09",
+          "keywords": "Music Composition"
+        },
+        {
+          "id": "audio-music-arrangement",
+          "name": "Music Arrangement",
+          "code": "AUDIO-10",
+          "keywords": "Music Arrangement"
+        },
+        {
+          "id": "audio-beat-making",
+          "name": "Beat Making",
+          "code": "AUDIO-11",
+          "keywords": "Beat Making"
+        },
+        {
+          "id": "audio-audio-editing",
+          "name": "Audio Editing",
+          "code": "AUDIO-12",
+          "keywords": "Audio Editing"
+        },
+        {
+          "id": "audio-audio-enhancement",
+          "name": "Audio Enhancement",
+          "code": "AUDIO-13",
+          "keywords": "Audio Enhancement"
+        },
+        {
+          "id": "audio-noise-removal",
+          "name": "Noise Removal",
+          "code": "AUDIO-14",
+          "keywords": "Noise Removal"
+        },
+        {
+          "id": "audio-vocal-removal",
+          "name": "Vocal Removal",
+          "code": "AUDIO-15",
+          "keywords": "Vocal Removal"
+        },
+        {
+          "id": "audio-audio-separation",
+          "name": "Audio Separation",
+          "code": "AUDIO-16",
+          "keywords": "Audio Separation"
+        },
+        {
+          "id": "audio-sound-effects",
+          "name": "Sound Effects",
+          "code": "AUDIO-17",
+          "keywords": "Sound Effects"
+        },
+        {
+          "id": "audio-podcast-production",
+          "name": "Podcast Production",
+          "code": "AUDIO-18",
+          "keywords": "Podcast Production"
+        },
+        {
+          "id": "audio-audiobook-production",
+          "name": "Audiobook Production",
+          "code": "AUDIO-19",
+          "keywords": "Audiobook Production"
+        },
+        {
+          "id": "audio-audio-translation",
+          "name": "Audio Translation",
+          "code": "AUDIO-20",
+          "keywords": "Audio Translation"
+        },
+        {
+          "id": "audio-audio-dubbing",
+          "name": "Audio Dubbing",
+          "code": "AUDIO-21",
+          "keywords": "Audio Dubbing"
+        },
+        {
+          "id": "audio-audio-mastering",
+          "name": "Audio Mastering",
+          "code": "AUDIO-22",
+          "keywords": "Audio Mastering"
+        },
+        {
+          "id": "audio-audio-restoration",
+          "name": "Audio Restoration",
+          "code": "AUDIO-23",
+          "keywords": "Audio Restoration"
+        },
+        {
+          "id": "audio-voiceover-production",
+          "name": "Voiceover Production",
+          "code": "AUDIO-24",
+          "keywords": "Voiceover Production"
+        }
+      ]
+    },
+    {
+      "id": "animation",
+      "name": "Animation & 3D",
+      "code": "3D",
+      "keywords": "Hoạt hình, 3d, animation, modeling, VFX, AR/VR",
+      "categories": [
+        {
+          "id": "animation-2d-animation",
+          "name": "2D Animation",
+          "code": "3D-01",
+          "keywords": "2D Animation"
+        },
+        {
+          "id": "animation-3d-animation",
+          "name": "3D Animation",
+          "code": "3D-02",
+          "keywords": "3D Animation"
+        },
+        {
+          "id": "animation-3d-modeling",
+          "name": "3D Modeling",
+          "code": "3D-03",
+          "keywords": "3D Modeling"
+        },
+        {
+          "id": "animation-text-to-3d",
+          "name": "Text-to-3D",
+          "code": "3D-04",
+          "keywords": "Text-to-3D"
+        },
+        {
+          "id": "animation-image-to-3d",
+          "name": "Image-to-3D",
+          "code": "3D-05",
+          "keywords": "Image-to-3D"
+        },
+        {
+          "id": "animation-character-design",
+          "name": "Character Design",
+          "code": "3D-06",
+          "keywords": "Character Design"
+        },
+        {
+          "id": "animation-character-animation",
+          "name": "Character Animation",
+          "code": "3D-07",
+          "keywords": "Character Animation"
+        },
+        {
+          "id": "animation-motion-capture",
+          "name": "Motion Capture",
+          "code": "3D-08",
+          "keywords": "Motion Capture"
+        },
+        {
+          "id": "animation-facial-animation",
+          "name": "Facial Animation",
+          "code": "3D-09",
+          "keywords": "Facial Animation"
+        },
+        {
+          "id": "animation-rigging",
+          "name": "Rigging",
+          "code": "3D-10",
+          "keywords": "Rigging"
+        },
+        {
+          "id": "animation-texture-generation",
+          "name": "Texture Generation",
+          "code": "3D-11",
+          "keywords": "Texture Generation"
+        },
+        {
+          "id": "animation-3d-rendering",
+          "name": "3D Rendering",
+          "code": "3D-12",
+          "keywords": "3D Rendering"
+        },
+        {
+          "id": "animation-environment-design",
+          "name": "Environment Design",
+          "code": "3D-13",
+          "keywords": "Environment Design"
+        },
+        {
+          "id": "animation-game-asset-creation",
+          "name": "Game Asset Creation",
+          "code": "3D-14",
+          "keywords": "Game Asset Creation"
+        },
+        {
+          "id": "animation-ar-vr-development",
+          "name": "AR / VR Development",
+          "code": "3D-15",
+          "keywords": "AR / VR Development"
+        },
+        {
+          "id": "animation-digital-human-creation",
+          "name": "Digital Human Creation",
+          "code": "3D-16",
+          "keywords": "Digital Human Creation"
+        },
+        {
+          "id": "animation-architectural-visualization",
+          "name": "Architectural Visualization",
+          "code": "3D-17",
+          "keywords": "Architectural Visualization"
+        },
+        {
+          "id": "animation-product-visualization",
+          "name": "Product Visualization",
+          "code": "3D-18",
+          "keywords": "Product Visualization"
+        },
+        {
+          "id": "animation-simulation",
+          "name": "Simulation",
+          "code": "3D-19",
+          "keywords": "Simulation"
+        },
+        {
+          "id": "animation-stop-motion",
+          "name": "Stop Motion",
+          "code": "3D-20",
+          "keywords": "Stop Motion"
+        }
+      ]
+    },
+    {
+      "id": "ecommerce",
+      "name": "E-commerce",
+      "code": "SHOP",
+      "keywords": "Thương mại điện tử, bán hàng, ecommerce, shop",
+      "categories": [
+        {
+          "id": "ecommerce-affiliate-commerce",
+          "name": "Affiliate Commerce",
+          "code": "SHOP-01",
+          "keywords": "Affiliate Commerce"
+        },
+        {
+          "id": "ecommerce-dropshipping",
+          "name": "Dropshipping",
+          "code": "SHOP-02",
+          "keywords": "Dropshipping"
+        },
+        {
+          "id": "ecommerce-print-on-demand",
+          "name": "Print on Demand",
+          "code": "SHOP-03",
+          "keywords": "Print on Demand"
+        },
+        {
+          "id": "ecommerce-product-research",
+          "name": "Product Research",
+          "code": "SHOP-04",
+          "keywords": "Product Research"
+        },
+        {
+          "id": "ecommerce-product-listing",
+          "name": "Product Listing",
+          "code": "SHOP-05",
+          "keywords": "Product Listing"
+        },
+        {
+          "id": "ecommerce-product-description",
+          "name": "Product Description",
+          "code": "SHOP-06",
+          "keywords": "Product Description"
+        },
+        {
+          "id": "ecommerce-product-photography",
+          "name": "Product Photography",
+          "code": "SHOP-07",
+          "keywords": "Product Photography"
+        },
+        {
+          "id": "ecommerce-product-pricing",
+          "name": "Product Pricing",
+          "code": "SHOP-08",
+          "keywords": "Product Pricing"
+        },
+        {
+          "id": "ecommerce-inventory-management",
+          "name": "Inventory Management",
+          "code": "SHOP-09",
+          "keywords": "Inventory Management"
+        },
+        {
+          "id": "ecommerce-order-management",
+          "name": "Order Management",
+          "code": "SHOP-10",
+          "keywords": "Order Management"
+        },
+        {
+          "id": "ecommerce-sales-analytics",
+          "name": "Sales Analytics",
+          "code": "SHOP-11",
+          "keywords": "Sales Analytics"
+        },
+        {
+          "id": "ecommerce-customer-support",
+          "name": "Customer Support",
+          "code": "SHOP-12",
+          "keywords": "Customer Support"
+        },
+        {
+          "id": "ecommerce-recommendation-systems",
+          "name": "Recommendation Systems",
+          "code": "SHOP-13",
+          "keywords": "Recommendation Systems"
+        },
+        {
+          "id": "ecommerce-marketplace-management",
+          "name": "Marketplace Management",
+          "code": "SHOP-14",
+          "keywords": "Marketplace Management"
+        },
+        {
+          "id": "ecommerce-amazon-seller",
+          "name": "Amazon Seller",
+          "code": "SHOP-15",
+          "keywords": "Amazon Seller"
+        },
+        {
+          "id": "ecommerce-shopee-seller",
+          "name": "Shopee Seller",
+          "code": "SHOP-16",
+          "keywords": "Shopee Seller"
+        },
+        {
+          "id": "ecommerce-tiktok-shop",
+          "name": "TikTok Shop",
+          "code": "SHOP-17",
+          "keywords": "TikTok Shop"
+        },
+        {
+          "id": "ecommerce-shopify-management",
+          "name": "Shopify Management",
+          "code": "SHOP-18",
+          "keywords": "Shopify Management"
+        },
+        {
+          "id": "ecommerce-conversion-optimization",
+          "name": "Conversion Optimization",
+          "code": "SHOP-19",
+          "keywords": "Conversion Optimization"
+        },
+        {
+          "id": "ecommerce-review-analysis",
+          "name": "Review Analysis",
+          "code": "SHOP-20",
+          "keywords": "Review Analysis"
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business & Management",
+      "code": "BIZ",
+      "keywords": "Kinh doanh, quản trị, business, management",
+      "categories": [
+        {
+          "id": "business-business-analyst",
+          "name": "Business Analyst",
+          "code": "BIZ-01",
+          "keywords": "Business Analyst"
+        },
+        {
+          "id": "business-business-planning",
+          "name": "Business Planning",
+          "code": "BIZ-02",
+          "keywords": "Business Planning"
+        },
+        {
+          "id": "business-business-intelligence",
+          "name": "Business Intelligence",
+          "code": "BIZ-03",
+          "keywords": "Business Intelligence"
+        },
+        {
+          "id": "business-project-management",
+          "name": "Project Management",
+          "code": "BIZ-04",
+          "keywords": "Project Management"
+        },
+        {
+          "id": "business-product-management",
+          "name": "Product Management",
+          "code": "BIZ-05",
+          "keywords": "Product Management"
+        },
+        {
+          "id": "business-task-management",
+          "name": "Task Management",
+          "code": "BIZ-06",
+          "keywords": "Task Management"
+        },
+        {
+          "id": "business-operations-management",
+          "name": "Operations Management",
+          "code": "BIZ-07",
+          "keywords": "Operations Management"
+        },
+        {
+          "id": "business-strategic-planning",
+          "name": "Strategic Planning",
+          "code": "BIZ-08",
+          "keywords": "Strategic Planning"
+        },
+        {
+          "id": "business-risk-management",
+          "name": "Risk Management",
+          "code": "BIZ-09",
+          "keywords": "Risk Management"
+        },
+        {
+          "id": "business-sales-management",
+          "name": "Sales Management",
+          "code": "BIZ-10",
+          "keywords": "Sales Management"
+        },
+        {
+          "id": "business-customer-relationship-management",
+          "name": "Customer Relationship Management",
+          "code": "BIZ-11",
+          "keywords": "Customer Relationship Management"
+        },
+        {
+          "id": "business-human-resources",
+          "name": "Human Resources",
+          "code": "BIZ-12",
+          "keywords": "Human Resources"
+        },
+        {
+          "id": "business-recruitment",
+          "name": "Recruitment",
+          "code": "BIZ-13",
+          "keywords": "Recruitment"
+        },
+        {
+          "id": "business-employee-training",
+          "name": "Employee Training",
+          "code": "BIZ-14",
+          "keywords": "Employee Training"
+        },
+        {
+          "id": "business-customer-support",
+          "name": "Customer Support",
+          "code": "BIZ-15",
+          "keywords": "Customer Support"
+        },
+        {
+          "id": "business-business-automation",
+          "name": "Business Automation",
+          "code": "BIZ-16",
+          "keywords": "Business Automation"
+        },
+        {
+          "id": "business-document-management",
+          "name": "Document Management",
+          "code": "BIZ-17",
+          "keywords": "Document Management"
+        },
+        {
+          "id": "business-meeting-management",
+          "name": "Meeting Management",
+          "code": "BIZ-18",
+          "keywords": "Meeting Management"
+        },
+        {
+          "id": "business-market-analysis",
+          "name": "Market Analysis",
+          "code": "BIZ-19",
+          "keywords": "Market Analysis"
+        },
+        {
+          "id": "business-competitive-intelligence",
+          "name": "Competitive Intelligence",
+          "code": "BIZ-20",
+          "keywords": "Competitive Intelligence"
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "name": "Automation & AI Agents",
+      "code": "AUTO",
+      "keywords": "Tự động hoá, agent, automation, workflow, RPA",
+      "categories": [
+        {
+          "id": "automation-ai-agent-development",
+          "name": "AI Agent Development",
+          "code": "AUTO-01",
+          "keywords": "AI Agent Development"
+        },
+        {
+          "id": "automation-multi-agent-systems",
+          "name": "Multi-Agent Systems",
+          "code": "AUTO-02",
+          "keywords": "Multi-Agent Systems"
+        },
+        {
+          "id": "automation-workflow-automation",
+          "name": "Workflow Automation",
+          "code": "AUTO-03",
+          "keywords": "Workflow Automation"
+        },
+        {
+          "id": "automation-business-process-automation",
+          "name": "Business Process Automation",
+          "code": "AUTO-04",
+          "keywords": "Business Process Automation"
+        },
+        {
+          "id": "automation-robotic-process-automation-rpa",
+          "name": "Robotic Process Automation (RPA)",
+          "code": "AUTO-05",
+          "keywords": "Robotic Process Automation (RPA)"
+        },
+        {
+          "id": "automation-browser-automation",
+          "name": "Browser Automation",
+          "code": "AUTO-06",
+          "keywords": "Browser Automation"
+        },
+        {
+          "id": "automation-web-scraping",
+          "name": "Web Scraping",
+          "code": "AUTO-07",
+          "keywords": "Web Scraping"
+        },
+        {
+          "id": "automation-api-automation",
+          "name": "API Automation",
+          "code": "AUTO-08",
+          "keywords": "API Automation"
+        },
+        {
+          "id": "automation-email-automation",
+          "name": "Email Automation",
+          "code": "AUTO-09",
+          "keywords": "Email Automation"
+        },
+        {
+          "id": "automation-social-media-automation",
+          "name": "Social Media Automation",
+          "code": "AUTO-10",
+          "keywords": "Social Media Automation"
+        },
+        {
+          "id": "automation-document-automation",
+          "name": "Document Automation",
+          "code": "AUTO-11",
+          "keywords": "Document Automation"
+        },
+        {
+          "id": "automation-data-extraction",
+          "name": "Data Extraction",
+          "code": "AUTO-12",
+          "keywords": "Data Extraction"
+        },
+        {
+          "id": "automation-data-entry-automation",
+          "name": "Data Entry Automation",
+          "code": "AUTO-13",
+          "keywords": "Data Entry Automation"
+        },
+        {
+          "id": "automation-scheduled-tasks",
+          "name": "Scheduled Tasks",
+          "code": "AUTO-14",
+          "keywords": "Scheduled Tasks"
+        },
+        {
+          "id": "automation-agent-orchestration",
+          "name": "Agent Orchestration",
+          "code": "AUTO-15",
+          "keywords": "Agent Orchestration"
+        },
+        {
+          "id": "automation-mcp-integration",
+          "name": "MCP Integration",
+          "code": "AUTO-16",
+          "keywords": "MCP Integration"
+        },
+        {
+          "id": "automation-chatbot-development",
+          "name": "Chatbot Development",
+          "code": "AUTO-17",
+          "keywords": "Chatbot Development"
+        },
+        {
+          "id": "automation-voice-agents",
+          "name": "Voice Agents",
+          "code": "AUTO-18",
+          "keywords": "Voice Agents"
+        },
+        {
+          "id": "automation-personal-ai-assistant",
+          "name": "Personal AI Assistant",
+          "code": "AUTO-19",
+          "keywords": "Personal AI Assistant"
+        },
+        {
+          "id": "automation-ai-coding-agents",
+          "name": "AI Coding Agents",
+          "code": "AUTO-20",
+          "keywords": "AI Coding Agents"
+        },
+        {
+          "id": "automation-autonomous-research-agents",
+          "name": "Autonomous Research Agents",
+          "code": "AUTO-21",
+          "keywords": "Autonomous Research Agents"
+        },
+        {
+          "id": "automation-no-code-automation",
+          "name": "No-Code Automation",
+          "code": "AUTO-22",
+          "keywords": "No-Code Automation"
+        },
+        {
+          "id": "automation-low-code-automation",
+          "name": "Low-Code Automation",
+          "code": "AUTO-23",
+          "keywords": "Low-Code Automation"
+        },
+        {
+          "id": "automation-computer-use-agents",
+          "name": "Computer Use Agents",
+          "code": "AUTO-24",
+          "keywords": "Computer Use Agents"
+        }
+      ]
+    },
+    {
+      "id": "data",
+      "name": "Data & Analytics",
+      "code": "DATA",
+      "keywords": "Dữ liệu, phân tích, data, analytics, ML, AI",
+      "categories": [
+        {
+          "id": "data-data-analyst",
+          "name": "Data Analyst",
+          "code": "DATA-01",
+          "keywords": "Data Analyst"
+        },
+        {
+          "id": "data-data-scientist",
+          "name": "Data Scientist",
+          "code": "DATA-02",
+          "keywords": "Data Scientist"
+        },
+        {
+          "id": "data-data-engineer",
+          "name": "Data Engineer",
+          "code": "DATA-03",
+          "keywords": "Data Engineer"
+        },
+        {
+          "id": "data-data-visualization",
+          "name": "Data Visualization",
+          "code": "DATA-04",
+          "keywords": "Data Visualization"
+        },
+        {
+          "id": "data-data-cleaning",
+          "name": "Data Cleaning",
+          "code": "DATA-05",
+          "keywords": "Data Cleaning"
+        },
+        {
+          "id": "data-data-extraction",
+          "name": "Data Extraction",
+          "code": "DATA-06",
+          "keywords": "Data Extraction"
+        },
+        {
+          "id": "data-data-mining",
+          "name": "Data Mining",
+          "code": "DATA-07",
+          "keywords": "Data Mining"
+        },
+        {
+          "id": "data-predictive-analytics",
+          "name": "Predictive Analytics",
+          "code": "DATA-08",
+          "keywords": "Predictive Analytics"
+        },
+        {
+          "id": "data-statistical-analysis",
+          "name": "Statistical Analysis",
+          "code": "DATA-09",
+          "keywords": "Statistical Analysis"
+        },
+        {
+          "id": "data-business-analytics",
+          "name": "Business Analytics",
+          "code": "DATA-10",
+          "keywords": "Business Analytics"
+        },
+        {
+          "id": "data-dashboard-creation",
+          "name": "Dashboard Creation",
+          "code": "DATA-11",
+          "keywords": "Dashboard Creation"
+        },
+        {
+          "id": "data-etl-elt",
+          "name": "ETL / ELT",
+          "code": "DATA-12",
+          "keywords": "ETL / ELT"
+        },
+        {
+          "id": "data-machine-learning",
+          "name": "Machine Learning",
+          "code": "DATA-13",
+          "keywords": "Machine Learning"
+        },
+        {
+          "id": "data-deep-learning",
+          "name": "Deep Learning",
+          "code": "DATA-14",
+          "keywords": "Deep Learning"
+        },
+        {
+          "id": "data-natural-language-processing",
+          "name": "Natural Language Processing",
+          "code": "DATA-15",
+          "keywords": "Natural Language Processing"
+        },
+        {
+          "id": "data-computer-vision",
+          "name": "Computer Vision",
+          "code": "DATA-16",
+          "keywords": "Computer Vision"
+        },
+        {
+          "id": "data-big-data",
+          "name": "Big Data",
+          "code": "DATA-17",
+          "keywords": "Big Data"
+        },
+        {
+          "id": "data-data-governance",
+          "name": "Data Governance",
+          "code": "DATA-18",
+          "keywords": "Data Governance"
+        },
+        {
+          "id": "data-data-labeling",
+          "name": "Data Labeling",
+          "code": "DATA-19",
+          "keywords": "Data Labeling"
+        },
+        {
+          "id": "data-synthetic-data-generation",
+          "name": "Synthetic Data Generation",
+          "code": "DATA-20",
+          "keywords": "Synthetic Data Generation"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "name": "Education & Learning",
+      "code": "EDU",
+      "keywords": "Giáo dục, học tập, education, learning, course",
+      "categories": [
+        {
+          "id": "education-ai-tutor",
+          "name": "AI Tutor",
+          "code": "EDU-01",
+          "keywords": "AI Tutor"
+        },
+        {
+          "id": "education-language-learning",
+          "name": "Language Learning",
+          "code": "EDU-02",
+          "keywords": "Language Learning"
+        },
+        {
+          "id": "education-english-learning",
+          "name": "English Learning",
+          "code": "EDU-03",
+          "keywords": "English Learning"
+        },
+        {
+          "id": "education-chinese-learning",
+          "name": "Chinese Learning",
+          "code": "EDU-04",
+          "keywords": "Chinese Learning"
+        },
+        {
+          "id": "education-programming-education",
+          "name": "Programming Education",
+          "code": "EDU-05",
+          "keywords": "Programming Education"
+        },
+        {
+          "id": "education-course-creation",
+          "name": "Course Creation",
+          "code": "EDU-06",
+          "keywords": "Course Creation"
+        },
+        {
+          "id": "education-lesson-planning",
+          "name": "Lesson Planning",
+          "code": "EDU-07",
+          "keywords": "Lesson Planning"
+        },
+        {
+          "id": "education-quiz-generation",
+          "name": "Quiz Generation",
+          "code": "EDU-08",
+          "keywords": "Quiz Generation"
+        },
+        {
+          "id": "education-exam-preparation",
+          "name": "Exam Preparation",
+          "code": "EDU-09",
+          "keywords": "Exam Preparation"
+        },
+        {
+          "id": "education-homework-assistance",
+          "name": "Homework Assistance",
+          "code": "EDU-10",
+          "keywords": "Homework Assistance"
+        },
+        {
+          "id": "education-academic-writing",
+          "name": "Academic Writing",
+          "code": "EDU-11",
+          "keywords": "Academic Writing"
+        },
+        {
+          "id": "education-educational-content",
+          "name": "Educational Content",
+          "code": "EDU-12",
+          "keywords": "Educational Content"
+        },
+        {
+          "id": "education-flashcard-generation",
+          "name": "Flashcard Generation",
+          "code": "EDU-13",
+          "keywords": "Flashcard Generation"
+        },
+        {
+          "id": "education-personalized-learning",
+          "name": "Personalized Learning",
+          "code": "EDU-14",
+          "keywords": "Personalized Learning"
+        },
+        {
+          "id": "education-student-assessment",
+          "name": "Student Assessment",
+          "code": "EDU-15",
+          "keywords": "Student Assessment"
+        },
+        {
+          "id": "education-learning-management",
+          "name": "Learning Management",
+          "code": "EDU-16",
+          "keywords": "Learning Management"
+        },
+        {
+          "id": "education-online-teaching",
+          "name": "Online Teaching",
+          "code": "EDU-17",
+          "keywords": "Online Teaching"
+        },
+        {
+          "id": "education-research-assistance",
+          "name": "Research Assistance",
+          "code": "EDU-18",
+          "keywords": "Research Assistance"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "name": "Research & Science",
+      "code": "RESEARCH",
+      "keywords": "Nghiên cứu, khoa học, research, science, paper",
+      "categories": [
+        {
+          "id": "research-academic-research",
+          "name": "Academic Research",
+          "code": "RESEARCH-01",
+          "keywords": "Academic Research"
+        },
+        {
+          "id": "research-scientific-research",
+          "name": "Scientific Research",
+          "code": "RESEARCH-02",
+          "keywords": "Scientific Research"
+        },
+        {
+          "id": "research-literature-review",
+          "name": "Literature Review",
+          "code": "RESEARCH-03",
+          "keywords": "Literature Review"
+        },
+        {
+          "id": "research-paper-summarization",
+          "name": "Paper Summarization",
+          "code": "RESEARCH-04",
+          "keywords": "Paper Summarization"
+        },
+        {
+          "id": "research-research-writing",
+          "name": "Research Writing",
+          "code": "RESEARCH-05",
+          "keywords": "Research Writing"
+        },
+        {
+          "id": "research-citation-management",
+          "name": "Citation Management",
+          "code": "RESEARCH-06",
+          "keywords": "Citation Management"
+        },
+        {
+          "id": "research-hypothesis-generation",
+          "name": "Hypothesis Generation",
+          "code": "RESEARCH-07",
+          "keywords": "Hypothesis Generation"
+        },
+        {
+          "id": "research-scientific-data-analysis",
+          "name": "Scientific Data Analysis",
+          "code": "RESEARCH-08",
+          "keywords": "Scientific Data Analysis"
+        },
+        {
+          "id": "research-knowledge-discovery",
+          "name": "Knowledge Discovery",
+          "code": "RESEARCH-09",
+          "keywords": "Knowledge Discovery"
+        },
+        {
+          "id": "research-patent-research",
+          "name": "Patent Research",
+          "code": "RESEARCH-10",
+          "keywords": "Patent Research"
+        },
+        {
+          "id": "research-experiment-design",
+          "name": "Experiment Design",
+          "code": "RESEARCH-11",
+          "keywords": "Experiment Design"
+        },
+        {
+          "id": "research-research-collaboration",
+          "name": "Research Collaboration",
+          "code": "RESEARCH-12",
+          "keywords": "Research Collaboration"
+        },
+        {
+          "id": "research-medical-research",
+          "name": "Medical Research",
+          "code": "RESEARCH-13",
+          "keywords": "Medical Research"
+        },
+        {
+          "id": "research-environmental-research",
+          "name": "Environmental Research",
+          "code": "RESEARCH-14",
+          "keywords": "Environmental Research"
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "name": "Finance & Accounting",
+      "code": "FIN",
+      "keywords": "Tài chính, kế toán, finance, accounting, đầu tư",
+      "categories": [
+        {
+          "id": "finance-accounting",
+          "name": "Accounting",
+          "code": "FIN-01",
+          "keywords": "Accounting"
+        },
+        {
+          "id": "finance-bookkeeping",
+          "name": "Bookkeeping",
+          "code": "FIN-02",
+          "keywords": "Bookkeeping"
+        },
+        {
+          "id": "finance-financial-planning",
+          "name": "Financial Planning",
+          "code": "FIN-03",
+          "keywords": "Financial Planning"
+        },
+        {
+          "id": "finance-budget-management",
+          "name": "Budget Management",
+          "code": "FIN-04",
+          "keywords": "Budget Management"
+        },
+        {
+          "id": "finance-expense-tracking",
+          "name": "Expense Tracking",
+          "code": "FIN-05",
+          "keywords": "Expense Tracking"
+        },
+        {
+          "id": "finance-financial-analysis",
+          "name": "Financial Analysis",
+          "code": "FIN-06",
+          "keywords": "Financial Analysis"
+        },
+        {
+          "id": "finance-financial-reporting",
+          "name": "Financial Reporting",
+          "code": "FIN-07",
+          "keywords": "Financial Reporting"
+        },
+        {
+          "id": "finance-investment-research",
+          "name": "Investment Research",
+          "code": "FIN-08",
+          "keywords": "Investment Research"
+        },
+        {
+          "id": "finance-stock-market-analysis",
+          "name": "Stock Market Analysis",
+          "code": "FIN-09",
+          "keywords": "Stock Market Analysis"
+        },
+        {
+          "id": "finance-portfolio-management",
+          "name": "Portfolio Management",
+          "code": "FIN-10",
+          "keywords": "Portfolio Management"
+        },
+        {
+          "id": "finance-tax-preparation",
+          "name": "Tax Preparation",
+          "code": "FIN-11",
+          "keywords": "Tax Preparation"
+        },
+        {
+          "id": "finance-invoice-management",
+          "name": "Invoice Management",
+          "code": "FIN-12",
+          "keywords": "Invoice Management"
+        },
+        {
+          "id": "finance-financial-forecasting",
+          "name": "Financial Forecasting",
+          "code": "FIN-13",
+          "keywords": "Financial Forecasting"
+        },
+        {
+          "id": "finance-fraud-detection",
+          "name": "Fraud Detection",
+          "code": "FIN-14",
+          "keywords": "Fraud Detection"
+        },
+        {
+          "id": "finance-risk-analysis",
+          "name": "Risk Analysis",
+          "code": "FIN-15",
+          "keywords": "Risk Analysis"
+        },
+        {
+          "id": "finance-personal-finance",
+          "name": "Personal Finance",
+          "code": "FIN-16",
+          "keywords": "Personal Finance"
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "name": "Document & Office",
+      "code": "DOCS",
+      "keywords": "Tài liệu, văn phòng, document, office, PDF",
+      "categories": [
+        {
+          "id": "documents-pdf-editing",
+          "name": "PDF Editing",
+          "code": "DOCS-01",
+          "keywords": "PDF Editing"
+        },
+        {
+          "id": "documents-pdf-processing",
+          "name": "PDF Processing",
+          "code": "DOCS-02",
+          "keywords": "PDF Processing"
+        },
+        {
+          "id": "documents-word-processing",
+          "name": "Word Processing",
+          "code": "DOCS-03",
+          "keywords": "Word Processing"
+        },
+        {
+          "id": "documents-spreadsheet-management",
+          "name": "Spreadsheet Management",
+          "code": "DOCS-04",
+          "keywords": "Spreadsheet Management"
+        },
+        {
+          "id": "documents-excel-automation",
+          "name": "Excel Automation",
+          "code": "DOCS-05",
+          "keywords": "Excel Automation"
+        },
+        {
+          "id": "documents-presentation-creation",
+          "name": "Presentation Creation",
+          "code": "DOCS-06",
+          "keywords": "Presentation Creation"
+        },
+        {
+          "id": "documents-document-summarization",
+          "name": "Document Summarization",
+          "code": "DOCS-07",
+          "keywords": "Document Summarization"
+        },
+        {
+          "id": "documents-document-translation",
+          "name": "Document Translation",
+          "code": "DOCS-08",
+          "keywords": "Document Translation"
+        },
+        {
+          "id": "documents-document-conversion",
+          "name": "Document Conversion",
+          "code": "DOCS-09",
+          "keywords": "Document Conversion"
+        },
+        {
+          "id": "documents-ocr",
+          "name": "OCR",
+          "code": "DOCS-10",
+          "keywords": "OCR"
+        },
+        {
+          "id": "documents-data-entry",
+          "name": "Data Entry",
+          "code": "DOCS-11",
+          "keywords": "Data Entry"
+        },
+        {
+          "id": "documents-form-processing",
+          "name": "Form Processing",
+          "code": "DOCS-12",
+          "keywords": "Form Processing"
+        },
+        {
+          "id": "documents-report-generation",
+          "name": "Report Generation",
+          "code": "DOCS-13",
+          "keywords": "Report Generation"
+        },
+        {
+          "id": "documents-contract-management",
+          "name": "Contract Management",
+          "code": "DOCS-14",
+          "keywords": "Contract Management"
+        },
+        {
+          "id": "documents-meeting-notes",
+          "name": "Meeting Notes",
+          "code": "DOCS-15",
+          "keywords": "Meeting Notes"
+        },
+        {
+          "id": "documents-email-management",
+          "name": "Email Management",
+          "code": "DOCS-16",
+          "keywords": "Email Management"
+        },
+        {
+          "id": "documents-file-management",
+          "name": "File Management",
+          "code": "DOCS-17",
+          "keywords": "File Management"
+        },
+        {
+          "id": "documents-knowledge-management",
+          "name": "Knowledge Management",
+          "code": "DOCS-18",
+          "keywords": "Knowledge Management"
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity",
+      "name": "Cybersecurity",
+      "code": "CYBER",
+      "keywords": "An ninh mạng, bảo mật, cybersecurity, security",
+      "categories": [
+        {
+          "id": "cybersecurity-security-auditing",
+          "name": "Security Auditing",
+          "code": "CYBER-01",
+          "keywords": "Security Auditing"
+        },
+        {
+          "id": "cybersecurity-vulnerability-assessment",
+          "name": "Vulnerability Assessment",
+          "code": "CYBER-02",
+          "keywords": "Vulnerability Assessment"
+        },
+        {
+          "id": "cybersecurity-penetration-testing",
+          "name": "Penetration Testing",
+          "code": "CYBER-03",
+          "keywords": "Penetration Testing"
+        },
+        {
+          "id": "cybersecurity-source-code-security",
+          "name": "Source Code Security",
+          "code": "CYBER-04",
+          "keywords": "Source Code Security"
+        },
+        {
+          "id": "cybersecurity-web-application-security",
+          "name": "Web Application Security",
+          "code": "CYBER-05",
+          "keywords": "Web Application Security"
+        },
+        {
+          "id": "cybersecurity-api-security",
+          "name": "API Security",
+          "code": "CYBER-06",
+          "keywords": "API Security"
+        },
+        {
+          "id": "cybersecurity-cloud-security",
+          "name": "Cloud Security",
+          "code": "CYBER-07",
+          "keywords": "Cloud Security"
+        },
+        {
+          "id": "cybersecurity-network-security",
+          "name": "Network Security",
+          "code": "CYBER-08",
+          "keywords": "Network Security"
+        },
+        {
+          "id": "cybersecurity-mobile-security",
+          "name": "Mobile Security",
+          "code": "CYBER-09",
+          "keywords": "Mobile Security"
+        },
+        {
+          "id": "cybersecurity-malware-analysis",
+          "name": "Malware Analysis",
+          "code": "CYBER-10",
+          "keywords": "Malware Analysis"
+        },
+        {
+          "id": "cybersecurity-threat-intelligence",
+          "name": "Threat Intelligence",
+          "code": "CYBER-11",
+          "keywords": "Threat Intelligence"
+        },
+        {
+          "id": "cybersecurity-security-monitoring",
+          "name": "Security Monitoring",
+          "code": "CYBER-12",
+          "keywords": "Security Monitoring"
+        },
+        {
+          "id": "cybersecurity-incident-response",
+          "name": "Incident Response",
+          "code": "CYBER-13",
+          "keywords": "Incident Response"
+        },
+        {
+          "id": "cybersecurity-digital-forensics",
+          "name": "Digital Forensics",
+          "code": "CYBER-14",
+          "keywords": "Digital Forensics"
+        },
+        {
+          "id": "cybersecurity-dependency-scanning",
+          "name": "Dependency Scanning",
+          "code": "CYBER-15",
+          "keywords": "Dependency Scanning"
+        },
+        {
+          "id": "cybersecurity-secret-detection",
+          "name": "Secret Detection",
+          "code": "CYBER-16",
+          "keywords": "Secret Detection"
+        },
+        {
+          "id": "cybersecurity-compliance-auditing",
+          "name": "Compliance Auditing",
+          "code": "CYBER-17",
+          "keywords": "Compliance Auditing"
+        },
+        {
+          "id": "cybersecurity-security-reporting",
+          "name": "Security Reporting",
+          "code": "CYBER-18",
+          "keywords": "Security Reporting"
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "name": "Legal & Compliance",
+      "code": "LEGAL",
+      "keywords": "Pháp lý, luật, legal, compliance, hợp đồng",
+      "categories": [
+        {
+          "id": "legal-legal-research",
+          "name": "Legal Research",
+          "code": "LEGAL-01",
+          "keywords": "Legal Research"
+        },
+        {
+          "id": "legal-contract-analysis",
+          "name": "Contract Analysis",
+          "code": "LEGAL-02",
+          "keywords": "Contract Analysis"
+        },
+        {
+          "id": "legal-contract-drafting",
+          "name": "Contract Drafting",
+          "code": "LEGAL-03",
+          "keywords": "Contract Drafting"
+        },
+        {
+          "id": "legal-legal-document-review",
+          "name": "Legal Document Review",
+          "code": "LEGAL-04",
+          "keywords": "Legal Document Review"
+        },
+        {
+          "id": "legal-compliance-management",
+          "name": "Compliance Management",
+          "code": "LEGAL-05",
+          "keywords": "Compliance Management"
+        },
+        {
+          "id": "legal-regulatory-research",
+          "name": "Regulatory Research",
+          "code": "LEGAL-06",
+          "keywords": "Regulatory Research"
+        },
+        {
+          "id": "legal-intellectual-property",
+          "name": "Intellectual Property",
+          "code": "LEGAL-07",
+          "keywords": "Intellectual Property"
+        },
+        {
+          "id": "legal-copyright-management",
+          "name": "Copyright Management",
+          "code": "LEGAL-08",
+          "keywords": "Copyright Management"
+        },
+        {
+          "id": "legal-patent-analysis",
+          "name": "Patent Analysis",
+          "code": "LEGAL-09",
+          "keywords": "Patent Analysis"
+        },
+        {
+          "id": "legal-privacy-compliance",
+          "name": "Privacy Compliance",
+          "code": "LEGAL-10",
+          "keywords": "Privacy Compliance"
+        },
+        {
+          "id": "legal-legal-summarization",
+          "name": "Legal Summarization",
+          "code": "LEGAL-11",
+          "keywords": "Legal Summarization"
+        },
+        {
+          "id": "legal-legal-translation",
+          "name": "Legal Translation",
+          "code": "LEGAL-12",
+          "keywords": "Legal Translation"
+        }
+      ]
+    },
+    {
+      "id": "healthcare",
+      "name": "Healthcare & Wellness",
+      "code": "HEALTH",
+      "keywords": "Y tế, sức khoẻ, healthcare, wellness, medical",
+      "categories": [
+        {
+          "id": "healthcare-healthcare-administration",
+          "name": "Healthcare Administration",
+          "code": "HEALTH-01",
+          "keywords": "Healthcare Administration"
+        },
+        {
+          "id": "healthcare-medical-documentation",
+          "name": "Medical Documentation",
+          "code": "HEALTH-02",
+          "keywords": "Medical Documentation"
+        },
+        {
+          "id": "healthcare-medical-imaging",
+          "name": "Medical Imaging",
+          "code": "HEALTH-03",
+          "keywords": "Medical Imaging"
+        },
+        {
+          "id": "healthcare-clinical-research",
+          "name": "Clinical Research",
+          "code": "HEALTH-04",
+          "keywords": "Clinical Research"
+        },
+        {
+          "id": "healthcare-health-information",
+          "name": "Health Information",
+          "code": "HEALTH-05",
+          "keywords": "Health Information"
+        },
+        {
+          "id": "healthcare-fitness-planning",
+          "name": "Fitness Planning",
+          "code": "HEALTH-06",
+          "keywords": "Fitness Planning"
+        },
+        {
+          "id": "healthcare-nutrition-planning",
+          "name": "Nutrition Planning",
+          "code": "HEALTH-07",
+          "keywords": "Nutrition Planning"
+        },
+        {
+          "id": "healthcare-sleep-tracking",
+          "name": "Sleep Tracking",
+          "code": "HEALTH-08",
+          "keywords": "Sleep Tracking"
+        },
+        {
+          "id": "healthcare-wellness-coaching",
+          "name": "Wellness Coaching",
+          "code": "HEALTH-09",
+          "keywords": "Wellness Coaching"
+        },
+        {
+          "id": "healthcare-healthcare-analytics",
+          "name": "Healthcare Analytics",
+          "code": "HEALTH-10",
+          "keywords": "Healthcare Analytics"
+        },
+        {
+          "id": "healthcare-patient-support",
+          "name": "Patient Support",
+          "code": "HEALTH-11",
+          "keywords": "Patient Support"
+        },
+        {
+          "id": "healthcare-drug-discovery",
+          "name": "Drug Discovery",
+          "code": "HEALTH-12",
+          "keywords": "Drug Discovery"
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "name": "Architecture & Engineering",
+      "code": "ARCH",
+      "keywords": "Kiến trúc, xây dựng, architecture, engineering, CAD",
+      "categories": [
+        {
+          "id": "architecture-architectural-design",
+          "name": "Architectural Design",
+          "code": "ARCH-01",
+          "keywords": "Architectural Design"
+        },
+        {
+          "id": "architecture-interior-design",
+          "name": "Interior Design",
+          "code": "ARCH-02",
+          "keywords": "Interior Design"
+        },
+        {
+          "id": "architecture-landscape-design",
+          "name": "Landscape Design",
+          "code": "ARCH-03",
+          "keywords": "Landscape Design"
+        },
+        {
+          "id": "architecture-urban-planning",
+          "name": "Urban Planning",
+          "code": "ARCH-04",
+          "keywords": "Urban Planning"
+        },
+        {
+          "id": "architecture-civil-engineering",
+          "name": "Civil Engineering",
+          "code": "ARCH-05",
+          "keywords": "Civil Engineering"
+        },
+        {
+          "id": "architecture-mechanical-engineering",
+          "name": "Mechanical Engineering",
+          "code": "ARCH-06",
+          "keywords": "Mechanical Engineering"
+        },
+        {
+          "id": "architecture-electrical-engineering",
+          "name": "Electrical Engineering",
+          "code": "ARCH-07",
+          "keywords": "Electrical Engineering"
+        },
+        {
+          "id": "architecture-cad-design",
+          "name": "CAD Design",
+          "code": "ARCH-08",
+          "keywords": "CAD Design"
+        },
+        {
+          "id": "architecture-bim-modeling",
+          "name": "BIM Modeling",
+          "code": "ARCH-09",
+          "keywords": "BIM Modeling"
+        },
+        {
+          "id": "architecture-structural-analysis",
+          "name": "Structural Analysis",
+          "code": "ARCH-10",
+          "keywords": "Structural Analysis"
+        },
+        {
+          "id": "architecture-engineering-simulation",
+          "name": "Engineering Simulation",
+          "code": "ARCH-11",
+          "keywords": "Engineering Simulation"
+        },
+        {
+          "id": "architecture-construction-management",
+          "name": "Construction Management",
+          "code": "ARCH-12",
+          "keywords": "Construction Management"
+        },
+        {
+          "id": "architecture-gis-mapping",
+          "name": "GIS & Mapping",
+          "code": "ARCH-13",
+          "keywords": "GIS & Mapping"
+        },
+        {
+          "id": "architecture-industrial-design",
+          "name": "Industrial Design",
+          "code": "ARCH-14",
+          "keywords": "Industrial Design"
+        }
+      ]
+    },
+    {
+      "id": "productivity",
+      "name": "Personal Productivity",
+      "code": "PROD",
+      "keywords": "Năng suất, cá nhân, productivity, personal",
+      "categories": [
+        {
+          "id": "productivity-personal-assistant",
+          "name": "Personal Assistant",
+          "code": "PROD-01",
+          "keywords": "Personal Assistant"
+        },
+        {
+          "id": "productivity-time-management",
+          "name": "Time Management",
+          "code": "PROD-02",
+          "keywords": "Time Management"
+        },
+        {
+          "id": "productivity-calendar-management",
+          "name": "Calendar Management",
+          "code": "PROD-03",
+          "keywords": "Calendar Management"
+        },
+        {
+          "id": "productivity-task-planning",
+          "name": "Task Planning",
+          "code": "PROD-04",
+          "keywords": "Task Planning"
+        },
+        {
+          "id": "productivity-goal-tracking",
+          "name": "Goal Tracking",
+          "code": "PROD-05",
+          "keywords": "Goal Tracking"
+        },
+        {
+          "id": "productivity-habit-tracking",
+          "name": "Habit Tracking",
+          "code": "PROD-06",
+          "keywords": "Habit Tracking"
+        },
+        {
+          "id": "productivity-note-taking",
+          "name": "Note Taking",
+          "code": "PROD-07",
+          "keywords": "Note Taking"
+        },
+        {
+          "id": "productivity-personal-knowledge-management",
+          "name": "Personal Knowledge Management",
+          "code": "PROD-08",
+          "keywords": "Personal Knowledge Management"
+        },
+        {
+          "id": "productivity-personal-finance",
+          "name": "Personal Finance",
+          "code": "PROD-09",
+          "keywords": "Personal Finance"
+        },
+        {
+          "id": "productivity-travel-planning",
+          "name": "Travel Planning",
+          "code": "PROD-10",
+          "keywords": "Travel Planning"
+        },
+        {
+          "id": "productivity-decision-support",
+          "name": "Decision Support",
+          "code": "PROD-11",
+          "keywords": "Decision Support"
+        },
+        {
+          "id": "productivity-reading-assistant",
+          "name": "Reading Assistant",
+          "code": "PROD-12",
+          "keywords": "Reading Assistant"
+        },
+        {
+          "id": "productivity-daily-planning",
+          "name": "Daily Planning",
+          "code": "PROD-13",
+          "keywords": "Daily Planning"
+        },
+        {
+          "id": "productivity-personal-automation",
+          "name": "Personal Automation",
+          "code": "PROD-14",
+          "keywords": "Personal Automation"
+        }
+      ]
+    },
+    {
+      "id": "translation",
+      "name": "Translation & Languages",
+      "code": "LANG",
+      "keywords": "Dịch thuật, ngôn ngữ, translation, language",
+      "categories": [
+        {
+          "id": "translation-text-translation",
+          "name": "Text Translation",
+          "code": "LANG-01",
+          "keywords": "Text Translation"
+        },
+        {
+          "id": "translation-document-translation",
+          "name": "Document Translation",
+          "code": "LANG-02",
+          "keywords": "Document Translation"
+        },
+        {
+          "id": "translation-real-time-translation",
+          "name": "Real-Time Translation",
+          "code": "LANG-03",
+          "keywords": "Real-Time Translation"
+        },
+        {
+          "id": "translation-website-localization",
+          "name": "Website Localization",
+          "code": "LANG-04",
+          "keywords": "Website Localization"
+        },
+        {
+          "id": "translation-software-localization",
+          "name": "Software Localization",
+          "code": "LANG-05",
+          "keywords": "Software Localization"
+        },
+        {
+          "id": "translation-video-translation",
+          "name": "Video Translation",
+          "code": "LANG-06",
+          "keywords": "Video Translation"
+        },
+        {
+          "id": "translation-audio-translation",
+          "name": "Audio Translation",
+          "code": "LANG-07",
+          "keywords": "Audio Translation"
+        },
+        {
+          "id": "translation-subtitle-translation",
+          "name": "Subtitle Translation",
+          "code": "LANG-08",
+          "keywords": "Subtitle Translation"
+        },
+        {
+          "id": "translation-grammar-checking",
+          "name": "Grammar Checking",
+          "code": "LANG-09",
+          "keywords": "Grammar Checking"
+        },
+        {
+          "id": "translation-pronunciation-coaching",
+          "name": "Pronunciation Coaching",
+          "code": "LANG-10",
+          "keywords": "Pronunciation Coaching"
+        },
+        {
+          "id": "translation-multilingual-content",
+          "name": "Multilingual Content",
+          "code": "LANG-11",
+          "keywords": "Multilingual Content"
+        },
+        {
+          "id": "translation-transcription",
+          "name": "Transcription",
+          "code": "LANG-12",
+          "keywords": "Transcription"
+        }
+      ]
+    }
+  ],
+  "types": [
+    {
+      "id": "ai-tool",
+      "name": "AI Tools",
+      "short": "AI Tool",
+      "nameVi": "Công cụ AI",
+      "color": "amber"
+    },
+    {
+      "id": "ai-skill",
+      "name": "AI Skills",
+      "short": "AI Skill",
+      "nameVi": "Kỹ năng AI",
+      "color": "green"
+    },
+    {
+      "id": "ai-agent",
+      "name": "AI Agents",
+      "short": "AI Agent",
+      "nameVi": "Tác nhân AI",
+      "color": "violet"
+    },
+    {
+      "id": "ai-model",
+      "name": "AI Models",
+      "short": "AI Model",
+      "nameVi": "Mô hình AI",
+      "color": "coral"
+    },
+    {
+      "id": "mcp-server",
+      "name": "MCP Servers",
+      "short": "MCP Server",
+      "nameVi": "MCP Server",
+      "color": "blue"
+    },
+    {
+      "id": "prompt",
+      "name": "Prompts",
+      "short": "Prompt",
+      "nameVi": "Prompt",
+      "color": "yellow"
+    },
+    {
+      "id": "workflow",
+      "name": "Workflows",
+      "short": "Workflow",
+      "nameVi": "Quy trình",
+      "color": "teal"
+    },
+    {
+      "id": "plugin",
+      "name": "Plugins",
+      "short": "Plugin",
+      "nameVi": "Plugin",
+      "color": "cyan"
+    },
+    {
+      "id": "extension",
+      "name": "Extensions",
+      "short": "Extension",
+      "nameVi": "Tiện ích mở rộng",
+      "color": "cyan"
+    },
+    {
+      "id": "api",
+      "name": "APIs",
+      "short": "API",
+      "nameVi": "API",
+      "color": "blue"
+    },
+    {
+      "id": "sdk",
+      "name": "SDKs",
+      "short": "SDK",
+      "nameVi": "SDK",
+      "color": "blue"
+    },
+    {
+      "id": "framework",
+      "name": "Frameworks",
+      "short": "Framework",
+      "nameVi": "Framework",
+      "color": "violet"
+    },
+    {
+      "id": "library",
+      "name": "Libraries",
+      "short": "Library",
+      "nameVi": "Thư viện",
+      "color": "blue"
+    },
+    {
+      "id": "github-repo",
+      "name": "GitHub Repositories",
+      "short": "GitHub Repo",
+      "nameVi": "Kho GitHub",
+      "color": "neutral"
+    },
+    {
+      "id": "template",
+      "name": "Templates",
+      "short": "Template",
+      "nameVi": "Mẫu",
+      "color": "neutral"
+    },
+    {
+      "id": "dataset",
+      "name": "Datasets",
+      "short": "Dataset",
+      "nameVi": "Bộ dữ liệu",
+      "color": "green"
+    },
+    {
+      "id": "documentation",
+      "name": "Documentation",
+      "short": "Docs",
+      "nameVi": "Tài liệu",
+      "color": "neutral"
+    },
+    {
+      "id": "tutorial",
+      "name": "Tutorials",
+      "short": "Tutorial",
+      "nameVi": "Hướng dẫn",
+      "color": "green"
+    },
+    {
+      "id": "course",
+      "name": "Courses",
+      "short": "Course",
+      "nameVi": "Khoá học",
+      "color": "green"
+    },
+    {
+      "id": "community",
+      "name": "Communities",
+      "short": "Community",
+      "nameVi": "Cộng đồng",
+      "color": "neutral"
+    },
+    {
+      "id": "benchmark",
+      "name": "Benchmarks",
+      "short": "Benchmark",
+      "nameVi": "Benchmark",
+      "color": "coral"
+    },
+    {
+      "id": "ai-rule",
+      "name": "AI Rules",
+      "short": "AI Rule",
+      "nameVi": "Quy tắc AI",
+      "color": "yellow"
+    },
+    {
+      "id": "ai-hook",
+      "name": "AI Hooks",
+      "short": "AI Hook",
+      "nameVi": "AI Hook",
+      "color": "orange"
+    },
+    {
+      "id": "ai-memory",
+      "name": "AI Memory",
+      "short": "AI Memory",
+      "nameVi": "Bộ nhớ AI",
+      "color": "violet"
+    },
+    {
+      "id": "ai-platform",
+      "name": "AI Platforms",
+      "short": "AI Platform",
+      "nameVi": "Nền tảng AI",
+      "color": "blue"
+    }
+  ],
+  "facets": [
+    {
+      "id": "pricing",
+      "name": "Pricing",
+      "nameVi": "Giá",
+      "options": [
+        {
+          "id": "free",
+          "name": "Free",
+          "nameVi": "Miễn phí"
+        },
+        {
+          "id": "freemium",
+          "name": "Freemium",
+          "nameVi": "Freemium"
+        },
+        {
+          "id": "paid",
+          "name": "Paid",
+          "nameVi": "Trả phí"
+        }
+      ]
+    },
+    {
+      "id": "license",
+      "name": "License",
+      "nameVi": "Giấy phép",
+      "options": [
+        {
+          "id": "open-source",
+          "name": "Open Source",
+          "nameVi": "Mã nguồn mở"
+        },
+        {
+          "id": "proprietary",
+          "name": "Proprietary",
+          "nameVi": "Độc quyền"
+        }
+      ]
+    },
+    {
+      "id": "provider",
+      "name": "Provider",
+      "nameVi": "Nhà cung cấp",
+      "options": [
+        {
+          "id": "anthropic",
+          "name": "Anthropic",
+          "nameVi": "Anthropic"
+        },
+        {
+          "id": "openai",
+          "name": "OpenAI",
+          "nameVi": "OpenAI"
+        },
+        {
+          "id": "google",
+          "name": "Google",
+          "nameVi": "Google"
+        },
+        {
+          "id": "microsoft",
+          "name": "Microsoft",
+          "nameVi": "Microsoft"
+        },
+        {
+          "id": "github",
+          "name": "GitHub",
+          "nameVi": "GitHub"
+        },
+        {
+          "id": "meta",
+          "name": "Meta",
+          "nameVi": "Meta"
+        },
+        {
+          "id": "huggingface",
+          "name": "Hugging Face",
+          "nameVi": "Hugging Face"
+        },
+        {
+          "id": "vercel",
+          "name": "Vercel",
+          "nameVi": "Vercel"
+        },
+        {
+          "id": "aws",
+          "name": "AWS",
+          "nameVi": "AWS"
+        },
+        {
+          "id": "azure",
+          "name": "Azure",
+          "nameVi": "Azure"
+        },
+        {
+          "id": "nvidia",
+          "name": "NVIDIA",
+          "nameVi": "NVIDIA"
+        },
+        {
+          "id": "alibaba",
+          "name": "Alibaba",
+          "nameVi": "Alibaba"
+        },
+        {
+          "id": "deepseek",
+          "name": "DeepSeek",
+          "nameVi": "DeepSeek"
+        },
+        {
+          "id": "tencent",
+          "name": "Tencent",
+          "nameVi": "Tencent"
+        },
+        {
+          "id": "baidu",
+          "name": "Baidu",
+          "nameVi": "Baidu"
+        },
+        {
+          "id": "semgrep",
+          "name": "Semgrep",
+          "nameVi": "Semgrep"
+        },
+        {
+          "id": "trailofbits",
+          "name": "Trail of Bits",
+          "nameVi": "Trail of Bits"
+        },
+        {
+          "id": "anysphere",
+          "name": "Anysphere",
+          "nameVi": "Anysphere"
+        },
+        {
+          "id": "midjourney",
+          "name": "Midjourney",
+          "nameVi": "Midjourney"
+        },
+        {
+          "id": "runway",
+          "name": "Runway",
+          "nameVi": "Runway"
+        },
+        {
+          "id": "suno",
+          "name": "Suno",
+          "nameVi": "Suno"
+        },
+        {
+          "id": "elevenlabs",
+          "name": "ElevenLabs",
+          "nameVi": "ElevenLabs"
+        },
+        {
+          "id": "community",
+          "name": "Community",
+          "nameVi": "Cộng đồng"
+        }
+      ]
+    },
+    {
+      "id": "platforms",
+      "name": "Platform",
+      "nameVi": "Nền tảng",
+      "options": [
+        {
+          "id": "web",
+          "name": "Web",
+          "nameVi": "Web"
+        },
+        {
+          "id": "windows",
+          "name": "Windows",
+          "nameVi": "Windows"
+        },
+        {
+          "id": "macos",
+          "name": "macOS",
+          "nameVi": "macOS"
+        },
+        {
+          "id": "linux",
+          "name": "Linux",
+          "nameVi": "Linux"
+        },
+        {
+          "id": "ios",
+          "name": "iOS",
+          "nameVi": "iOS"
+        },
+        {
+          "id": "android",
+          "name": "Android",
+          "nameVi": "Android"
+        },
+        {
+          "id": "cli",
+          "name": "CLI",
+          "nameVi": "CLI"
+        },
+        {
+          "id": "ide",
+          "name": "IDE",
+          "nameVi": "IDE"
+        },
+        {
+          "id": "cross-platform",
+          "name": "Cross-platform",
+          "nameVi": "Đa nền tảng"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI Compatibility",
+      "nameVi": "Tương thích AI",
+      "options": [
+        {
+          "id": "any",
+          "name": "Any AI",
+          "nameVi": "Mọi AI"
+        },
+        {
+          "id": "claude",
+          "name": "Claude",
+          "nameVi": "Claude"
+        },
+        {
+          "id": "codex",
+          "name": "Codex",
+          "nameVi": "Codex"
+        },
+        {
+          "id": "cursor",
+          "name": "Cursor",
+          "nameVi": "Cursor"
+        },
+        {
+          "id": "gemini",
+          "name": "Gemini",
+          "nameVi": "Gemini"
+        },
+        {
+          "id": "copilot",
+          "name": "Copilot",
+          "nameVi": "Copilot"
+        },
+        {
+          "id": "mcp",
+          "name": "MCP",
+          "nameVi": "MCP"
+        }
+      ]
+    },
+    {
+      "id": "deployment",
+      "name": "Deployment",
+      "nameVi": "Triển khai",
+      "options": [
+        {
+          "id": "cloud",
+          "name": "Cloud",
+          "nameVi": "Đám mây"
+        },
+        {
+          "id": "local",
+          "name": "Local",
+          "nameVi": "Cục bộ"
+        },
+        {
+          "id": "self-hosted",
+          "name": "Self-hosted",
+          "nameVi": "Tự host"
+        },
+        {
+          "id": "hybrid",
+          "name": "Hybrid",
+          "nameVi": "Kết hợp"
+        }
+      ]
+    },
+    {
+      "id": "popularity",
+      "name": "Popularity",
+      "nameVi": "Độ phổ biến",
+      "options": [
+        {
+          "id": "high",
+          "name": "High",
+          "nameVi": "Cao"
+        },
+        {
+          "id": "medium",
+          "name": "Medium",
+          "nameVi": "Trung bình"
+        },
+        {
+          "id": "niche",
+          "name": "Niche",
+          "nameVi": "Ngách"
+        }
+      ]
+    },
+    {
+      "id": "verification",
+      "name": "Verification",
+      "nameVi": "Xác minh",
+      "options": [
+        {
+          "id": "official",
+          "name": "Official",
+          "nameVi": "Chính thức"
+        },
+        {
+          "id": "community",
+          "name": "Community",
+          "nameVi": "Cộng đồng"
+        },
+        {
+          "id": "verified",
+          "name": "Verified",
+          "nameVi": "Đã xác minh"
+        },
+        {
+          "id": "unverified",
+          "name": "Unverified",
+          "nameVi": "Chưa xác minh"
+        }
+      ]
+    },
+    {
+      "id": "security",
+      "name": "Security",
+      "nameVi": "Bảo mật",
+      "options": [
+        {
+          "id": "audited",
+          "name": "Audited",
+          "nameVi": "Đã audit"
+        },
+        {
+          "id": "unaudited",
+          "name": "Not audited",
+          "nameVi": "Chưa audit"
+        },
+        {
+          "id": "unknown",
+          "name": "Unknown",
+          "nameVi": "Chưa rõ"
+        }
+      ]
+    },
+    {
+      "id": "difficulty",
+      "name": "Difficulty",
+      "nameVi": "Độ khó",
+      "options": [
+        {
+          "id": "beginner",
+          "name": "Beginner",
+          "nameVi": "Cơ bản"
+        },
+        {
+          "id": "intermediate",
+          "name": "Intermediate",
+          "nameVi": "Trung cấp"
+        },
+        {
+          "id": "advanced",
+          "name": "Advanced",
+          "nameVi": "Nâng cao"
+        }
+      ]
+    },
+    {
+      "id": "languages",
+      "name": "Language",
+      "nameVi": "Ngôn ngữ",
+      "options": [
+        {
+          "id": "vi",
+          "name": "Vietnamese",
+          "nameVi": "Tiếng Việt"
+        },
+        {
+          "id": "en",
+          "name": "English",
+          "nameVi": "Tiếng Anh"
+        },
+        {
+          "id": "zh",
+          "name": "Chinese",
+          "nameVi": "Tiếng Trung"
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "name": "Status",
+      "nameVi": "Trạng thái",
+      "options": [
+        {
+          "id": "active",
+          "name": "Active",
+          "nameVi": "Đang hoạt động"
+        },
+        {
+          "id": "beta",
+          "name": "Beta",
+          "nameVi": "Beta"
+        },
+        {
+          "id": "deprecated",
+          "name": "Deprecated",
+          "nameVi": "Ngừng"
+        }
+      ]
+    },
+    {
+      "id": "updated",
+      "name": "Last Updated",
+      "nameVi": "Cập nhật cuối",
+      "options": [
+        {
+          "id": "2026-12",
+          "name": "12.2026",
+          "nameVi": "12.2026"
+        },
+        {
+          "id": "2026-11",
+          "name": "11.2026",
+          "nameVi": "11.2026"
+        },
+        {
+          "id": "2026-10",
+          "name": "10.2026",
+          "nameVi": "10.2026"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "name": "AI SDK",
+      "desc": "SDK TypeScript để dựng chatbot, streaming UI và generative UI với hầu hết model.",
+      "descEn": "TypeScript SDK for chatbots, streaming UI, and generative UI across model providers.",
+      "url": "https://github.com/vercel/ai",
+      "owner": "vercel",
+      "repo": "ai",
+      "categories": [
+        "developer-frontend-developer"
+      ],
+      "types": [
+        "sdk",
+        "library"
+      ],
+      "tags": [
+        "typescript",
+        "react",
+        "nextjs",
+        "streaming",
+        "generative-ui",
+        "chatbot"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "vercel"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "vercel",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-001"
+    },
+    {
+      "name": "screenshot-to-code",
+      "desc": "Biến screenshot hoặc video thành HTML, Tailwind, React, Vue bằng AI.",
+      "descEn": "Turn screenshots or videos into HTML, Tailwind, React, or Vue with AI.",
+      "url": "https://github.com/abi/screenshot-to-code",
+      "owner": "abi",
+      "repo": "screenshot-to-code",
+      "categories": [
+        "developer-frontend-developer"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "html",
+        "tailwind",
+        "react",
+        "vue",
+        "design-to-code"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-002"
+    },
+    {
+      "name": "Onlook",
+      "desc": "Visual editor mã nguồn mở: chat để sửa React/Tailwind ngay trên canvas.",
+      "descEn": "Open-source visual editor: chat to edit React/Tailwind directly on the canvas.",
+      "url": "https://github.com/onlook-dev/onlook",
+      "owner": "onlook-dev",
+      "repo": "onlook",
+      "categories": [
+        "developer-frontend-developer"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "react",
+        "tailwind",
+        "visual-editor",
+        "design"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-003"
+    },
+    {
+      "name": "OpenUI",
+      "desc": "Mô tả giao diện bằng ngôn ngữ tự nhiên, render thành HTML/CSS.",
+      "descEn": "Describe an interface in natural language and render it as HTML/CSS.",
+      "url": "https://github.com/wandb/openui",
+      "owner": "wandb",
+      "repo": "openui",
+      "categories": [
+        "developer-frontend-developer"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "html",
+        "css",
+        "ui",
+        "generator"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-004"
+    },
+    {
+      "name": "Web Artifacts Builder",
+      "desc": "Skill đóng gói artifact HTML/React tự chứa để agent dựng UI nhanh.",
+      "descEn": "Skill for packaging self-contained HTML/React artifacts so agents can build UI fast.",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
+      "owner": "anthropics",
+      "repo": "skills",
+      "categories": [
+        "developer-frontend-developer"
+      ],
+      "types": [
+        "ai-skill"
+      ],
+      "tags": [
+        "html",
+        "react",
+        "artifact",
+        "ui"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "anthropic",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-005"
+    },
+    {
+      "name": "Builder.io",
+      "desc": "Nền tảng visual development có AI, xuất code React/Next.js.",
+      "descEn": "AI-assisted visual development platform that exports React/Next.js code.",
+      "url": "https://github.com/builderio/builder",
+      "owner": "builderio",
+      "repo": "builder",
+      "categories": [
+        "developer-frontend-developer"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "react",
+        "nextjs",
+        "visual-editor",
+        "cms"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-006"
+    },
+    {
+      "name": "Frontend Developer",
+      "desc": "Subagent UI/UX với React, Vue, Angular cho task frontend end-to-end.",
+      "descEn": "UI/UX subagent for React, Vue, and Angular frontend work.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/frontend-developer.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-frontend-developer"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "react",
+        "vue",
+        "angular",
+        "subagent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "FE"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-007"
+    },
+    {
+      "name": "Next.js Developer",
+      "desc": "Subagent Next.js 14+: App Router, server actions, RSC.",
+      "descEn": "Next.js 14+ subagent: App Router, server actions, RSC.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/nextjs-developer.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-frontend-developer"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "nextjs",
+        "app-router",
+        "rsc",
+        "subagent"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "nextdotjs"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-008"
+    },
+    {
+      "name": "FastMCP",
+      "desc": "Cách nhanh nhất để viết MCP server bằng Python, ít boilerplate.",
+      "descEn": "The fastest way to build MCP servers in Python with minimal boilerplate.",
+      "url": "https://github.com/jlowin/fastmcp",
+      "owner": "jlowin",
+      "repo": "fastmcp",
+      "categories": [
+        "developer-backend-developer",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "framework",
+        "library"
+      ],
+      "tags": [
+        "python",
+        "mcp",
+        "server",
+        "async"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "python"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-009"
+    },
+    {
+      "name": "FastAPI-MCP",
+      "desc": "Expose endpoint FastAPI thành MCP tool, giữ nguyên auth và docs.",
+      "descEn": "Expose FastAPI endpoints as MCP tools while keeping auth and docs.",
+      "url": "https://github.com/tadata-org/fastapi_mcp",
+      "owner": "tadata-org",
+      "repo": "fastapi_mcp",
+      "categories": [
+        "developer-backend-developer",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "library",
+        "ai-tool"
+      ],
+      "tags": [
+        "python",
+        "fastapi",
+        "mcp",
+        "api"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "fastapi"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-010"
+    },
+    {
+      "name": "MCP Python SDK",
+      "desc": "SDK chính thức để xây MCP client/server bằng Python.",
+      "descEn": "Official SDK for building MCP clients and servers in Python.",
+      "url": "https://github.com/modelcontextprotocol/python-sdk",
+      "owner": "modelcontextprotocol",
+      "repo": "python-sdk",
+      "categories": [
+        "developer-backend-developer",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "sdk",
+        "library"
+      ],
+      "tags": [
+        "python",
+        "mcp",
+        "sdk",
+        "server"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "modelcontextprotocol"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-011"
+    },
+    {
+      "name": "MCP TypeScript SDK",
+      "desc": "SDK chính thức để xây MCP client/server bằng TypeScript.",
+      "descEn": "Official SDK for building MCP clients and servers in TypeScript.",
+      "url": "https://github.com/modelcontextprotocol/typescript-sdk",
+      "owner": "modelcontextprotocol",
+      "repo": "typescript-sdk",
+      "categories": [
+        "developer-backend-developer",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "sdk",
+        "library"
+      ],
+      "tags": [
+        "typescript",
+        "mcp",
+        "sdk",
+        "server"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "typescript"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-012"
+    },
+    {
+      "name": "MCP Builder",
+      "desc": "Skill hướng dẫn agent thiết kế và xây MCP server đúng chuẩn.",
+      "descEn": "Skill that guides agents to design and build production-grade MCP servers.",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/mcp-builder",
+      "owner": "anthropics",
+      "repo": "skills",
+      "categories": [
+        "developer-backend-developer",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "ai-skill"
+      ],
+      "tags": [
+        "mcp",
+        "server",
+        "skill",
+        "anthropic"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "anthropic",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-013"
+    },
+    {
+      "name": "Django Developer",
+      "desc": "Subagent Django 4+: model, view, ORM, API và test.",
+      "descEn": "Django 4+ subagent: models, views, ORM, APIs, and tests.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/02-language-specialists/django-developer.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-backend-developer"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "python",
+        "django",
+        "orm",
+        "subagent"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "django"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-014"
+    },
+    {
+      "name": "n8n",
+      "desc": "Automation workflow có node AI agent, self-host được.",
+      "descEn": "Self-hostable workflow automation with AI agent nodes.",
+      "url": "https://github.com/n8n-io/n8n",
+      "owner": "n8n-io",
+      "repo": "n8n",
+      "categories": [
+        "developer-backend-developer",
+        "automation-workflow-automation",
+        "business-business-automation",
+        "marketing-marketing-automation"
+      ],
+      "types": [
+        "workflow",
+        "ai-platform"
+      ],
+      "tags": [
+        "workflow",
+        "automation",
+        "agent",
+        "self-host"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "n8n"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-015"
+    },
+    {
+      "name": "Backend Developer",
+      "desc": "Subagent backend: API, scalability, database và bảo mật.",
+      "descEn": "Backend subagent for APIs, scalability, databases, and security.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/backend-developer.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-backend-developer"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "api",
+        "scalability",
+        "database",
+        "subagent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "BE"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-016"
+    },
+    {
+      "name": "Claude Code",
+      "desc": "Agentic coding CLI: đọc repo, sửa code, chạy test, commit.",
+      "descEn": "Agentic coding CLI: reads repos, edits code, runs tests, and commits.",
+      "url": "https://github.com/anthropics/claude-code",
+      "owner": "anthropics",
+      "repo": "claude-code",
+      "categories": [
+        "developer-full-stack-developer",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "ai-tool",
+        "ai-agent",
+        "plugin"
+      ],
+      "tags": [
+        "cli",
+        "agent",
+        "coding",
+        "terminal"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "anthropic",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "cli"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-017"
+    },
+    {
+      "name": "Codex CLI",
+      "desc": "Coding agent CLI mã nguồn mở của OpenAI, chạy local.",
+      "descEn": "Open-source coding agent CLI from OpenAI that runs locally.",
+      "url": "https://github.com/openai/codex",
+      "owner": "openai",
+      "repo": "codex",
+      "categories": [
+        "developer-full-stack-developer",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "ai-tool",
+        "ai-agent"
+      ],
+      "tags": [
+        "cli",
+        "agent",
+        "coding",
+        "openai"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "openai",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "cli"
+        ],
+        "ai": [
+          "codex"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-018"
+    },
+    {
+      "name": "Gemini CLI",
+      "desc": "Agent CLI mã nguồn mở của Google, tích hợp Gemini.",
+      "descEn": "Open-source agent CLI from Google with Gemini integration.",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "owner": "google-gemini",
+      "repo": "gemini-cli",
+      "categories": [
+        "developer-full-stack-developer",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "ai-tool",
+        "ai-agent"
+      ],
+      "tags": [
+        "cli",
+        "agent",
+        "coding",
+        "gemini"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "googlegemini"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "google",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "cli"
+        ],
+        "ai": [
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-019"
+    },
+    {
+      "name": "Aider",
+      "desc": "Pair programming trong terminal, hiểu git và sửa nhiều file.",
+      "descEn": "Terminal pair programmer that understands git and edits multiple files.",
+      "url": "https://github.com/Aider-AI/aider",
+      "owner": "Aider-AI",
+      "repo": "aider",
+      "categories": [
+        "developer-full-stack-developer",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "ai-tool",
+        "ai-agent"
+      ],
+      "tags": [
+        "cli",
+        "pair-programming",
+        "git",
+        "coding"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "cli"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-020"
+    },
+    {
+      "name": "Cline",
+      "desc": "Coding agent trong VS Code: plan, edit, terminal.",
+      "descEn": "VS Code coding agent: plan, edit, and run terminal commands.",
+      "url": "https://github.com/cline/cline",
+      "owner": "cline",
+      "repo": "cline",
+      "categories": [
+        "developer-full-stack-developer",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "ai-tool",
+        "ai-agent",
+        "extension"
+      ],
+      "tags": [
+        "vscode",
+        "agent",
+        "coding",
+        "extension"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "ide"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-021"
+    },
+    {
+      "name": "Continue",
+      "desc": "IDE assistant mã nguồn mở, dùng model local hoặc cloud.",
+      "descEn": "Open-source IDE assistant that works with local or cloud models.",
+      "url": "https://github.com/continuedev/continue",
+      "owner": "continuedev",
+      "repo": "continue",
+      "categories": [
+        "developer-full-stack-developer",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "ai-tool",
+        "ai-agent",
+        "extension"
+      ],
+      "tags": [
+        "ide",
+        "assistant",
+        "local-model",
+        "extension"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "ide"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-022"
+    },
+    {
+      "name": "bolt.diy",
+      "desc": "AI app builder chạy local: prompt → full-stack app.",
+      "descEn": "Local AI app builder: prompt to full-stack app.",
+      "url": "https://github.com/stackblitz-labs/bolt.diy",
+      "owner": "stackblitz-labs",
+      "repo": "bolt.diy",
+      "categories": [
+        "developer-full-stack-developer",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "ai-tool",
+        "ai-agent"
+      ],
+      "tags": [
+        "app-builder",
+        "fullstack",
+        "local",
+        "prompt"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-023"
+    },
+    {
+      "name": "Dyad",
+      "desc": "App builder AI local, không cần cloud, chỉnh code trực tiếp.",
+      "descEn": "Local AI app builder with direct code editing and no cloud requirement.",
+      "url": "https://github.com/dyad-sh/dyad",
+      "owner": "dyad-sh",
+      "repo": "dyad",
+      "categories": [
+        "developer-full-stack-developer",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "ai-tool",
+        "ai-agent"
+      ],
+      "tags": [
+        "app-builder",
+        "local",
+        "fullstack",
+        "electron"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-024"
+    },
+    {
+      "name": "Fullstack Developer",
+      "desc": "Subagent phát triển feature end-to-end, frontend + backend.",
+      "descEn": "Subagent for end-to-end feature development across frontend and backend.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/fullstack-developer.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-full-stack-developer"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "fullstack",
+        "feature",
+        "subagent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "FS"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-025"
+    },
+    {
+      "name": "Android Skills",
+      "desc": "Bộ skill chính thức cho Android, theo workflow của Google.",
+      "descEn": "Official Android skill set following Google's workflows.",
+      "url": "https://github.com/android/skills",
+      "owner": "android",
+      "repo": "skills",
+      "categories": [
+        "developer-mobile-developer"
+      ],
+      "types": [
+        "ai-skill"
+      ],
+      "tags": [
+        "android",
+        "kotlin",
+        "jetpack-compose",
+        "skill"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "android"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "google",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-026"
+    },
+    {
+      "name": "Expo Skills",
+      "desc": "Skill chính thức của Expo cho app React Native.",
+      "descEn": "Official Expo skills for React Native apps.",
+      "url": "https://github.com/expo/skills",
+      "owner": "expo",
+      "repo": "skills",
+      "categories": [
+        "developer-mobile-developer"
+      ],
+      "types": [
+        "ai-skill"
+      ],
+      "tags": [
+        "expo",
+        "react-native",
+        "mobile",
+        "skill"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "expo"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-027"
+    },
+    {
+      "name": "SwiftUI Agent Skill",
+      "desc": "Skill SwiftUI: state, composition, performance, Liquid Glass.",
+      "descEn": "SwiftUI skill covering state, composition, performance, and Liquid Glass.",
+      "url": "https://github.com/AvdLee/SwiftUI-Agent-Skill",
+      "owner": "AvdLee",
+      "repo": "SwiftUI-Agent-Skill",
+      "categories": [
+        "developer-mobile-developer"
+      ],
+      "types": [
+        "ai-skill"
+      ],
+      "tags": [
+        "swiftui",
+        "ios",
+        "swift",
+        "skill"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "swift"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-028"
+    },
+    {
+      "name": "MobileBuildMCP",
+      "desc": "MCP build, test và chạy app iOS/macOS từ agent (trước là XcodeBuildMCP).",
+      "descEn": "MCP server to build, test, and run iOS/macOS apps from an agent (formerly XcodeBuildMCP).",
+      "url": "https://github.com/getsentry/MobileBuildMCP",
+      "owner": "getsentry",
+      "repo": "MobileBuildMCP",
+      "categories": [
+        "developer-mobile-developer",
+        "automation-mcp-integration",
+        "developer-qa-tester"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "xcode",
+        "ios",
+        "macos",
+        "mcp",
+        "build"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "xcode"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-029"
+    },
+    {
+      "name": "Mobile MCP",
+      "desc": "Điều khiển thiết bị iOS/Android thật hoặc giả lập từ agent.",
+      "descEn": "Control real or simulated iOS/Android devices from an agent.",
+      "url": "https://github.com/mobile-next/mobile-mcp",
+      "owner": "mobile-next",
+      "repo": "mobile-mcp",
+      "categories": [
+        "developer-mobile-developer",
+        "automation-mcp-integration",
+        "developer-qa-tester"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "ios",
+        "android",
+        "emulator",
+        "mcp",
+        "automation"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-030"
+    },
+    {
+      "name": "Flutter MCP Toolkit",
+      "desc": "Inspect và điều khiển app Flutter đang chạy từ AI assistant.",
+      "descEn": "Inspect and drive a running Flutter app from an AI assistant.",
+      "url": "https://github.com/Arenukvern/mcp_flutter",
+      "owner": "Arenukvern",
+      "repo": "mcp_flutter",
+      "categories": [
+        "developer-mobile-developer",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "flutter",
+        "dart",
+        "mcp",
+        "debug"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "flutter"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-031"
+    },
+    {
+      "name": "Mobile Developer",
+      "desc": "Subagent mobile đa nền tảng: iOS, Android, RN, Flutter.",
+      "descEn": "Cross-platform mobile subagent: iOS, Android, RN, Flutter.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/mobile-developer.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-mobile-developer"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "ios",
+        "android",
+        "react-native",
+        "flutter",
+        "subagent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "MB"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-032"
+    },
+    {
+      "name": "Playwright MCP",
+      "desc": "MCP chính thức: agent điều khiển browser qua accessibility tree.",
+      "descEn": "Official MCP server that lets agents drive browsers via accessibility trees.",
+      "url": "https://github.com/microsoft/playwright-mcp",
+      "owner": "microsoft",
+      "repo": "playwright-mcp",
+      "categories": [
+        "developer-qa-tester",
+        "automation-mcp-integration",
+        "automation-browser-automation"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "browser",
+        "test",
+        "e2e",
+        "automation",
+        "mcp"
+      ],
+      "icon": {
+        "t": "image",
+        "src": "assets/playwright-logo.svg"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "microsoft",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-033"
+    },
+    {
+      "name": "Playwright",
+      "desc": "Framework E2E phổ biến, nền tảng của hầu hết AI browser testing.",
+      "descEn": "Popular E2E framework and the foundation of most AI browser testing.",
+      "url": "https://github.com/microsoft/playwright",
+      "owner": "microsoft",
+      "repo": "playwright",
+      "categories": [
+        "developer-qa-tester",
+        "automation-browser-automation"
+      ],
+      "types": [
+        "framework",
+        "library"
+      ],
+      "tags": [
+        "browser",
+        "test",
+        "e2e",
+        "automation"
+      ],
+      "icon": {
+        "t": "image",
+        "src": "assets/playwright-logo.svg"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "microsoft",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-034"
+    },
+    {
+      "name": "Webapp Testing",
+      "desc": "Skill test web app bằng Playwright: click, chụp màn hình, kiểm tra.",
+      "descEn": "Skill for testing web apps with Playwright: clicks, screenshots, checks.",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
+      "owner": "anthropics",
+      "repo": "skills",
+      "categories": [
+        "developer-qa-tester",
+        "automation-browser-automation"
+      ],
+      "types": [
+        "ai-skill"
+      ],
+      "tags": [
+        "playwright",
+        "test",
+        "browser",
+        "skill"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "anthropic",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-035"
+    },
+    {
+      "name": "Browser Use",
+      "desc": "Cho LLM điều khiển browser như người dùng thật.",
+      "descEn": "Let LLMs control a browser like a real user.",
+      "url": "https://github.com/browser-use/browser-use",
+      "owner": "browser-use",
+      "repo": "browser-use",
+      "categories": [
+        "developer-qa-tester",
+        "automation-browser-automation"
+      ],
+      "types": [
+        "library",
+        "ai-agent"
+      ],
+      "tags": [
+        "browser",
+        "agent",
+        "automation",
+        "python"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-036"
+    },
+    {
+      "name": "Midscene",
+      "desc": "UI automation bằng AI: mô tả bằng ngôn ngữ tự nhiên.",
+      "descEn": "AI UI automation described in natural language.",
+      "url": "https://github.com/web-infra-dev/midscene",
+      "owner": "web-infra-dev",
+      "repo": "midscene",
+      "categories": [
+        "developer-qa-tester",
+        "automation-browser-automation"
+      ],
+      "types": [
+        "library",
+        "ai-tool"
+      ],
+      "tags": [
+        "ui",
+        "automation",
+        "vision",
+        "test"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-037"
+    },
+    {
+      "name": "Playwright MCP (EA)",
+      "desc": "MCP Playwright cộng đồng với nhiều tool bổ sung.",
+      "descEn": "Community Playwright MCP server with extra tools.",
+      "url": "https://github.com/executeautomation/mcp-playwright",
+      "owner": "executeautomation",
+      "repo": "mcp-playwright",
+      "categories": [
+        "developer-qa-tester",
+        "automation-mcp-integration",
+        "automation-browser-automation"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "playwright",
+        "browser",
+        "mcp",
+        "test"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-038"
+    },
+    {
+      "name": "QA Expert",
+      "desc": "Subagent test automation: chiến lược test, case, coverage.",
+      "descEn": "Test automation subagent: strategy, cases, coverage.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/04-quality-security/qa-expert.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-qa-tester"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "qa",
+        "test",
+        "automation",
+        "coverage",
+        "subagent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "QA"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-039"
+    },
+    {
+      "name": "Frontend Design",
+      "desc": "Skill thiết kế frontend: typography, palette, layout, tránh template.",
+      "descEn": "Frontend design skill: typography, palette, layout, avoiding templates.",
+      "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
+      "owner": "anthropics",
+      "repo": "skills",
+      "categories": [
+        "developer-ui-ux-designer",
+        "graphic-ui-design",
+        "graphic-ux-design",
+        "graphic-web-design",
+        "graphic-design-system"
+      ],
+      "types": [
+        "ai-skill"
+      ],
+      "tags": [
+        "design",
+        "ui",
+        "typography",
+        "frontend",
+        "skill"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "anthropic",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-040"
+    },
+    {
+      "name": "UI UX Pro Max",
+      "desc": "Skill UI/UX: design system, palette, typography, UX guideline.",
+      "descEn": "UI/UX skill: design systems, palettes, typography, UX guidelines.",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "repo": "ui-ux-pro-max-skill",
+      "categories": [
+        "developer-ui-ux-designer",
+        "graphic-ui-design",
+        "graphic-ux-design",
+        "graphic-web-design",
+        "graphic-design-system"
+      ],
+      "types": [
+        "ai-skill"
+      ],
+      "tags": [
+        "ui",
+        "ux",
+        "design-system",
+        "palette",
+        "skill"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-041"
+    },
+    {
+      "name": "Magic MCP",
+      "desc": "Tạo component UI đẹp từ prompt, tích hợp thẳng vào IDE.",
+      "descEn": "Generate polished UI components from prompts inside your IDE.",
+      "url": "https://github.com/21st-dev/magic-mcp",
+      "owner": "21st-dev",
+      "repo": "magic-mcp",
+      "categories": [
+        "developer-ui-ux-designer",
+        "graphic-ui-design",
+        "graphic-ux-design",
+        "graphic-web-design",
+        "graphic-design-system",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "ui",
+        "component",
+        "mcp",
+        "generator"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-042"
+    },
+    {
+      "name": "Figma Context MCP",
+      "desc": "Đưa metadata thiết kế Figma vào agent để code đúng layout.",
+      "descEn": "Bring Figma design metadata into agents so code matches the layout.",
+      "url": "https://github.com/GLips/Figma-Context-MCP",
+      "owner": "GLips",
+      "repo": "Figma-Context-MCP",
+      "categories": [
+        "developer-ui-ux-designer",
+        "graphic-ui-design",
+        "graphic-ux-design",
+        "graphic-web-design",
+        "graphic-design-system",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "figma",
+        "design",
+        "mcp",
+        "layout"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "figma"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-043"
+    },
+    {
+      "name": "shadcn/ui MCP",
+      "desc": "Tra component, demo và code shadcn/ui ngay trong agent.",
+      "descEn": "Browse components, demos, and shadcn/ui code inside agents.",
+      "url": "https://github.com/Jpisnice/shadcn-ui-mcp-server",
+      "owner": "Jpisnice",
+      "repo": "shadcn-ui-mcp-server",
+      "categories": [
+        "developer-ui-ux-designer",
+        "graphic-ui-design",
+        "graphic-ux-design",
+        "graphic-web-design",
+        "graphic-design-system",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "shadcn",
+        "ui",
+        "component",
+        "mcp"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "shadcnui"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-044"
+    },
+    {
+      "name": "Contains Studio Agents",
+      "desc": "Bộ agent design, product và engineering cho studio.",
+      "descEn": "Design, product, and engineering agents for studios.",
+      "url": "https://github.com/contains-studio/agents",
+      "owner": "contains-studio",
+      "repo": "agents",
+      "categories": [
+        "developer-ui-ux-designer",
+        "graphic-ui-design",
+        "graphic-ux-design",
+        "graphic-web-design",
+        "graphic-design-system"
+      ],
+      "types": [
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "agents",
+        "design",
+        "product",
+        "studio"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-045"
+    },
+    {
+      "name": "make-real",
+      "desc": "Biến bản vẽ tay thành giao diện web bằng AI.",
+      "descEn": "Turn hand-drawn sketches into web interfaces.",
+      "url": "https://github.com/tldraw/make-real",
+      "owner": "tldraw",
+      "repo": "make-real",
+      "categories": [
+        "developer-ui-ux-designer",
+        "graphic-ui-design",
+        "graphic-ux-design",
+        "graphic-web-design",
+        "graphic-design-system"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "sketch",
+        "ui",
+        "design",
+        "web"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-046"
+    },
+    {
+      "name": "UI Designer",
+      "desc": "Subagent thiết kế visual và interaction cho sản phẩm.",
+      "descEn": "Subagent for visual and interaction design.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/ui-designer.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-ui-ux-designer",
+        "graphic-ui-design",
+        "graphic-ux-design",
+        "graphic-web-design",
+        "graphic-design-system"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "ui",
+        "ux",
+        "design",
+        "subagent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "UX"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-047"
+    },
+    {
+      "name": "Semgrep Skills",
+      "desc": "Skill code-security: OWASP Top 10, secure coding cho 15+ ngôn ngữ.",
+      "descEn": "Code-security skills covering OWASP Top 10 and secure coding in 15+ languages.",
+      "url": "https://github.com/semgrep/skills",
+      "owner": "semgrep",
+      "repo": "skills",
+      "categories": [
+        "developer-security-engineer",
+        "cybersecurity-security-auditing",
+        "cybersecurity-vulnerability-assessment",
+        "cybersecurity-source-code-security"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "security",
+        "sast",
+        "owasp",
+        "secure-coding",
+        "skill"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "semgrep",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "beta",
+        "updated": "2026-12"
+      },
+      "id": "res-048"
+    },
+    {
+      "name": "Trail of Bits Skills",
+      "desc": "Marketplace skill bảo mật: audit, testing, reverse engineering.",
+      "descEn": "Security skills marketplace for audits, testing, and reverse engineering.",
+      "url": "https://github.com/trailofbits/skills",
+      "owner": "trailofbits",
+      "repo": "skills",
+      "categories": [
+        "developer-security-engineer",
+        "cybersecurity-security-auditing",
+        "cybersecurity-vulnerability-assessment",
+        "cybersecurity-penetration-testing",
+        "cybersecurity-digital-forensics"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "security",
+        "audit",
+        "reverse-engineering",
+        "skill"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "trailofbits",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-049"
+    },
+    {
+      "name": "REA — Reverse Engineer Anything",
+      "desc": "Skill + MCP để reverse engineering binary, app và runtime behavior.",
+      "descEn": "Skill + MCP for reverse engineering binaries, apps, and runtime behavior.",
+      "url": "https://github.com/morluto/rea",
+      "owner": "morluto",
+      "repo": "rea",
+      "categories": [
+        "developer-security-engineer",
+        "cybersecurity-security-auditing",
+        "cybersecurity-vulnerability-assessment",
+        "cybersecurity-digital-forensics",
+        "cybersecurity-malware-analysis"
+      ],
+      "types": [
+        "ai-skill",
+        "mcp-server",
+        "github-repo"
+      ],
+      "tags": [
+        "reverse-engineering",
+        "binary",
+        "runtime",
+        "mcp",
+        "skill"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-050"
+    },
+    {
+      "name": "Claude Code Security Review",
+      "desc": "GitHub Action review bảo mật PR bằng Claude.",
+      "descEn": "GitHub Action that reviews pull requests for security issues with Claude.",
+      "url": "https://github.com/anthropics/claude-code-security-review",
+      "owner": "anthropics",
+      "repo": "claude-code-security-review",
+      "categories": [
+        "developer-security-engineer",
+        "cybersecurity-security-auditing",
+        "cybersecurity-vulnerability-assessment",
+        "cybersecurity-source-code-security",
+        "cybersecurity-security-reporting"
+      ],
+      "types": [
+        "ai-tool",
+        "plugin"
+      ],
+      "tags": [
+        "security",
+        "review",
+        "pr",
+        "github-action"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "anthropic",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-051"
+    },
+    {
+      "name": "CodeQL",
+      "desc": "Semantic code analysis engine của GitHub.",
+      "descEn": "GitHub's semantic code analysis engine.",
+      "url": "https://github.com/github/codeql",
+      "owner": "github",
+      "repo": "codeql",
+      "categories": [
+        "developer-security-engineer",
+        "cybersecurity-security-auditing",
+        "cybersecurity-vulnerability-assessment",
+        "cybersecurity-source-code-security"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "sast",
+        "security",
+        "code-analysis",
+        "github"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "github"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "github",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-052"
+    },
+    {
+      "name": "Semgrep",
+      "desc": "SAST nhanh, rule dễ viết, chạy local hoặc CI.",
+      "descEn": "Fast SAST with easy rules, locally or in CI.",
+      "url": "https://github.com/semgrep/semgrep",
+      "owner": "semgrep",
+      "repo": "semgrep",
+      "categories": [
+        "developer-security-engineer",
+        "cybersecurity-security-auditing",
+        "cybersecurity-vulnerability-assessment",
+        "cybersecurity-source-code-security",
+        "cybersecurity-web-application-security"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "sast",
+        "security",
+        "ci",
+        "rules"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "SG"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "semgrep",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-053"
+    },
+    {
+      "name": "Trivy",
+      "desc": "Quét vulnerability, secret và misconfig cho container, IaC.",
+      "descEn": "Scan containers and IaC for vulnerabilities, secrets, and misconfigurations.",
+      "url": "https://github.com/aquasecurity/trivy",
+      "owner": "aquasecurity",
+      "repo": "trivy",
+      "categories": [
+        "developer-security-engineer",
+        "cybersecurity-security-auditing",
+        "cybersecurity-vulnerability-assessment",
+        "cybersecurity-dependency-scanning",
+        "cybersecurity-cloud-security"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "vulnerability",
+        "container",
+        "iac",
+        "secret",
+        "scan"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-054"
+    },
+    {
+      "name": "Gitleaks",
+      "desc": "Phát hiện secret lộ trong git history và code.",
+      "descEn": "Detect leaked secrets in git history and code.",
+      "url": "https://github.com/gitleaks/gitleaks",
+      "owner": "gitleaks",
+      "repo": "gitleaks",
+      "categories": [
+        "developer-security-engineer",
+        "cybersecurity-security-auditing",
+        "cybersecurity-vulnerability-assessment",
+        "cybersecurity-secret-detection"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "secret",
+        "git",
+        "scan",
+        "ci"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-055"
+    },
+    {
+      "name": "Nuclei",
+      "desc": "Template-based scanning cho web app, API và cloud.",
+      "descEn": "Template-based scanning for web apps, APIs, and cloud.",
+      "url": "https://github.com/projectdiscovery/nuclei",
+      "owner": "projectdiscovery",
+      "repo": "nuclei",
+      "categories": [
+        "developer-security-engineer",
+        "cybersecurity-security-auditing",
+        "cybersecurity-vulnerability-assessment",
+        "cybersecurity-penetration-testing",
+        "cybersecurity-web-application-security"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "dast",
+        "scan",
+        "templates",
+        "api"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-056"
+    },
+    {
+      "name": "Checkov",
+      "desc": "IaC security scan cho Terraform, Kubernetes, Dockerfile.",
+      "descEn": "IaC security scanning for Terraform, Kubernetes, and Dockerfiles.",
+      "url": "https://github.com/bridgecrewio/checkov",
+      "owner": "bridgecrewio",
+      "repo": "checkov",
+      "categories": [
+        "developer-security-engineer",
+        "cybersecurity-security-auditing",
+        "cybersecurity-vulnerability-assessment",
+        "cybersecurity-cloud-security",
+        "cybersecurity-compliance-auditing"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "iac",
+        "terraform",
+        "kubernetes",
+        "policy",
+        "scan"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-057"
+    },
+    {
+      "name": "Grype",
+      "desc": "Quét vulnerability từ SBOM và container image.",
+      "descEn": "Scan SBOMs and container images for vulnerabilities.",
+      "url": "https://github.com/anchore/grype",
+      "owner": "anchore",
+      "repo": "grype",
+      "categories": [
+        "developer-security-engineer",
+        "cybersecurity-security-auditing",
+        "cybersecurity-vulnerability-assessment",
+        "cybersecurity-dependency-scanning"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "vulnerability",
+        "sbom",
+        "container",
+        "scan"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-058"
+    },
+    {
+      "name": "Snyk CLI",
+      "desc": "Scan dependency, container và code, tích hợp CI.",
+      "descEn": "Scan dependencies, containers, and code with CI integration.",
+      "url": "https://github.com/snyk/cli",
+      "owner": "snyk",
+      "repo": "cli",
+      "categories": [
+        "developer-security-engineer",
+        "cybersecurity-security-auditing",
+        "cybersecurity-vulnerability-assessment",
+        "cybersecurity-dependency-scanning"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "dependency",
+        "vulnerability",
+        "container",
+        "ci"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "snyk"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "cli"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-059"
+    },
+    {
+      "name": "TruffleHog",
+      "desc": "Tìm và verify secret trong repo, CI và filesystem.",
+      "descEn": "Find and verify secrets across repos, CI, and filesystems.",
+      "url": "https://github.com/trufflesecurity/trufflehog",
+      "owner": "trufflesecurity",
+      "repo": "trufflehog",
+      "categories": [
+        "developer-security-engineer",
+        "cybersecurity-security-auditing",
+        "cybersecurity-vulnerability-assessment",
+        "cybersecurity-secret-detection"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "secret",
+        "scan",
+        "verification",
+        "ci"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-060"
+    },
+    {
+      "name": "Security Auditor",
+      "desc": "Subagent audit: threat model, lỗ hổng, remediation.",
+      "descEn": "Security audit subagent: threat modeling, vulnerabilities, remediation.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/04-quality-security/security-auditor.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-security-engineer",
+        "cybersecurity-security-auditing",
+        "cybersecurity-vulnerability-assessment",
+        "cybersecurity-compliance-auditing",
+        "cybersecurity-security-reporting"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "security",
+        "audit",
+        "threat-model",
+        "subagent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "SEC"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-061"
+    },
+    {
+      "name": "Terraform MCP",
+      "desc": "MCP server tra Terraform Registry và HCP Terraform.",
+      "descEn": "MCP server for Terraform Registry and HCP Terraform.",
+      "url": "https://github.com/hashicorp/terraform-mcp-server",
+      "owner": "hashicorp",
+      "repo": "terraform-mcp-server",
+      "categories": [
+        "developer-devops-engineer",
+        "automation-mcp-integration",
+        "developer-cloud-engineer"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "terraform",
+        "iac",
+        "mcp",
+        "registry"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "terraform"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-062"
+    },
+    {
+      "name": "kubectl-ai",
+      "desc": "Dùng ngôn ngữ tự nhiên để tạo và chạy lệnh kubectl.",
+      "descEn": "Create and run kubectl commands using natural language.",
+      "url": "https://github.com/GoogleCloudPlatform/kubectl-ai",
+      "owner": "GoogleCloudPlatform",
+      "repo": "kubectl-ai",
+      "categories": [
+        "developer-devops-engineer",
+        "developer-site-reliability-engineer-sre"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "kubernetes",
+        "kubectl",
+        "ai",
+        "cli"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "google",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "cli"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-063"
+    },
+    {
+      "name": "Kubernetes MCP",
+      "desc": "Cho agent thao tác cluster Kubernetes qua MCP.",
+      "descEn": "Let agents operate Kubernetes clusters through MCP.",
+      "url": "https://github.com/Flux159/mcp-server-kubernetes",
+      "owner": "Flux159",
+      "repo": "mcp-server-kubernetes",
+      "categories": [
+        "developer-devops-engineer",
+        "automation-mcp-integration",
+        "developer-site-reliability-engineer-sre"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "kubernetes",
+        "mcp",
+        "cluster",
+        "devops"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "kubernetes"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-064"
+    },
+    {
+      "name": "AWS MCP Servers",
+      "desc": "Bộ MCP server chính thức cho các dịch vụ AWS.",
+      "descEn": "Official MCP servers for AWS services.",
+      "url": "https://github.com/awslabs/mcp",
+      "owner": "awslabs",
+      "repo": "mcp",
+      "categories": [
+        "developer-devops-engineer",
+        "automation-mcp-integration",
+        "developer-cloud-engineer"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "aws",
+        "cloud",
+        "mcp",
+        "infrastructure"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "aws",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-065"
+    },
+    {
+      "name": "Azure MCP",
+      "desc": "MCP server chính thức cho Azure.",
+      "descEn": "Official MCP server for Azure.",
+      "url": "https://github.com/Azure/azure-mcp",
+      "owner": "Azure",
+      "repo": "azure-mcp",
+      "categories": [
+        "developer-devops-engineer",
+        "automation-mcp-integration",
+        "developer-cloud-engineer"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "azure",
+        "cloud",
+        "mcp",
+        "infrastructure"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "azure",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-066"
+    },
+    {
+      "name": "Docker MCP Gateway",
+      "desc": "Chạy và quản lý MCP server an toàn trong container.",
+      "descEn": "Run and manage MCP servers securely in containers.",
+      "url": "https://github.com/docker/mcp-gateway",
+      "owner": "docker",
+      "repo": "mcp-gateway",
+      "categories": [
+        "developer-devops-engineer",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "docker",
+        "mcp",
+        "container",
+        "gateway"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "docker"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-067"
+    },
+    {
+      "name": "GitHub MCP Server",
+      "desc": "MCP chính thức cho repo, issue, PR và Actions.",
+      "descEn": "Official MCP server for repos, issues, PRs, and Actions.",
+      "url": "https://github.com/github/github-mcp-server",
+      "owner": "github",
+      "repo": "github-mcp-server",
+      "categories": [
+        "developer-devops-engineer",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "github",
+        "mcp",
+        "repository",
+        "automation"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "github"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "github",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-068"
+    },
+    {
+      "name": "DevOps Engineer",
+      "desc": "Subagent CI/CD, automation và infrastructure.",
+      "descEn": "CI/CD, automation, and infrastructure subagent.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/devops-engineer.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-devops-engineer"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "devops",
+        "ci-cd",
+        "automation",
+        "subagent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "OPS"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-069"
+    },
+    {
+      "name": "Postgres MCP Pro",
+      "desc": "MCP cho Postgres: query, index tuning, explain plan.",
+      "descEn": "Postgres MCP for queries, index tuning, and explain plans.",
+      "url": "https://github.com/crystaldba/postgres-mcp",
+      "owner": "crystaldba",
+      "repo": "postgres-mcp",
+      "categories": [
+        "developer-database-engineer",
+        "automation-mcp-integration",
+        "data-data-engineer"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "postgresql",
+        "sql",
+        "mcp",
+        "performance"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "postgresql"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-070"
+    },
+    {
+      "name": "DBHub",
+      "desc": "MCP đa database: Postgres, MySQL, SQL Server, SQLite.",
+      "descEn": "Multi-database MCP for Postgres, MySQL, SQL Server, and SQLite.",
+      "url": "https://github.com/bytebase/dbhub",
+      "owner": "bytebase",
+      "repo": "dbhub",
+      "categories": [
+        "developer-database-engineer",
+        "automation-mcp-integration",
+        "data-data-engineer"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "sql",
+        "postgresql",
+        "mysql",
+        "sqlite",
+        "mcp"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-071"
+    },
+    {
+      "name": "Supabase MCP",
+      "desc": "MCP cho Supabase: query, migration, auth và storage.",
+      "descEn": "MCP for Supabase: queries, migrations, auth, and storage.",
+      "url": "https://github.com/supabase-community/supabase-mcp",
+      "owner": "supabase-community",
+      "repo": "supabase-mcp",
+      "categories": [
+        "developer-database-engineer",
+        "automation-mcp-integration",
+        "data-data-engineer"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "supabase",
+        "postgresql",
+        "mcp",
+        "auth"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "supabase"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-072"
+    },
+    {
+      "name": "Neon MCP",
+      "desc": "Quản lý Postgres serverless trên Neon từ agent.",
+      "descEn": "Manage serverless Postgres on Neon from an agent.",
+      "url": "https://github.com/neondatabase/mcp-server-neon",
+      "owner": "neondatabase",
+      "repo": "mcp-server-neon",
+      "categories": [
+        "developer-database-engineer",
+        "automation-mcp-integration",
+        "data-data-engineer"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "postgresql",
+        "serverless",
+        "neon",
+        "mcp"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-073"
+    },
+    {
+      "name": "MotherDuck MCP",
+      "desc": "Query DuckDB và MotherDuck từ agent.",
+      "descEn": "Query DuckDB and MotherDuck from an agent.",
+      "url": "https://github.com/motherduckdb/mcp-server-motherduck",
+      "owner": "motherduckdb",
+      "repo": "mcp-server-motherduck",
+      "categories": [
+        "developer-database-engineer",
+        "automation-mcp-integration",
+        "data-data-engineer"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "duckdb",
+        "analytics",
+        "sql",
+        "mcp"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-074"
+    },
+    {
+      "name": "MongoDB MCP",
+      "desc": "MCP chính thức cho MongoDB: query, schema, admin.",
+      "descEn": "Official MongoDB MCP for queries, schema, and admin.",
+      "url": "https://github.com/mongodb-js/mongodb-mcp-server",
+      "owner": "mongodb-js",
+      "repo": "mongodb-mcp-server",
+      "categories": [
+        "developer-database-engineer",
+        "automation-mcp-integration",
+        "data-data-engineer"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "mongodb",
+        "nosql",
+        "mcp",
+        "database"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "mongodb"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-075"
+    },
+    {
+      "name": "Redis MCP",
+      "desc": "MCP cho Redis: query, vector search, stream.",
+      "descEn": "MCP for Redis: queries, vector search, and streams.",
+      "url": "https://github.com/redis/mcp-redis",
+      "owner": "redis",
+      "repo": "mcp-redis",
+      "categories": [
+        "developer-database-engineer",
+        "automation-mcp-integration",
+        "data-data-engineer"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "redis",
+        "vector",
+        "cache",
+        "mcp"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "redis"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-076"
+    },
+    {
+      "name": "GenAI Toolbox",
+      "desc": "Toolbox mở để expose database cho agent qua MCP.",
+      "descEn": "Open toolbox that exposes databases to agents over MCP.",
+      "url": "https://github.com/googleapis/genai-toolbox",
+      "owner": "googleapis",
+      "repo": "genai-toolbox",
+      "categories": [
+        "developer-database-engineer",
+        "automation-mcp-integration",
+        "data-data-engineer"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "database",
+        "mcp",
+        "sql",
+        "google"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "google",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-077"
+    },
+    {
+      "name": "Database Administrator",
+      "desc": "Subagent quản trị DB: schema, migration, performance.",
+      "descEn": "Database administration subagent: schema, migrations, performance.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/database-administrator.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-database-engineer",
+        "data-data-engineer"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "database",
+        "schema",
+        "migration",
+        "subagent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "DB"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-078"
+    },
+    {
+      "name": "BMAD Method",
+      "desc": "Quy trình agentic: analyst → PM → architect → dev, có template.",
+      "descEn": "Agentic workflow: analyst, PM, architect, and dev with templates.",
+      "url": "https://github.com/bmad-code-org/BMAD-METHOD",
+      "owner": "bmad-code-org",
+      "repo": "BMAD-METHOD",
+      "categories": [
+        "developer-software-architect",
+        "automation-agent-orchestration"
+      ],
+      "types": [
+        "workflow",
+        "framework"
+      ],
+      "tags": [
+        "methodology",
+        "planning",
+        "agents",
+        "workflow"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-079"
+    },
+    {
+      "name": "Spec Kit",
+      "desc": "Spec-driven development: viết spec trước, agent triển khai sau.",
+      "descEn": "Spec-driven development: write the spec first, then let agents implement.",
+      "url": "https://github.com/github/spec-kit",
+      "owner": "github",
+      "repo": "spec-kit",
+      "categories": [
+        "developer-software-architect",
+        "automation-agent-orchestration"
+      ],
+      "types": [
+        "workflow",
+        "template"
+      ],
+      "tags": [
+        "spec",
+        "planning",
+        "workflow",
+        "github"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "github"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "github",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-080"
+    },
+    {
+      "name": "OpenSpec",
+      "desc": "Quản lý spec và thay đổi cho AI coding agent.",
+      "descEn": "Manage specs and changes for AI coding agents.",
+      "url": "https://github.com/Fission-AI/OpenSpec",
+      "owner": "Fission-AI",
+      "repo": "OpenSpec",
+      "categories": [
+        "developer-software-architect",
+        "automation-agent-orchestration"
+      ],
+      "types": [
+        "workflow",
+        "ai-tool"
+      ],
+      "tags": [
+        "spec",
+        "planning",
+        "agent",
+        "workflow"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-081"
+    },
+    {
+      "name": "Mermaid",
+      "desc": "Vẽ diagram bằng text; agent sinh và sửa kiến trúc.",
+      "descEn": "Text-based diagrams that agents can generate and edit.",
+      "url": "https://github.com/mermaid-js/mermaid",
+      "owner": "mermaid-js",
+      "repo": "mermaid",
+      "categories": [
+        "developer-software-architect"
+      ],
+      "types": [
+        "library",
+        "ai-tool"
+      ],
+      "tags": [
+        "diagram",
+        "architecture",
+        "markdown",
+        "visualization"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "mermaid"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-082"
+    },
+    {
+      "name": "Superpowers",
+      "desc": "Bộ skill brainstorming, planning và TDD cho coding agent.",
+      "descEn": "Brainstorming, planning, and TDD skills for coding agents.",
+      "url": "https://github.com/obra/superpowers",
+      "owner": "obra",
+      "repo": "superpowers",
+      "categories": [
+        "developer-software-architect",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "ai-skill",
+        "plugin"
+      ],
+      "tags": [
+        "planning",
+        "brainstorming",
+        "tdd",
+        "skills"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-083"
+    },
+    {
+      "name": "Architect Reviewer",
+      "desc": "Subagent review kiến trúc, trade-off và scalability.",
+      "descEn": "Subagent for architecture, trade-off, and scalability reviews.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/04-quality-security/architect-reviewer.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-software-architect"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "architecture",
+        "review",
+        "scalability",
+        "subagent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "AR"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-084"
+    },
+    {
+      "name": "Microservices Architect",
+      "desc": "Thiết kế hệ phân tán, service boundary, event flow.",
+      "descEn": "Design distributed systems, service boundaries, and event flows.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/01-core-development/microservices-architect.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-software-architect"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "microservices",
+        "distributed",
+        "architecture",
+        "subagent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "MS"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-085"
+    },
+    {
+      "name": "Anthropic Skills",
+      "desc": "Bộ skill tham chiếu chính thức: docs, frontend, MCP, testing.",
+      "descEn": "Official reference skills: docs, frontend, MCP, testing, and more.",
+      "url": "https://github.com/anthropics/skills",
+      "owner": "anthropics",
+      "repo": "skills",
+      "categories": [
+        "developer-ai-engineer",
+        "documents-document-summarization",
+        "documents-document-conversion",
+        "documents-word-processing",
+        "documents-spreadsheet-management",
+        "documents-presentation-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo",
+        "plugin"
+      ],
+      "tags": [
+        "skills",
+        "anthropic",
+        "reference",
+        "agent"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "anthropic",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-086"
+    },
+    {
+      "name": "Hugging Face Skills",
+      "desc": "Skill cho Hub: dataset, train, eval, Spaces và jobs.",
+      "descEn": "Hub skills for datasets, training, evals, Spaces, and jobs.",
+      "url": "https://github.com/huggingface/skills",
+      "owner": "huggingface",
+      "repo": "skills",
+      "categories": [
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "huggingface",
+        "ml",
+        "dataset",
+        "training",
+        "skill"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "huggingface"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "huggingface",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-087"
+    },
+    {
+      "name": "MCP Servers",
+      "desc": "Bộ MCP server tham chiếu chính thức.",
+      "descEn": "Official reference collection of MCP servers.",
+      "url": "https://github.com/modelcontextprotocol/servers",
+      "owner": "modelcontextprotocol",
+      "repo": "servers",
+      "categories": [
+        "developer-ai-engineer",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server",
+        "github-repo"
+      ],
+      "tags": [
+        "mcp",
+        "servers",
+        "reference",
+        "tools"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "modelcontextprotocol"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-088"
+    },
+    {
+      "name": "OpenAI Agents SDK",
+      "desc": "SDK agent nhẹ: handoff, guardrail, tracing.",
+      "descEn": "Lightweight agent SDK with handoffs, guardrails, and tracing.",
+      "url": "https://github.com/openai/openai-agents-python",
+      "owner": "openai",
+      "repo": "openai-agents-python",
+      "categories": [
+        "developer-ai-engineer",
+        "automation-ai-agent-development"
+      ],
+      "types": [
+        "sdk",
+        "framework"
+      ],
+      "tags": [
+        "agent",
+        "openai",
+        "guardrail",
+        "tracing"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "openai",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-089"
+    },
+    {
+      "name": "LangGraph",
+      "desc": "Graph stateful cho agent nhiều bước, human-in-the-loop.",
+      "descEn": "Stateful graphs for multi-step agents and human-in-the-loop flows.",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "owner": "langchain-ai",
+      "repo": "langgraph",
+      "categories": [
+        "developer-ai-engineer",
+        "automation-ai-agent-development",
+        "data-machine-learning",
+        "automation-multi-agent-systems"
+      ],
+      "types": [
+        "framework",
+        "library"
+      ],
+      "tags": [
+        "agent",
+        "graph",
+        "workflow",
+        "langchain"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "langchain"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-090"
+    },
+    {
+      "name": "CrewAI",
+      "desc": "Framework multi-agent với role, task và crew.",
+      "descEn": "Multi-agent framework built around roles, tasks, and crews.",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "owner": "crewAIInc",
+      "repo": "crewAI",
+      "categories": [
+        "developer-ai-engineer",
+        "automation-ai-agent-development",
+        "data-machine-learning",
+        "automation-multi-agent-systems"
+      ],
+      "types": [
+        "framework",
+        "library"
+      ],
+      "tags": [
+        "multi-agent",
+        "framework",
+        "crew",
+        "python"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-091"
+    },
+    {
+      "name": "AutoGen",
+      "desc": "Framework multi-agent của Microsoft.",
+      "descEn": "Microsoft's multi-agent framework.",
+      "url": "https://github.com/microsoft/autogen",
+      "owner": "microsoft",
+      "repo": "autogen",
+      "categories": [
+        "developer-ai-engineer",
+        "automation-ai-agent-development",
+        "data-machine-learning",
+        "automation-multi-agent-systems"
+      ],
+      "types": [
+        "framework",
+        "library"
+      ],
+      "tags": [
+        "multi-agent",
+        "framework",
+        "microsoft",
+        "python"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "microsoft",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-092"
+    },
+    {
+      "name": "DSPy",
+      "desc": "Lập trình prompt bằng module và optimizer thay vì prompt tay.",
+      "descEn": "Program prompts with modules and optimizers instead of hand-written prompts.",
+      "url": "https://github.com/stanfordnlp/dspy",
+      "owner": "stanfordnlp",
+      "repo": "dspy",
+      "categories": [
+        "developer-ai-engineer",
+        "automation-ai-agent-development",
+        "data-machine-learning"
+      ],
+      "types": [
+        "framework",
+        "library"
+      ],
+      "tags": [
+        "prompt-optimization",
+        "framework",
+        "llm",
+        "python"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-093"
+    },
+    {
+      "name": "PydanticAI",
+      "desc": "Agent framework type-safe, tích hợp Pydantic.",
+      "descEn": "Type-safe agent framework built on Pydantic.",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "owner": "pydantic",
+      "repo": "pydantic-ai",
+      "categories": [
+        "developer-ai-engineer",
+        "automation-ai-agent-development",
+        "data-machine-learning"
+      ],
+      "types": [
+        "framework",
+        "library"
+      ],
+      "tags": [
+        "agent",
+        "pydantic",
+        "type-safe",
+        "python"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "pydantic"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-094"
+    },
+    {
+      "name": "Qdrant",
+      "desc": "Vector database cho RAG và semantic search.",
+      "descEn": "Vector database for RAG and semantic search.",
+      "url": "https://github.com/qdrant/qdrant",
+      "owner": "qdrant",
+      "repo": "qdrant",
+      "categories": [
+        "developer-ai-engineer",
+        "developer-database-engineer"
+      ],
+      "types": [
+        "library",
+        "ai-tool"
+      ],
+      "tags": [
+        "vector-database",
+        "rag",
+        "search",
+        "rust"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "qdrant"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-095"
+    },
+    {
+      "name": "AI Engineer",
+      "desc": "Subagent thiết kế và deploy hệ thống AI.",
+      "descEn": "Subagent for designing and deploying AI systems.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/05-data-ai/ai-engineer.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "ai",
+        "deployment",
+        "system-design",
+        "subagent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "AI"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-096"
+    },
+    {
+      "name": "Unity MCP",
+      "desc": "MCP server điều khiển Unity Editor từ agent.",
+      "descEn": "MCP server that controls the Unity Editor from an agent.",
+      "url": "https://github.com/CoplayDev/unity-mcp",
+      "owner": "CoplayDev",
+      "repo": "unity-mcp",
+      "categories": [
+        "developer-game-developer",
+        "animation-game-asset-creation",
+        "animation-3d-modeling",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "unity",
+        "game",
+        "mcp",
+        "editor"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "unity"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-097"
+    },
+    {
+      "name": "Unity MCP (Ivan)",
+      "desc": "Skills + MCP + CLI nối AI với Unity Editor và game đang chạy.",
+      "descEn": "Skills, MCP, and CLI that connect AI to the Unity Editor and a running game.",
+      "url": "https://github.com/IvanMurzak/Unity-MCP",
+      "owner": "IvanMurzak",
+      "repo": "Unity-MCP",
+      "categories": [
+        "developer-game-developer",
+        "animation-game-asset-creation",
+        "animation-3d-modeling",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "unity",
+        "game",
+        "mcp",
+        "cli"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-098"
+    },
+    {
+      "name": "Godot MCP",
+      "desc": "MCP cho Godot: chạy project, đọc log, thao tác scene.",
+      "descEn": "MCP for Godot: run projects, read logs, and manipulate scenes.",
+      "url": "https://github.com/Coding-Solo/godot-mcp",
+      "owner": "Coding-Solo",
+      "repo": "godot-mcp",
+      "categories": [
+        "developer-game-developer",
+        "animation-game-asset-creation",
+        "animation-3d-modeling",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "godot",
+        "game",
+        "mcp",
+        "scene"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "godotengine"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-099"
+    },
+    {
+      "name": "Unreal MCP",
+      "desc": "Điều khiển Unreal Editor qua MCP.",
+      "descEn": "Control the Unreal Editor through MCP.",
+      "url": "https://github.com/chongdashu/unreal-mcp",
+      "owner": "chongdashu",
+      "repo": "unreal-mcp",
+      "categories": [
+        "developer-game-developer",
+        "animation-game-asset-creation",
+        "animation-3d-modeling",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "unreal",
+        "game",
+        "mcp",
+        "editor"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "unrealengine"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-100"
+    },
+    {
+      "name": "Blender MCP",
+      "desc": "Cho agent dựng và sửa asset 3D trong Blender.",
+      "descEn": "Let agents create and edit 3D assets in Blender.",
+      "url": "https://github.com/ahujasid/blender-mcp",
+      "owner": "ahujasid",
+      "repo": "blender-mcp",
+      "categories": [
+        "developer-game-developer",
+        "animation-game-asset-creation",
+        "animation-3d-modeling",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "blender",
+        "3d",
+        "asset",
+        "mcp"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "blender"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-101"
+    },
+    {
+      "name": "TripoSR",
+      "desc": "Tạo model 3D nhanh từ một ảnh.",
+      "descEn": "Generate a 3D model quickly from a single image.",
+      "url": "https://github.com/VAST-AI-Research/TripoSR",
+      "owner": "VAST-AI-Research",
+      "repo": "TripoSR",
+      "categories": [
+        "developer-game-developer",
+        "animation-game-asset-creation",
+        "animation-3d-modeling"
+      ],
+      "types": [
+        "ai-model",
+        "ai-tool"
+      ],
+      "tags": [
+        "3d",
+        "image-to-3d",
+        "asset",
+        "model"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-102"
+    },
+    {
+      "name": "Hunyuan3D-2",
+      "desc": "Sinh 3D asset chất lượng cao từ ảnh hoặc text.",
+      "descEn": "Generate high-quality 3D assets from images or text.",
+      "url": "https://github.com/Tencent-Hunyuan/Hunyuan3D-2",
+      "owner": "Tencent-Hunyuan",
+      "repo": "Hunyuan3D-2",
+      "categories": [
+        "developer-game-developer",
+        "animation-game-asset-creation",
+        "animation-3d-modeling"
+      ],
+      "types": [
+        "ai-model",
+        "ai-tool"
+      ],
+      "tags": [
+        "3d",
+        "text-to-3d",
+        "asset",
+        "tencent"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "tencent",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-103"
+    },
+    {
+      "name": "Game Developer",
+      "desc": "Subagent gameplay, engine và performance.",
+      "descEn": "Gameplay, engine, and performance subagent.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/07-specialized-domains/game-developer.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-game-developer",
+        "animation-game-asset-creation",
+        "animation-3d-modeling"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "game",
+        "gameplay",
+        "engine",
+        "subagent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "GM"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-104"
+    },
+    {
+      "name": "PR-Agent",
+      "desc": "AI review PR: mô tả, review, cải thiện code và chat trong PR.",
+      "descEn": "AI pull-request review: describe, review, improve, and chat in PRs.",
+      "url": "https://github.com/qodo-ai/pr-agent",
+      "owner": "qodo-ai",
+      "repo": "pr-agent",
+      "categories": [
+        "developer-code-reviewer",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "ai-tool",
+        "plugin"
+      ],
+      "tags": [
+        "code-review",
+        "pull-request",
+        "automation",
+        "ci"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-105"
+    },
+    {
+      "name": "Claude Code Action",
+      "desc": "Chạy Claude trong GitHub Actions để review và sửa PR.",
+      "descEn": "Run Claude in GitHub Actions to review and fix pull requests.",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "owner": "anthropics",
+      "repo": "claude-code-action",
+      "categories": [
+        "developer-code-reviewer",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "ai-tool",
+        "plugin"
+      ],
+      "tags": [
+        "code-review",
+        "github-action",
+        "pull-request",
+        "claude"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "anthropic",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-106"
+    },
+    {
+      "name": "Gemini CLI Action",
+      "desc": "Chạy Gemini CLI trong Actions, có workflow review PR.",
+      "descEn": "Run Gemini CLI in Actions with a pull-request review workflow.",
+      "url": "https://github.com/google-github-actions/run-gemini-cli",
+      "owner": "google-github-actions",
+      "repo": "run-gemini-cli",
+      "categories": [
+        "developer-code-reviewer",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "ai-tool",
+        "plugin"
+      ],
+      "tags": [
+        "code-review",
+        "github-action",
+        "gemini",
+        "ci"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "googlegemini"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "google",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-107"
+    },
+    {
+      "name": "SWE-agent",
+      "desc": "Agent tự sửa issue và bug trên repo.",
+      "descEn": "Agent that fixes issues and bugs in repositories.",
+      "url": "https://github.com/SWE-agent/SWE-agent",
+      "owner": "SWE-agent",
+      "repo": "SWE-agent",
+      "categories": [
+        "developer-code-reviewer",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "ai-agent",
+        "ai-tool"
+      ],
+      "tags": [
+        "agent",
+        "bug-fix",
+        "issue",
+        "automation"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-108"
+    },
+    {
+      "name": "Code Reviewer",
+      "desc": "Subagent review chất lượng code, convention và bug.",
+      "descEn": "Subagent for code quality, conventions, and bug review.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/04-quality-security/code-reviewer.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "code-review",
+        "quality",
+        "convention",
+        "subagent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "CR"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-109"
+    },
+    {
+      "name": "Surgeon Reviewer",
+      "desc": "Review zero-noise, phân severity, verdict ship/no-ship.",
+      "descEn": "Zero-noise review with severity tiers and a ship/no-ship verdict.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/04-quality-security/surgeon-reviewer.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "code-review",
+        "severity",
+        "verdict",
+        "subagent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "SR"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-110"
+    },
+    {
+      "name": "Lighthouse",
+      "desc": "Audit hiệu năng, SEO và accessibility cho web.",
+      "descEn": "Audit web performance, SEO, and accessibility.",
+      "url": "https://github.com/GoogleChrome/lighthouse",
+      "owner": "GoogleChrome",
+      "repo": "lighthouse",
+      "categories": [
+        "developer-performance-engineer",
+        "developer-seo-geo-engineer",
+        "marketing-seo-specialist"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "seo",
+        "performance",
+        "audit",
+        "core-web-vitals"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "google",
+        "platforms": [
+          "web",
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-111"
+    },
+    {
+      "name": "SerpBear",
+      "desc": "Theo dõi thứ hạng từ khoá Google, tự host, có API.",
+      "descEn": "Self-hosted Google keyword rank tracker with an API.",
+      "url": "https://github.com/towfiqi/serpbear",
+      "owner": "towfiqi",
+      "repo": "serpbear",
+      "categories": [
+        "marketing-seo-specialist",
+        "marketing-keyword-research",
+        "marketing-marketing-analytics"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "seo",
+        "rank-tracker",
+        "keyword",
+        "self-hosted"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-112"
+    },
+    {
+      "name": "llms.txt",
+      "desc": "Chuẩn llms.txt giúp AI hiểu và trích xuất nội dung website.",
+      "descEn": "The llms.txt standard helps AI understand and extract site content.",
+      "url": "https://github.com/answerdotai/llms-txt",
+      "owner": "answerdotai",
+      "repo": "llms-txt",
+      "categories": [
+        "developer-seo-geo-engineer",
+        "marketing-geo-generative-engine-optimization",
+        "marketing-aeo-answer-engine-optimization"
+      ],
+      "types": [
+        "documentation",
+        "ai-rule"
+      ],
+      "tags": [
+        "llms-txt",
+        "geo",
+        "aeo",
+        "ai-crawlers"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-113"
+    },
+    {
+      "name": "Schema.org",
+      "desc": "Từ vựng structured data cho search engine và AI.",
+      "descEn": "Structured data vocabulary for search engines and AI.",
+      "url": "https://github.com/schemaorg/schemaorg",
+      "owner": "schemaorg",
+      "repo": "schemaorg",
+      "categories": [
+        "developer-seo-geo-engineer",
+        "marketing-seo-specialist",
+        "marketing-geo-generative-engine-optimization",
+        "marketing-aeo-answer-engine-optimization"
+      ],
+      "types": [
+        "documentation",
+        "ai-rule"
+      ],
+      "tags": [
+        "structured-data",
+        "schema",
+        "seo",
+        "geo"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-114"
+    },
+    {
+      "name": "Postiz",
+      "desc": "Lên lịch và tự động đăng bài đa nền tảng, có AI.",
+      "descEn": "Schedule and automate multi-platform social posts with AI.",
+      "url": "https://github.com/gitroomhq/postiz-app",
+      "owner": "gitroomhq",
+      "repo": "postiz-app",
+      "categories": [
+        "social-social-media-manager",
+        "social-content-scheduling",
+        "social-automated-posting",
+        "marketing-social-media-marketing",
+        "marketing-marketing-automation"
+      ],
+      "types": [
+        "ai-platform",
+        "workflow"
+      ],
+      "tags": [
+        "social",
+        "scheduling",
+        "automation",
+        "self-hosted"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-115"
+    },
+    {
+      "name": "Mautic",
+      "desc": "Marketing automation self-host: email, lead, campaign.",
+      "descEn": "Self-hosted marketing automation for email, leads, and campaigns.",
+      "url": "https://github.com/mautic/mautic",
+      "owner": "mautic",
+      "repo": "mautic",
+      "categories": [
+        "marketing-marketing-automation",
+        "marketing-email-marketing",
+        "marketing-lead-generation"
+      ],
+      "types": [
+        "workflow",
+        "ai-platform"
+      ],
+      "tags": [
+        "marketing-automation",
+        "email",
+        "leads",
+        "self-hosted"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-116"
+    },
+    {
+      "name": "OpenAPI Generator",
+      "desc": "Sinh SDK, server stub và client từ OpenAPI spec.",
+      "descEn": "Generate SDKs, server stubs, and clients from OpenAPI specs.",
+      "url": "https://github.com/OpenAPITools/openapi-generator",
+      "owner": "OpenAPITools",
+      "repo": "openapi-generator",
+      "categories": [
+        "developer-api-developer"
+      ],
+      "types": [
+        "sdk",
+        "library",
+        "template"
+      ],
+      "tags": [
+        "openapi",
+        "codegen",
+        "api",
+        "sdk"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-117"
+    },
+    {
+      "name": "HolmesGPT",
+      "desc": "AI agent điều tra sự cố Kubernetes và cloud.",
+      "descEn": "AI agent for investigating Kubernetes and cloud incidents.",
+      "url": "https://github.com/robusta-dev/holmesgpt",
+      "owner": "robusta-dev",
+      "repo": "holmesgpt",
+      "categories": [
+        "developer-site-reliability-engineer-sre",
+        "developer-devops-engineer"
+      ],
+      "types": [
+        "ai-agent",
+        "ai-tool"
+      ],
+      "tags": [
+        "sre",
+        "kubernetes",
+        "observability",
+        "incident"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-118"
+    },
+    {
+      "name": "Performance Engineer",
+      "desc": "Subagent profiling, đo tải và tối ưu hiệu năng.",
+      "descEn": "Subagent for profiling, load testing, and performance tuning.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/04-quality-security/performance-engineer.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-performance-engineer"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "performance",
+        "profiling",
+        "subagent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "PE"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-119"
+    },
+    {
+      "name": "Cloud Architect",
+      "desc": "Subagent thiết kế hạ tầng AWS/GCP/Azure.",
+      "descEn": "Subagent for AWS/GCP/Azure infrastructure design.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents/blob/main/categories/03-infrastructure/cloud-architect.md",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-cloud-engineer",
+        "developer-software-architect"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "cloud",
+        "aws",
+        "gcp",
+        "azure"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "CA"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-120"
+    },
+    {
+      "name": "Slither",
+      "desc": "Static analysis cho smart contract Solidity.",
+      "descEn": "Static analysis for Solidity smart contracts.",
+      "url": "https://github.com/crytic/slither",
+      "owner": "crytic",
+      "repo": "slither",
+      "categories": [
+        "developer-blockchain-developer",
+        "developer-security-engineer",
+        "cybersecurity-source-code-security"
+      ],
+      "types": [
+        "ai-tool",
+        "library"
+      ],
+      "tags": [
+        "solidity",
+        "static-analysis",
+        "blockchain",
+        "security"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "trailofbits",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-121"
+    },
+    {
+      "name": "Foundry",
+      "desc": "Bộ công cụ phát triển, test và deploy Ethereum.",
+      "descEn": "Toolchain to build, test, and deploy Ethereum contracts.",
+      "url": "https://github.com/foundry-rs/foundry",
+      "owner": "foundry-rs",
+      "repo": "foundry",
+      "categories": [
+        "developer-blockchain-developer"
+      ],
+      "types": [
+        "framework",
+        "ai-tool"
+      ],
+      "tags": [
+        "ethereum",
+        "solidity",
+        "testing",
+        "blockchain"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "cli"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-122"
+    },
+    {
+      "name": "PlatformIO",
+      "desc": "IDE và build system cho embedded, Arduino, ESP32.",
+      "descEn": "IDE and build system for embedded, Arduino, and ESP32.",
+      "url": "https://github.com/platformio/platformio-core",
+      "owner": "platformio",
+      "repo": "platformio-core",
+      "categories": [
+        "developer-embedded-systems-developer"
+      ],
+      "types": [
+        "framework",
+        "ai-tool"
+      ],
+      "tags": [
+        "embedded",
+        "iot",
+        "arduino",
+        "esp32"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "ide"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-123"
+    },
+    {
+      "name": "Docusaurus",
+      "desc": "Tạo site tài liệu hiện đại từ Markdown.",
+      "descEn": "Build modern documentation sites from Markdown.",
+      "url": "https://github.com/facebook/docusaurus",
+      "owner": "facebook",
+      "repo": "docusaurus",
+      "categories": [
+        "developer-technical-writer",
+        "content-technical-writer"
+      ],
+      "types": [
+        "framework",
+        "library"
+      ],
+      "tags": [
+        "docs",
+        "documentation",
+        "static-site"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "docusaurus"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "meta",
+        "platforms": [
+          "web",
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-124"
+    },
+    {
+      "name": "Novel",
+      "desc": "Trình soạn thảo AI kiểu Notion cho viết lách.",
+      "descEn": "Notion-style AI writing editor.",
+      "url": "https://github.com/steven-tey/novel",
+      "owner": "steven-tey",
+      "repo": "novel",
+      "categories": [
+        "content-content-writer",
+        "content-blog-writer",
+        "content-article-writer",
+        "content-seo-content-writer"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "writing",
+        "editor",
+        "ai",
+        "notion"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-125"
+    },
+    {
+      "name": "LanguageTool",
+      "desc": "Kiểm tra ngữ pháp, chính tả, phong cách đa ngôn ngữ.",
+      "descEn": "Multilingual grammar, spelling, and style checker.",
+      "url": "https://github.com/languagetool-org/languagetool",
+      "owner": "languagetool-org",
+      "repo": "languagetool",
+      "categories": [
+        "content-proofreading",
+        "content-content-editing",
+        "translation-grammar-checking"
+      ],
+      "types": [
+        "ai-tool",
+        "library"
+      ],
+      "tags": [
+        "grammar",
+        "spelling",
+        "proofreading",
+        "nlp"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-126"
+    },
+    {
+      "name": "Weblate",
+      "desc": "Nền tảng localization self-host cho sản phẩm.",
+      "descEn": "Self-hosted localization platform for products.",
+      "url": "https://github.com/WeblateOrg/weblate",
+      "owner": "WeblateOrg",
+      "repo": "weblate",
+      "categories": [
+        "content-content-localization",
+        "translation-software-localization",
+        "translation-website-localization",
+        "translation-multilingual-content"
+      ],
+      "types": [
+        "ai-platform",
+        "workflow"
+      ],
+      "tags": [
+        "localization",
+        "translation",
+        "i18n",
+        "self-hosted"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-127"
+    },
+    {
+      "name": "Awesome ChatGPT Prompts",
+      "desc": "Bộ sưu tập prompt ChatGPT cho viết và công việc.",
+      "descEn": "Curated ChatGPT prompts for writing and work.",
+      "url": "https://github.com/f/awesome-chatgpt-prompts",
+      "owner": "f",
+      "repo": "awesome-chatgpt-prompts",
+      "categories": [
+        "content-storytelling",
+        "content-script-writer",
+        "marketing-content-marketing"
+      ],
+      "types": [
+        "prompt",
+        "github-repo"
+      ],
+      "tags": [
+        "prompts",
+        "chatgpt",
+        "library"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-128"
+    },
+    {
+      "name": "Chatwoot",
+      "desc": "Hộp thư đa kênh cho support và cộng đồng.",
+      "descEn": "Omnichannel inbox for customer support and community.",
+      "url": "https://github.com/chatwoot/chatwoot",
+      "owner": "chatwoot",
+      "repo": "chatwoot",
+      "categories": [
+        "social-community-management",
+        "social-comment-management",
+        "ecommerce-customer-support",
+        "business-customer-support"
+      ],
+      "types": [
+        "ai-platform",
+        "ai-tool"
+      ],
+      "tags": [
+        "support",
+        "chat",
+        "omnichannel",
+        "self-hosted"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-129"
+    },
+    {
+      "name": "ComfyUI",
+      "desc": "Workflow node-based cho image, video và 3D.",
+      "descEn": "Node-based workflows for image, video, and 3D generation.",
+      "url": "https://github.com/comfyanonymous/ComfyUI",
+      "owner": "comfyanonymous",
+      "repo": "ComfyUI",
+      "categories": [
+        "video-ai-video-generation",
+        "image-text-to-image",
+        "animation-3d-modeling"
+      ],
+      "types": [
+        "workflow",
+        "ai-tool"
+      ],
+      "tags": [
+        "diffusion",
+        "workflow",
+        "image",
+        "video"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "self-hosted"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-130"
+    },
+    {
+      "name": "MoneyPrinterTurbo",
+      "desc": "Tạo video ngắn tự động từ một câu prompt.",
+      "descEn": "Generate short videos automatically from a prompt.",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo",
+      "owner": "harry0703",
+      "repo": "MoneyPrinterTurbo",
+      "categories": [
+        "video-short-form-video-creation",
+        "video-tiktok-video-production",
+        "video-youtube-video-production"
+      ],
+      "types": [
+        "ai-tool",
+        "workflow"
+      ],
+      "tags": [
+        "short-video",
+        "tiktok",
+        "automation"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-131"
+    },
+    {
+      "name": "pyvideotrans",
+      "desc": "Dịch video, lồng tiếng và tạo phụ đề.",
+      "descEn": "Translate videos, dub audio, and generate subtitles.",
+      "url": "https://github.com/jianchang512/pyvideotrans",
+      "owner": "jianchang512",
+      "repo": "pyvideotrans",
+      "categories": [
+        "video-video-translation",
+        "video-video-dubbing",
+        "video-subtitle-caption-generation",
+        "audio-audio-dubbing",
+        "translation-video-translation"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "video",
+        "dubbing",
+        "subtitles",
+        "translation"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-132"
+    },
+    {
+      "name": "Wav2Lip",
+      "desc": "Đồng bộ khẩu hình với audio cho video.",
+      "descEn": "Sync lip movement to audio in videos.",
+      "url": "https://github.com/Rudrabha/Wav2Lip",
+      "owner": "Rudrabha",
+      "repo": "Wav2Lip",
+      "categories": [
+        "video-lip-sync",
+        "video-ai-avatar-talking-head",
+        "animation-facial-animation"
+      ],
+      "types": [
+        "ai-model",
+        "ai-tool"
+      ],
+      "tags": [
+        "lipsync",
+        "talking-head",
+        "video"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-133"
+    },
+    {
+      "name": "Stable Diffusion WebUI",
+      "desc": "Web UI phổ biến cho Stable Diffusion.",
+      "descEn": "Popular web UI for Stable Diffusion.",
+      "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "owner": "AUTOMATIC1111",
+      "repo": "stable-diffusion-webui",
+      "categories": [
+        "image-text-to-image",
+        "image-image-to-image",
+        "image-image-editing"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "stable-diffusion",
+        "image-generation",
+        "webui"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-134"
+    },
+    {
+      "name": "rembg",
+      "desc": "Xoá nền ảnh bằng AI, dùng CLI hoặc Python.",
+      "descEn": "AI background removal for CLI and Python.",
+      "url": "https://github.com/danielgatis/rembg",
+      "owner": "danielgatis",
+      "repo": "rembg",
+      "categories": [
+        "image-background-removal",
+        "ecommerce-product-photography"
+      ],
+      "types": [
+        "ai-tool",
+        "library"
+      ],
+      "tags": [
+        "background-removal",
+        "image",
+        "python"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-135"
+    },
+    {
+      "name": "Real-ESRGAN",
+      "desc": "Upscale và phục hồi ảnh, video.",
+      "descEn": "Upscale and restore images and videos.",
+      "url": "https://github.com/xinntao/Real-ESRGAN",
+      "owner": "xinntao",
+      "repo": "Real-ESRGAN",
+      "categories": [
+        "image-image-upscaling",
+        "image-image-restoration",
+        "video-video-upscaling",
+        "video-video-enhancement"
+      ],
+      "types": [
+        "ai-model",
+        "library"
+      ],
+      "tags": [
+        "upscaling",
+        "restoration",
+        "images"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-136"
+    },
+    {
+      "name": "PaddleOCR",
+      "desc": "OCR đa ngôn ngữ cho ảnh và tài liệu.",
+      "descEn": "Multilingual OCR for images and documents.",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR",
+      "owner": "PaddlePaddle",
+      "repo": "PaddleOCR",
+      "categories": [
+        "image-ocr-text-extraction",
+        "documents-ocr",
+        "image-image-recognition"
+      ],
+      "types": [
+        "ai-tool",
+        "library"
+      ],
+      "tags": [
+        "ocr",
+        "text-extraction",
+        "documents"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "baidu",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-137"
+    },
+    {
+      "name": "Penpot",
+      "desc": "Công cụ thiết kế UI/UX mã nguồn mở.",
+      "descEn": "Open-source UI/UX design tool.",
+      "url": "https://github.com/penpot/penpot",
+      "owner": "penpot",
+      "repo": "penpot",
+      "categories": [
+        "graphic-ui-design",
+        "graphic-ux-design",
+        "graphic-design-system",
+        "graphic-web-design"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "design",
+        "prototyping",
+        "figma-alternative",
+        "self-hosted"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "penpot"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-138"
+    },
+    {
+      "name": "Excalidraw",
+      "desc": "Whiteboard vẽ tay cho diagram và wireframe.",
+      "descEn": "Hand-drawn whiteboard for diagrams and wireframes.",
+      "url": "https://github.com/excalidraw/excalidraw",
+      "owner": "excalidraw",
+      "repo": "excalidraw",
+      "categories": [
+        "graphic-illustration",
+        "graphic-ui-design"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "whiteboard",
+        "diagrams",
+        "design"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-139"
+    },
+    {
+      "name": "shadcn/ui",
+      "desc": "Component React đẹp, copy-paste, dùng Tailwind.",
+      "descEn": "Beautiful copy-paste React components built on Tailwind.",
+      "url": "https://github.com/shadcn-ui/ui",
+      "owner": "shadcn-ui",
+      "repo": "ui",
+      "categories": [
+        "graphic-ui-design",
+        "graphic-design-system",
+        "graphic-web-design",
+        "developer-frontend-developer"
+      ],
+      "types": [
+        "library",
+        "template"
+      ],
+      "tags": [
+        "react",
+        "components",
+        "tailwind",
+        "design-system"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "shadcnui"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-140"
+    },
+    {
+      "name": "Whisper",
+      "desc": "Speech-to-text và dịch giọng nói đa ngôn ngữ.",
+      "descEn": "Multilingual speech-to-text and speech translation.",
+      "url": "https://github.com/openai/whisper",
+      "owner": "openai",
+      "repo": "whisper",
+      "categories": [
+        "audio-speech-to-text",
+        "audio-audio-translation",
+        "translation-transcription",
+        "video-subtitle-caption-generation"
+      ],
+      "types": [
+        "ai-model",
+        "library"
+      ],
+      "tags": [
+        "speech-to-text",
+        "transcription",
+        "translation"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "openai",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-141"
+    },
+    {
+      "name": "AudioCraft",
+      "desc": "Sinh nhạc và âm thanh bằng AI.",
+      "descEn": "Generate music and audio with AI.",
+      "url": "https://github.com/facebookresearch/audiocraft",
+      "owner": "facebookresearch",
+      "repo": "audiocraft",
+      "categories": [
+        "audio-music-generation",
+        "audio-music-composition",
+        "audio-sound-effects"
+      ],
+      "types": [
+        "ai-model",
+        "framework"
+      ],
+      "tags": [
+        "musicgen",
+        "audiogen",
+        "music"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "meta",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-142"
+    },
+    {
+      "name": "Demucs",
+      "desc": "Tách vocal và nhạc cụ khỏi bản thu.",
+      "descEn": "Separate vocals and instruments from audio tracks.",
+      "url": "https://github.com/facebookresearch/demucs",
+      "owner": "facebookresearch",
+      "repo": "demucs",
+      "categories": [
+        "audio-vocal-removal",
+        "audio-audio-separation",
+        "audio-noise-removal"
+      ],
+      "types": [
+        "ai-model",
+        "library"
+      ],
+      "tags": [
+        "source-separation",
+        "vocals",
+        "audio"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "meta"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "meta",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-143"
+    },
+    {
+      "name": "Fish Speech",
+      "desc": "TTS và clone giọng nói đa ngôn ngữ.",
+      "descEn": "Multilingual TTS and voice cloning.",
+      "url": "https://github.com/fishaudio/fish-speech",
+      "owner": "fishaudio",
+      "repo": "fish-speech",
+      "categories": [
+        "audio-text-to-speech",
+        "audio-voice-cloning",
+        "audio-voice-generation"
+      ],
+      "types": [
+        "ai-model",
+        "ai-tool"
+      ],
+      "tags": [
+        "tts",
+        "voice-cloning",
+        "multilingual"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-144"
+    },
+    {
+      "name": "Blender",
+      "desc": "Bộ công cụ 3D: modeling, animation, VFX.",
+      "descEn": "3D suite for modeling, animation, and VFX.",
+      "url": "https://github.com/blender/blender",
+      "owner": "blender",
+      "repo": "blender",
+      "categories": [
+        "animation-3d-modeling",
+        "animation-3d-animation",
+        "animation-3d-rendering",
+        "video-visual-effects-vfx",
+        "architecture-architectural-design"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "3d",
+        "animation",
+        "vfx",
+        "open-source"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "blender"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-145"
+    },
+    {
+      "name": "threestudio",
+      "desc": "Framework sinh 3D từ text hoặc ảnh.",
+      "descEn": "Framework for text-to-3D and image-to-3D.",
+      "url": "https://github.com/threestudio-project/threestudio",
+      "owner": "threestudio-project",
+      "repo": "threestudio",
+      "categories": [
+        "animation-text-to-3d",
+        "animation-image-to-3d",
+        "animation-3d-modeling"
+      ],
+      "types": [
+        "framework",
+        "ai-model"
+      ],
+      "tags": [
+        "text-to-3d",
+        "diffusion",
+        "3d"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-146"
+    },
+    {
+      "name": "Dify",
+      "desc": "Nền tảng xây agent, RAG và workflow AI.",
+      "descEn": "Platform to build AI agents, RAG, and workflows.",
+      "url": "https://github.com/langgenius/dify",
+      "owner": "langgenius",
+      "repo": "dify",
+      "categories": [
+        "automation-ai-agent-development",
+        "automation-workflow-automation",
+        "automation-mcp-integration",
+        "business-business-automation"
+      ],
+      "types": [
+        "ai-platform",
+        "workflow"
+      ],
+      "tags": [
+        "agents",
+        "rag",
+        "workflow",
+        "self-hosted"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-147"
+    },
+    {
+      "name": "Langflow",
+      "desc": "Xây workflow AI bằng giao diện kéo thả.",
+      "descEn": "Build AI workflows with a visual drag-and-drop UI.",
+      "url": "https://github.com/langflow-ai/langflow",
+      "owner": "langflow-ai",
+      "repo": "langflow",
+      "categories": [
+        "automation-ai-agent-development",
+        "automation-low-code-automation",
+        "automation-workflow-automation"
+      ],
+      "types": [
+        "ai-platform",
+        "workflow"
+      ],
+      "tags": [
+        "low-code",
+        "agents",
+        "rag"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-148"
+    },
+    {
+      "name": "Skyvern",
+      "desc": "Agent điều khiển browser cho automation.",
+      "descEn": "Browser automation agent for web workflows.",
+      "url": "https://github.com/Skyvern-AI/skyvern",
+      "owner": "Skyvern-AI",
+      "repo": "skyvern",
+      "categories": [
+        "automation-browser-automation",
+        "automation-computer-use-agents",
+        "automation-robotic-process-automation-rpa"
+      ],
+      "types": [
+        "ai-agent",
+        "ai-tool"
+      ],
+      "tags": [
+        "browser",
+        "automation",
+        "rpa",
+        "vision"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-149"
+    },
+    {
+      "name": "pandas",
+      "desc": "Thư viện phân tích dữ liệu nền tảng của Python.",
+      "descEn": "The foundational Python data analysis library.",
+      "url": "https://github.com/pandas-dev/pandas",
+      "owner": "pandas-dev",
+      "repo": "pandas",
+      "categories": [
+        "data-data-analyst",
+        "data-data-cleaning",
+        "data-data-visualization"
+      ],
+      "types": [
+        "library"
+      ],
+      "tags": [
+        "data-analysis",
+        "python",
+        "dataframe"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "pandas"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-150"
+    },
+    {
+      "name": "DuckDB",
+      "desc": "SQL analytics trong process, cực nhanh.",
+      "descEn": "Fast in-process SQL analytics.",
+      "url": "https://github.com/duckdb/duckdb",
+      "owner": "duckdb",
+      "repo": "duckdb",
+      "categories": [
+        "data-data-analyst",
+        "data-business-analytics",
+        "data-etl-elt"
+      ],
+      "types": [
+        "library"
+      ],
+      "tags": [
+        "sql",
+        "analytics",
+        "embedded"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "duckdb"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-151"
+    },
+    {
+      "name": "Streamlit",
+      "desc": "Tạo data app và dashboard bằng Python.",
+      "descEn": "Build data apps and dashboards in Python.",
+      "url": "https://github.com/streamlit/streamlit",
+      "owner": "streamlit",
+      "repo": "streamlit",
+      "categories": [
+        "data-dashboard-creation",
+        "data-data-visualization"
+      ],
+      "types": [
+        "framework",
+        "library"
+      ],
+      "tags": [
+        "dashboards",
+        "python",
+        "data-apps"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "streamlit"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-152"
+    },
+    {
+      "name": "Label Studio",
+      "desc": "Gán nhãn dữ liệu cho text, ảnh, audio.",
+      "descEn": "Data labeling for text, images, and audio.",
+      "url": "https://github.com/HumanSignal/label-studio",
+      "owner": "HumanSignal",
+      "repo": "label-studio",
+      "categories": [
+        "data-data-labeling",
+        "data-data-governance"
+      ],
+      "types": [
+        "ai-platform",
+        "ai-tool"
+      ],
+      "tags": [
+        "labeling",
+        "annotation",
+        "data"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-153"
+    },
+    {
+      "name": "scikit-learn",
+      "desc": "Thư viện ML kinh điển cho Python.",
+      "descEn": "The classic machine learning library for Python.",
+      "url": "https://github.com/scikit-learn/scikit-learn",
+      "owner": "scikit-learn",
+      "repo": "scikit-learn",
+      "categories": [
+        "data-machine-learning",
+        "data-predictive-analytics",
+        "data-statistical-analysis"
+      ],
+      "types": [
+        "library",
+        "framework"
+      ],
+      "tags": [
+        "ml",
+        "python",
+        "scikit"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "scikitlearn"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-154"
+    },
+    {
+      "name": "Underthesea",
+      "desc": "Bộ công cụ NLP tiếng Việt mã nguồn mở.",
+      "descEn": "Open-source Vietnamese NLP toolkit.",
+      "url": "https://github.com/undertheseanlp/underthesea",
+      "owner": "undertheseanlp",
+      "repo": "underthesea",
+      "categories": [
+        "data-natural-language-processing",
+        "translation-text-translation"
+      ],
+      "types": [
+        "library"
+      ],
+      "tags": [
+        "vietnamese",
+        "nlp",
+        "text"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "vi",
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-155"
+    },
+    {
+      "name": "Microsoft Generative AI for Beginners",
+      "desc": "Khoá học generative AI miễn phí của Microsoft.",
+      "descEn": "Microsoft's free generative AI course.",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners",
+      "owner": "microsoft",
+      "repo": "generative-ai-for-beginners",
+      "categories": [
+        "education-course-creation",
+        "education-programming-education",
+        "education-educational-content"
+      ],
+      "types": [
+        "course",
+        "tutorial"
+      ],
+      "tags": [
+        "course",
+        "genai",
+        "learning"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "microsoft",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-156"
+    },
+    {
+      "name": "OpenAI Cookbook",
+      "desc": "Ví dụ và hướng dẫn thực hành với OpenAI API.",
+      "descEn": "Examples and guides for building with the OpenAI API.",
+      "url": "https://github.com/openai/openai-cookbook",
+      "owner": "openai",
+      "repo": "openai-cookbook",
+      "categories": [
+        "education-programming-education",
+        "education-educational-content",
+        "research-academic-research"
+      ],
+      "types": [
+        "tutorial",
+        "documentation"
+      ],
+      "tags": [
+        "cookbook",
+        "examples",
+        "openai"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "openai",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-157"
+    },
+    {
+      "name": "GPT Researcher",
+      "desc": "Agent tự nghiên cứu và viết báo cáo.",
+      "descEn": "Autonomous research agent that writes reports.",
+      "url": "https://github.com/assafelovic/gpt-researcher",
+      "owner": "assafelovic",
+      "repo": "gpt-researcher",
+      "categories": [
+        "research-academic-research",
+        "research-literature-review",
+        "automation-autonomous-research-agents"
+      ],
+      "types": [
+        "ai-agent",
+        "ai-tool"
+      ],
+      "tags": [
+        "research",
+        "agent",
+        "reports"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-158"
+    },
+    {
+      "name": "PaperQA",
+      "desc": "Hỏi đáp và tổng hợp tài liệu khoa học.",
+      "descEn": "Question answering over scientific papers.",
+      "url": "https://github.com/Future-House/paper-qa",
+      "owner": "Future-House",
+      "repo": "paper-qa",
+      "categories": [
+        "research-paper-summarization",
+        "research-literature-review"
+      ],
+      "types": [
+        "ai-tool",
+        "library"
+      ],
+      "tags": [
+        "papers",
+        "rag",
+        "science"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-159"
+    },
+    {
+      "name": "OpenBB",
+      "desc": "Nền tảng nghiên cứu đầu tư mã nguồn mở.",
+      "descEn": "Open-source investment research platform.",
+      "url": "https://github.com/OpenBB-finance/OpenBB",
+      "owner": "OpenBB-finance",
+      "repo": "OpenBB",
+      "categories": [
+        "finance-investment-research",
+        "finance-stock-market-analysis",
+        "finance-financial-analysis"
+      ],
+      "types": [
+        "ai-platform"
+      ],
+      "tags": [
+        "finance",
+        "research",
+        "markets"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "self-hosted"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-160"
+    },
+    {
+      "name": "Qlib",
+      "desc": "Framework ML cho định lượng và giao dịch.",
+      "descEn": "ML framework for quantitative investing.",
+      "url": "https://github.com/microsoft/qlib",
+      "owner": "microsoft",
+      "repo": "qlib",
+      "categories": [
+        "finance-stock-market-analysis",
+        "finance-portfolio-management",
+        "data-machine-learning"
+      ],
+      "types": [
+        "framework",
+        "library"
+      ],
+      "tags": [
+        "quant",
+        "ml",
+        "finance"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "microsoft",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-161"
+    },
+    {
+      "name": "MarkItDown",
+      "desc": "Chuyển PDF, Word, slide sang Markdown.",
+      "descEn": "Convert PDFs, Word docs, and slides to Markdown.",
+      "url": "https://github.com/microsoft/markitdown",
+      "owner": "microsoft",
+      "repo": "markitdown",
+      "categories": [
+        "documents-document-conversion",
+        "documents-pdf-processing",
+        "documents-word-processing"
+      ],
+      "types": [
+        "library",
+        "ai-tool"
+      ],
+      "tags": [
+        "markdown",
+        "documents",
+        "pdf"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "microsoft",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-162"
+    },
+    {
+      "name": "Docling",
+      "desc": "Parse tài liệu phức tạp thành dữ liệu có cấu trúc.",
+      "descEn": "Parse complex documents into structured data.",
+      "url": "https://github.com/docling-project/docling",
+      "owner": "docling-project",
+      "repo": "docling",
+      "categories": [
+        "documents-document-conversion",
+        "documents-pdf-processing",
+        "documents-document-summarization"
+      ],
+      "types": [
+        "library",
+        "ai-tool"
+      ],
+      "tags": [
+        "parsing",
+        "pdf",
+        "documents"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-163"
+    },
+    {
+      "name": "Paperless-ngx",
+      "desc": "Quản lý tài liệu self-host với OCR.",
+      "descEn": "Self-hosted document management with OCR.",
+      "url": "https://github.com/paperless-ngx/paperless-ngx",
+      "owner": "paperless-ngx",
+      "repo": "paperless-ngx",
+      "categories": [
+        "documents-file-management",
+        "documents-ocr",
+        "business-document-management"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "document-management",
+        "ocr",
+        "self-hosted"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-164"
+    },
+    {
+      "name": "Prowler",
+      "desc": "Audit bảo mật và compliance cho cloud.",
+      "descEn": "Cloud security and compliance auditing.",
+      "url": "https://github.com/prowler-cloud/prowler",
+      "owner": "prowler-cloud",
+      "repo": "prowler",
+      "categories": [
+        "cybersecurity-cloud-security",
+        "cybersecurity-security-auditing",
+        "cybersecurity-compliance-auditing"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "cloud",
+        "aws",
+        "azure",
+        "gcp",
+        "security"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-165"
+    },
+    {
+      "name": "MobSF",
+      "desc": "Framework kiểm thử bảo mật mobile.",
+      "descEn": "Mobile app security testing framework.",
+      "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF",
+      "owner": "MobSF",
+      "repo": "Mobile-Security-Framework-MobSF",
+      "categories": [
+        "cybersecurity-mobile-security",
+        "developer-security-engineer"
+      ],
+      "types": [
+        "ai-tool",
+        "ai-platform"
+      ],
+      "tags": [
+        "mobile",
+        "security",
+        "android",
+        "ios"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-166"
+    },
+    {
+      "name": "OpenCTI",
+      "desc": "Nền tảng quản lý threat intelligence.",
+      "descEn": "Threat intelligence management platform.",
+      "url": "https://github.com/OpenCTI-Platform/opencti",
+      "owner": "OpenCTI-Platform",
+      "repo": "opencti",
+      "categories": [
+        "cybersecurity-threat-intelligence",
+        "cybersecurity-security-monitoring"
+      ],
+      "types": [
+        "ai-platform"
+      ],
+      "tags": [
+        "threat-intel",
+        "cti",
+        "stix"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-167"
+    },
+    {
+      "name": "Medusa",
+      "desc": "Headless commerce cho shop hiện đại.",
+      "descEn": "Headless commerce platform for modern shops.",
+      "url": "https://github.com/medusajs/medusa",
+      "owner": "medusajs",
+      "repo": "medusa",
+      "categories": [
+        "ecommerce-order-management",
+        "ecommerce-product-listing",
+        "ecommerce-marketplace-management"
+      ],
+      "types": [
+        "framework",
+        "library"
+      ],
+      "tags": [
+        "commerce",
+        "headless",
+        "nodejs"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-168"
+    },
+    {
+      "name": "Saleor",
+      "desc": "Commerce GraphQL mã nguồn mở.",
+      "descEn": "Open-source GraphQL commerce platform.",
+      "url": "https://github.com/saleor/saleor",
+      "owner": "saleor",
+      "repo": "saleor",
+      "categories": [
+        "ecommerce-order-management",
+        "ecommerce-marketplace-management"
+      ],
+      "types": [
+        "framework",
+        "library"
+      ],
+      "tags": [
+        "commerce",
+        "graphql",
+        "python"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-169"
+    },
+    {
+      "name": "Twenty",
+      "desc": "CRM mã nguồn mở, thay thế Salesforce.",
+      "descEn": "Open-source CRM, a modern Salesforce alternative.",
+      "url": "https://github.com/twentyhq/twenty",
+      "owner": "twentyhq",
+      "repo": "twenty",
+      "categories": [
+        "business-customer-relationship-management",
+        "business-sales-management"
+      ],
+      "types": [
+        "ai-platform",
+        "ai-tool"
+      ],
+      "tags": [
+        "crm",
+        "open-source"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-170"
+    },
+    {
+      "name": "Plane",
+      "desc": "Quản lý dự án và issue mã nguồn mở.",
+      "descEn": "Open-source project and issue tracking.",
+      "url": "https://github.com/makeplane/plane",
+      "owner": "makeplane",
+      "repo": "plane",
+      "categories": [
+        "business-project-management",
+        "business-task-management",
+        "business-product-management"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "project-management",
+        "issues",
+        "open-source"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-171"
+    },
+    {
+      "name": "Metabase",
+      "desc": "BI và dashboard self-host, hỏi bằng ngôn ngữ tự nhiên.",
+      "descEn": "Self-hosted BI and dashboards with natural-language queries.",
+      "url": "https://github.com/metabase/metabase",
+      "owner": "metabase",
+      "repo": "metabase",
+      "categories": [
+        "business-business-intelligence",
+        "data-dashboard-creation",
+        "data-business-analytics"
+      ],
+      "types": [
+        "ai-platform",
+        "ai-tool"
+      ],
+      "tags": [
+        "bi",
+        "dashboards",
+        "sql"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-172"
+    },
+    {
+      "name": "OpenContracts",
+      "desc": "Phân tích hợp đồng và tài liệu pháp lý bằng LLM.",
+      "descEn": "Analyze contracts and legal documents with LLMs.",
+      "url": "https://github.com/JSv4/OpenContracts",
+      "owner": "JSv4",
+      "repo": "OpenContracts",
+      "categories": [
+        "legal-contract-analysis",
+        "legal-legal-document-review",
+        "legal-legal-research"
+      ],
+      "types": [
+        "ai-platform",
+        "ai-tool"
+      ],
+      "tags": [
+        "contracts",
+        "legal",
+        "llm"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-173"
+    },
+    {
+      "name": "MONAI",
+      "desc": "Framework AI cho medical imaging.",
+      "descEn": "AI framework for medical imaging.",
+      "url": "https://github.com/Project-MONAI/MONAI",
+      "owner": "Project-MONAI",
+      "repo": "MONAI",
+      "categories": [
+        "healthcare-medical-imaging",
+        "healthcare-clinical-research"
+      ],
+      "types": [
+        "framework",
+        "library"
+      ],
+      "tags": [
+        "medical-imaging",
+        "deep-learning"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "nvidia",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-174"
+    },
+    {
+      "name": "FreeCAD",
+      "desc": "CAD tham số mã nguồn mở cho kỹ thuật.",
+      "descEn": "Open-source parametric CAD for engineering.",
+      "url": "https://github.com/FreeCAD/FreeCAD",
+      "owner": "FreeCAD",
+      "repo": "FreeCAD",
+      "categories": [
+        "architecture-cad-design",
+        "architecture-mechanical-engineering",
+        "animation-3d-modeling"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "cad",
+        "3d",
+        "parametric"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-175"
+    },
+    {
+      "name": "QGIS",
+      "desc": "GIS mã nguồn mở cho bản đồ và quy hoạch.",
+      "descEn": "Open-source GIS for mapping and planning.",
+      "url": "https://github.com/qgis/QGIS",
+      "owner": "qgis",
+      "repo": "QGIS",
+      "categories": [
+        "architecture-gis-mapping",
+        "architecture-urban-planning",
+        "architecture-landscape-design"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "gis",
+        "mapping",
+        "geospatial"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "qgis"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-176"
+    },
+    {
+      "name": "Khoj",
+      "desc": "Trợ lý AI cá nhân tìm kiếm tài liệu của bạn.",
+      "descEn": "Personal AI assistant that searches your own docs.",
+      "url": "https://github.com/khoj-ai/khoj",
+      "owner": "khoj-ai",
+      "repo": "khoj",
+      "categories": [
+        "productivity-personal-assistant",
+        "productivity-personal-knowledge-management",
+        "automation-personal-ai-assistant"
+      ],
+      "types": [
+        "ai-agent",
+        "ai-platform"
+      ],
+      "tags": [
+        "personal-ai",
+        "search",
+        "self-hosted"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-177"
+    },
+    {
+      "name": "Mem0",
+      "desc": "Lớp memory bền vững cho AI agent.",
+      "descEn": "Persistent memory layer for AI agents.",
+      "url": "https://github.com/mem0ai/mem0",
+      "owner": "mem0ai",
+      "repo": "mem0",
+      "categories": [
+        "productivity-personal-knowledge-management",
+        "automation-personal-ai-assistant"
+      ],
+      "types": [
+        "ai-memory",
+        "library"
+      ],
+      "tags": [
+        "memory",
+        "agents",
+        "personalization"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-178"
+    },
+    {
+      "name": "LibreTranslate",
+      "desc": "API dịch thuật self-host, đa ngôn ngữ.",
+      "descEn": "Self-hosted, multilingual translation API.",
+      "url": "https://github.com/LibreTranslate/LibreTranslate",
+      "owner": "LibreTranslate",
+      "repo": "LibreTranslate",
+      "categories": [
+        "translation-text-translation",
+        "translation-document-translation"
+      ],
+      "types": [
+        "ai-platform",
+        "ai-tool"
+      ],
+      "tags": [
+        "translation",
+        "self-hosted",
+        "api"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-179"
+    },
+    {
+      "name": "Tolgee",
+      "desc": "Localization cho web và app, có AI dịch.",
+      "descEn": "Localization for web and apps with AI translation.",
+      "url": "https://github.com/tolgee/tolgee-platform",
+      "owner": "tolgee",
+      "repo": "tolgee-platform",
+      "categories": [
+        "translation-software-localization",
+        "translation-website-localization",
+        "content-content-localization"
+      ],
+      "types": [
+        "ai-platform"
+      ],
+      "tags": [
+        "i18n",
+        "localization",
+        "translation"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-180"
+    },
+    {
+      "name": "Qwen3",
+      "desc": "Dòng LLM mạnh, đa ngôn ngữ của Alibaba.",
+      "descEn": "Alibaba's powerful multilingual LLM family.",
+      "url": "https://github.com/QwenLM/Qwen3",
+      "owner": "QwenLM",
+      "repo": "Qwen3",
+      "categories": [
+        "data-machine-learning",
+        "data-natural-language-processing",
+        "education-chinese-learning"
+      ],
+      "types": [
+        "ai-model"
+      ],
+      "tags": [
+        "qwen",
+        "llm",
+        "multilingual"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "alibaba",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-181"
+    },
+    {
+      "name": "DeepSeek-R1",
+      "desc": "Mô hình suy luận mạnh, mã nguồn mở.",
+      "descEn": "Powerful open reasoning model.",
+      "url": "https://github.com/deepseek-ai/DeepSeek-R1",
+      "owner": "deepseek-ai",
+      "repo": "DeepSeek-R1",
+      "categories": [
+        "data-machine-learning",
+        "data-natural-language-processing"
+      ],
+      "types": [
+        "ai-model"
+      ],
+      "tags": [
+        "reasoning",
+        "llm",
+        "deepseek"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "deepseek",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-182"
+    },
+    {
+      "name": "Awesome Cursor Rules",
+      "desc": "Bộ sưu tập rule và prompt cho Cursor.",
+      "descEn": "Curated rules and prompts for Cursor.",
+      "url": "https://github.com/PatrickJS/awesome-cursorrules",
+      "owner": "PatrickJS",
+      "repo": "awesome-cursorrules",
+      "categories": [
+        "automation-ai-coding-agents",
+        "developer-frontend-developer"
+      ],
+      "types": [
+        "ai-rule",
+        "prompt",
+        "github-repo"
+      ],
+      "tags": [
+        "cursor",
+        "rules",
+        "prompts"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-183"
+    },
+    {
+      "name": "Awesome MCP Servers",
+      "desc": "Danh sách MCP server cộng đồng.",
+      "descEn": "Community-curated list of MCP servers.",
+      "url": "https://github.com/punkpeye/awesome-mcp-servers",
+      "owner": "punkpeye",
+      "repo": "awesome-mcp-servers",
+      "categories": [
+        "automation-mcp-integration",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "github-repo",
+        "community"
+      ],
+      "tags": [
+        "mcp",
+        "servers",
+        "awesome"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-184"
+    },
+    {
+      "name": "Agentic Awesome Skills",
+      "desc": "Thư viện hàng nghìn skill cho AI agent.",
+      "descEn": "Library of thousands of skills for AI agents.",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "owner": "sickn33",
+      "repo": "agentic-awesome-skills",
+      "categories": [
+        "developer-ai-engineer",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "github-repo",
+        "community",
+        "ai-skill"
+      ],
+      "tags": [
+        "skills",
+        "awesome",
+        "agent"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-185"
+    },
+    {
+      "name": "VoltAgent Subagents",
+      "desc": "Bộ subagent chuyên biệt cho Claude Code.",
+      "descEn": "Specialized subagent collection for Claude Code.",
+      "url": "https://github.com/VoltAgent/awesome-claude-code-subagents",
+      "owner": "VoltAgent",
+      "repo": "awesome-claude-code-subagents",
+      "categories": [
+        "developer-ai-engineer",
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "github-repo",
+        "community",
+        "ai-agent"
+      ],
+      "tags": [
+        "subagents",
+        "claude",
+        "collection"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-186"
+    },
+    {
+      "name": "OpenAI Evals",
+      "desc": "Framework đánh giá model và agent.",
+      "descEn": "Framework for evaluating models and agents.",
+      "url": "https://github.com/openai/evals",
+      "owner": "openai",
+      "repo": "evals",
+      "categories": [
+        "data-machine-learning",
+        "research-experiment-design"
+      ],
+      "types": [
+        "benchmark",
+        "framework"
+      ],
+      "tags": [
+        "evals",
+        "benchmark",
+        "openai"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "openai",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-187"
+    },
+    {
+      "name": "Ollama",
+      "desc": "Chạy LLM local với một lệnh.",
+      "descEn": "Run local LLMs with a single command.",
+      "url": "https://github.com/ollama/ollama",
+      "owner": "ollama",
+      "repo": "ollama",
+      "categories": [
+        "developer-ai-engineer",
+        "automation-personal-ai-assistant"
+      ],
+      "types": [
+        "ai-platform",
+        "api"
+      ],
+      "tags": [
+        "local-llm",
+        "models",
+        "api"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "ollama"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-188"
+    },
+    {
+      "name": "MCP Spec",
+      "desc": "Đặc tả giao thức MCP cho tool và dữ liệu.",
+      "descEn": "The MCP specification for tools and data.",
+      "url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+      "owner": "modelcontextprotocol",
+      "repo": "modelcontextprotocol",
+      "categories": [
+        "developer-backend-developer",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "documentation"
+      ],
+      "tags": [
+        "mcp",
+        "spec",
+        "protocol"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "modelcontextprotocol"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "anthropic",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-189"
+    },
+    {
+      "name": "Cursor",
+      "desc": "IDE AI viết code, sửa repo và chạy tác vụ.",
+      "descEn": "AI IDE that writes code, edits repos, and runs tasks.",
+      "url": "https://cursor.com",
+      "owner": "anysphere",
+      "repo": "cursor",
+      "categories": [
+        "developer-frontend-developer",
+        "developer-backend-developer",
+        "developer-full-stack-developer",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-tool",
+        "ai-agent"
+      ],
+      "tags": [
+        "ide",
+        "coding",
+        "agent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "CU"
+      },
+      "meta": {
+        "pricing": "freemium",
+        "license": "proprietary",
+        "provider": "anysphere",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "cursor"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-190"
+    },
+    {
+      "name": "GitHub Copilot",
+      "desc": "Trợ lý code AI tích hợp GitHub và IDE.",
+      "descEn": "AI coding assistant integrated with GitHub and IDEs.",
+      "url": "https://github.com/features/copilot",
+      "owner": "github",
+      "repo": "features-copilot",
+      "categories": [
+        "developer-frontend-developer",
+        "developer-backend-developer",
+        "developer-full-stack-developer",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-tool",
+        "ai-agent",
+        "extension"
+      ],
+      "tags": [
+        "copilot",
+        "coding",
+        "github"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "githubcopilot"
+      },
+      "meta": {
+        "pricing": "freemium",
+        "license": "proprietary",
+        "provider": "github",
+        "platforms": [
+          "web",
+          "windows",
+          "macos",
+          "linux",
+          "ide"
+        ],
+        "ai": [
+          "copilot"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-191"
+    },
+    {
+      "name": "v0",
+      "desc": "Tạo UI React/Next.js từ prompt.",
+      "descEn": "Generate React/Next.js UIs from prompts.",
+      "url": "https://v0.dev",
+      "owner": "vercel",
+      "repo": "v0",
+      "categories": [
+        "developer-frontend-developer",
+        "graphic-web-design",
+        "graphic-ui-design"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "ui",
+        "react",
+        "nextjs",
+        "generator"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "v0"
+      },
+      "meta": {
+        "pricing": "freemium",
+        "license": "proprietary",
+        "provider": "vercel",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-192"
+    },
+    {
+      "name": "Midjourney",
+      "desc": "Tạo ảnh nghệ thuật chất lượng cao.",
+      "descEn": "High-quality AI image generation.",
+      "url": "https://www.midjourney.com",
+      "owner": "midjourney",
+      "repo": "midjourney",
+      "categories": [
+        "image-text-to-image",
+        "image-portrait-generation",
+        "graphic-illustration"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "image-generation",
+        "art",
+        "midjourney"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "MJ"
+      },
+      "meta": {
+        "pricing": "paid",
+        "license": "proprietary",
+        "provider": "midjourney",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-193"
+    },
+    {
+      "name": "Runway",
+      "desc": "Tạo và chỉnh video bằng AI.",
+      "descEn": "AI video generation and editing.",
+      "url": "https://runwayml.com",
+      "owner": "runway",
+      "repo": "runway",
+      "categories": [
+        "video-text-to-video",
+        "video-image-to-video",
+        "video-ai-video-generation",
+        "video-visual-effects-vfx"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "video-generation",
+        "editing",
+        "runway"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "RW"
+      },
+      "meta": {
+        "pricing": "freemium",
+        "license": "proprietary",
+        "provider": "runway",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-194"
+    },
+    {
+      "name": "Suno",
+      "desc": "Tạo bài hát từ mô tả.",
+      "descEn": "Generate full songs from a description.",
+      "url": "https://suno.com",
+      "owner": "suno",
+      "repo": "suno",
+      "categories": [
+        "audio-music-generation",
+        "audio-songwriting",
+        "audio-lyrics-generation"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "music",
+        "generation",
+        "suno"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "suno"
+      },
+      "meta": {
+        "pricing": "freemium",
+        "license": "proprietary",
+        "provider": "suno",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-195"
+    },
+    {
+      "name": "ElevenLabs",
+      "desc": "TTS, clone giọng và lồng tiếng.",
+      "descEn": "TTS, voice cloning, and dubbing.",
+      "url": "https://elevenlabs.io",
+      "owner": "elevenlabs",
+      "repo": "elevenlabs",
+      "categories": [
+        "audio-text-to-speech",
+        "audio-voice-cloning",
+        "audio-voiceover-production",
+        "audio-audio-dubbing"
+      ],
+      "types": [
+        "ai-tool",
+        "api"
+      ],
+      "tags": [
+        "tts",
+        "voice",
+        "dubbing"
+      ],
+      "icon": {
+        "t": "brand",
+        "slug": "elevenlabs"
+      },
+      "meta": {
+        "pricing": "freemium",
+        "license": "proprietary",
+        "provider": "elevenlabs",
+        "platforms": [
+          "web",
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-196"
+    },
+    {
+      "name": "Hugging Face Datasets",
+      "desc": "Thư viện và hub dataset cho machine learning.",
+      "descEn": "Dataset library and hub for machine learning.",
+      "url": "https://github.com/huggingface/datasets",
+      "owner": "huggingface",
+      "repo": "datasets",
+      "categories": [
+        "data-data-cleaning",
+        "data-data-labeling",
+        "data-machine-learning"
+      ],
+      "types": [
+        "dataset",
+        "library"
+      ],
+      "tags": [
+        "datasets",
+        "nlp",
+        "ml"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "huggingface",
+        "platforms": [
+          "web",
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud",
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-197"
+    },
+    {
+      "name": "Claude Code Hooks Mastery",
+      "desc": "Mẫu và hướng dẫn dùng hook trong Claude Code.",
+      "descEn": "Patterns and guide for Claude Code hooks.",
+      "url": "https://github.com/disler/claude-code-hooks-mastery",
+      "owner": "disler",
+      "repo": "claude-code-hooks-mastery",
+      "categories": [
+        "automation-ai-coding-agents",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-hook",
+        "tutorial",
+        "github-repo"
+      ],
+      "tags": [
+        "hooks",
+        "claude-code",
+        "automation"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "HK"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-198"
+    },
+    {
+      "name": "LiteLLM",
+      "desc": "Proxy và SDK gọi 100+ LLM qua một API.",
+      "descEn": "Proxy and SDK to call 100+ LLMs through one API.",
+      "url": "https://github.com/BerriAI/litellm",
+      "owner": "BerriAI",
+      "repo": "litellm",
+      "categories": [
+        "developer-ai-engineer",
+        "developer-backend-developer"
+      ],
+      "types": [
+        "api",
+        "sdk",
+        "library"
+      ],
+      "tags": [
+        "llm-proxy",
+        "api",
+        "gateway"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "self-hosted"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-199"
+    }
+  ]
+};

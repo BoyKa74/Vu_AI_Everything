@@ -1,0 +1,37 @@
+# AI Everything
+
+> A living, bilingual (Vietnamese/English) catalog of AI skills, agents, MCP servers, tools, models and resources for 23 fields. Every resource links to its original source; the catalog stores only names, short descriptions, metadata and links.
+
+## Main
+
+- [Live catalog](https://boyka74.github.io/Vu_AI_Everything/): filterable static site with 199 resources, 23 fields, 440 specialties, 25 resource types and 13 filters.
+- [README](https://github.com/BoyKa74/Vu_AI_Everything/blob/main/README.md): usage, data model, contribution rules and branch-protection setup.
+- [Canonical data](https://raw.githubusercontent.com/BoyKa74/Vu_AI_Everything/main/assets/data.js): `window.CATALOG` with the full taxonomy and resource records.
+- [Project memory for AI agents](https://github.com/BoyKa74/Vu_AI_Everything/blob/main/AGENTS.md): data rules, UI conventions and decisions.
+- [Contribute](https://github.com/BoyKa74/Vu_AI_Everything/blob/main/.github/PULL_REQUEST_TEMPLATE.md): fork, branch, validate, open a PR; main requires maintainer review.
+
+## Fields
+
+Developer, Content Creation & Writing, Digital Marketing, Social Media Management, Video & Film Production, Image & Photography, Graphic Design, Audio & Music, Animation & 3D, E-commerce, Business & Management, Automation & AI Agents, Data & Analytics, Education & Learning, Research & Science, Finance & Accounting, Document & Office, Cybersecurity, Legal & Compliance, Healthcare & Wellness, Architecture & Engineering, Personal Productivity, Translation & Languages.
+
+## Resource types
+
+AI Tools, AI Skills, AI Agents, AI Models, MCP Servers, Prompts, Workflows, Plugins, Extensions, APIs, SDKs, Frameworks, Libraries, GitHub Repositories, Templates, Datasets, Documentation, Tutorials, Courses, Communities, Benchmarks, AI Rules, AI Hooks, AI Memory, AI Platforms.
+
+## Filters
+
+Pricing (Free, Freemium, Paid), License (Open Source, Proprietary), Provider, Platform, AI Compatibility, Deployment, Popularity, Verification, Security, Difficulty, Language (Vietnamese, English, Chinese), Status, Last Updated.
+
+## Search and deep links
+
+The site supports local search without Vietnamese diacritics and shareable hash state, for example:
+
+- `#domain=developer`
+- `#domain=marketing&cat=marketing-seo-specialist&types=ai-tool&pricing=free&q=seo`
+- `#domain=cybersecurity&types=ai-skill,mcp-server`
+
+## Notes
+
+- The repository is public and prepared for PR-only contributions; the maintainer reviews every change.
+- Resource coverage is growing; specialties without resources display an “updating” state and are open for contributions.
+- Each linked resource retains its own license and trademarks. The site code and catalog metadata are MIT licensed.
