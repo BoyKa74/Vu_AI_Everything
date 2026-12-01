@@ -2381,3 +2381,46 @@ body.is-locked {
     display: none;
   }
 }
+
+/* ---------- Simulated presence ---------- */
+
+.presence {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 14px 0 0;
+  color: var(--dim);
+  font: 10px var(--font-mono);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.presence b {
+  color: var(--ink-2);
+  font-weight: 500;
+}
+
+.presence-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--green);
+  flex: none;
+  animation: presence-pulse 2.4s ease-in-out infinite;
+}
+
+.presence-sep {
+  color: var(--line-strong);
+}
+
+@keyframes presence-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .presence-dot {
+    animation: none;
+  }
+}

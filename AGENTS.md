@@ -97,6 +97,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - Domains can define `groups` (with `nameVi`) and categories a `group`; the sidebar renders collapsible group headings on desktop, flattened on mobile. Cards are buttons (`data-resource`) that open the resource detail dialog, not direct links. The dialog shows GitHub stars/forks (cached per repo), types/categories, a type-aware usage hint, the README/guide link, and **Open on GitHub** / **Star repo** actions. The header GitHub popover belongs to the catalog repo, not individual resources.
 - Favor deep links and shareable filter state (`#domain=...&cat=...&types=...&q=...`).
 - The header GitHub popover fetches `https://api.github.com/repos/BoyKa74/Vu_AI_Everything` for stars/forks; failures are non-fatal.
+- The hero presence line (online / visits) is **simulated client-side** (no analytics/backend): seeded numbers and localStorage, with a “simulated” tooltip. Never present it as real analytics.
 - Keep the catalogue's text warm and specific. Avoid generic AI-marketing language.
 
 ## Contribution and security rules

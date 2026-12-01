@@ -49,6 +49,7 @@ The current catalog is **255 resources across 23 fields and 487 specialties**, w
 - **Resource details.** Click any card to open a detail dialog with live GitHub stars/forks (cached), a type-aware “how to use” hint, the guide link, and prominent **Open on GitHub** / **Star repo** buttons.
 - **Deployment and App Store readiness.** Developer now includes Website Cloning, Web Deployment and Mobile App Deployment, with deployment tooling and App Store compliance playbooks.
 - **Grouped video workspace.** Video & Film Production is organized into 11 production stages (pre-production, generation, editing, enhancement, VFX, audio, content, film, analytics, publishing, automation), with collapsible groups in the sidebar.
+- **Live presence (simulated).** A small hero counter shows online/visits with a live dot. The numbers are generated client-side and are not real analytics.
 - **Fast, local search.** Search works without diacritics (`bao mat` finds `bảo mật`) and matches names, descriptions, categories and resource types in both languages. Metadata is available through the 13 filters.
 - **Shareable filter state.** Filters and search are encoded in the URL hash, for example:
   `#domain=marketing&cat=marketing-seo-specialist&types=ai-tool&pricing=free&q=seo`

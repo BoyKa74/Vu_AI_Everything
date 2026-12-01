@@ -83,6 +83,9 @@
       switchToDark: "Chuyển sang giao diện tối",
       langSwitch: "Chuyển sang tiếng Anh",
       closeDetails: "Đóng chi tiết",
+      onlineNow: "đang online",
+      visits: "lượt truy cập",
+      presenceNote: "Số liệu mô phỏng",
       usageTitle: "Cách dùng",
       readGuide: "Đọc hướng dẫn",
       openGithub: "Mở trên GitHub",
@@ -167,6 +170,9 @@
       switchToDark: "Switch to dark theme",
       langSwitch: "Switch to Vietnamese",
       closeDetails: "Close details",
+      onlineNow: "online now",
+      visits: "visits",
+      presenceNote: "Simulated numbers",
       usageTitle: "How to use",
       readGuide: "Read the guide",
       openGithub: "Open on GitHub",
@@ -441,6 +447,11 @@
   ITEMS.forEach(function (entry) { ITEM_BY_ID[entry.id] = entry; });
   var repoStatsCache = {};
   try { repoStatsCache = JSON.parse(sessionStorage.getItem("aie-resource-stats") || "{}") || {}; } catch (error) {}
+  var presenceOnlineEl = document.getElementById("presence-online");
+  var presenceVisitsEl = document.getElementById("presence-visits");
+  var presenceOnline = 0;
+  var presenceVisits = 0;
+  var presenceVisitDay = "";
 
   var COUNTS = {
     types: {},
@@ -922,6 +933,77 @@
     }
   }
 
+  function formatCount(value) {
+    return Number(value).toLocaleString(lang === "vi" ? "vi-VN" : "en-US");
+  }
+
+  function renderPresence() {
+    if (!presenceOnlineEl || !presenceVisitsEl) return;
+    presenceOnlineEl.textContent = formatCount(presenceOnline);
+    presenceVisitsEl.textContent = formatCount(presenceVisits);
+  }
+
+  function presenceOnlineSeed() {
+    var hour = new Date().getHours();
+    var peak = Math.max(0, Math.cos(((hour - 20) / 24) * Math.PI * 2));
+    return Math.round(9 + peak * 8 + Math.random() * 7);
+  }
+
+  function presenceVisitSeed() {
+    var launch = Date.UTC(2026, 11, 1);
+    var days = Math.max(0, Math.floor((Date.now() - launch) / 86400000));
+    var intraday = Math.floor((Date.now() % 86400000) / 180000);
+    return 18420 + days * 137 + intraday;
+  }
+
+  function savePresenceVisits() {
+    try {
+      localStorage.setItem("aie-presence", JSON.stringify({
+        day: presenceVisitDay,
+        visits: presenceVisits
+      }));
+    } catch (error) {}
+  }
+
+  function scheduleOnline() {
+    window.setTimeout(function () {
+      var delta = Math.floor(Math.random() * 4) - 2;
+      if (delta === 0) delta = Math.random() < 0.5 ? -1 : 1;
+      presenceOnline = Math.max(4, Math.min(42, presenceOnline + delta));
+      renderPresence();
+      scheduleOnline();
+    }, 7000 + Math.floor(Math.random() * 6000));
+  }
+
+  function scheduleVisits() {
+    window.setTimeout(function () {
+      presenceVisits += 1 + Math.floor(Math.random() * 3);
+      savePresenceVisits();
+      renderPresence();
+      scheduleVisits();
+    }, 24000 + Math.floor(Math.random() * 22000));
+  }
+
+  function initPresence() {
+    if (!presenceOnlineEl || !presenceVisitsEl) return;
+    var now = new Date();
+    presenceVisitDay = now.toISOString().slice(0, 10);
+    var stored = null;
+    try { stored = JSON.parse(localStorage.getItem("aie-presence") || "null"); } catch (error) {}
+    var base = presenceVisitSeed();
+    if (stored && stored.day === presenceVisitDay && typeof stored.visits === "number") {
+      presenceVisits = Math.max(base, stored.visits);
+    } else {
+      presenceVisits = base;
+    }
+    presenceVisits += 1;
+    presenceOnline = presenceOnlineSeed();
+    savePresenceVisits();
+    renderPresence();
+    scheduleOnline();
+    scheduleVisits();
+  }
+
   function updateBodyLock() {
     document.body.classList.toggle("is-locked", drawerOpen || resourceOpen);
   }
@@ -1186,6 +1268,7 @@
     lang = nextLang === "en" ? "en" : "vi";
     try { localStorage.setItem("aie-lang", lang); } catch (error) {}
     applyI18n();
+    renderPresence();
     renderDomains();
     renderCategories();
     renderFilterControls();
@@ -1385,5 +1468,6 @@
   renderCategories();
   renderFilterControls();
   render();
+  initPresence();
   setFetchStats();
 })();
