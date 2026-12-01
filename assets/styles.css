@@ -2290,3 +2290,94 @@ body.is-locked {
     justify-content: center;
   }
 }
+
+/* ---------- Grouped specialties (Video & Film Production) ---------- */
+
+.role-group {
+  margin-top: 2px;
+}
+
+.group-head {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  padding: 7px 10px 7px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--muted);
+  font: 11px var(--font-mono);
+  text-align: left;
+  cursor: pointer;
+  transition: color 0.14s ease, background 0.14s ease;
+}
+
+.group-head:hover {
+  background: var(--hover);
+  color: var(--ink);
+}
+
+.group-head .chev {
+  width: 11px;
+  height: 11px;
+  color: var(--dim);
+  flex: none;
+  transition: transform 0.14s ease, color 0.14s ease;
+}
+
+.group-head[aria-expanded="true"] .chev {
+  color: var(--accent);
+  transform: rotate(90deg);
+}
+
+.group-head:hover .chev {
+  color: var(--muted);
+}
+
+.role-group.has-active .group-head {
+  color: var(--ink);
+}
+
+.role-group.has-active .group-head .chev {
+  color: var(--accent);
+}
+
+.group-name {
+  flex: 1;
+  min-width: 0;
+  line-height: 1.35;
+}
+
+.group-count {
+  color: var(--dim);
+  font: 9.5px var(--font-mono);
+  flex: none;
+}
+
+.group-items {
+  display: none;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.role-group.is-open .group-items {
+  display: flex;
+}
+
+@media (min-width: 941px) {
+  .group-items .role {
+    padding-left: 24px;
+  }
+}
+
+@media (max-width: 940px) {
+  .role-group,
+  .role-group .group-items {
+    display: contents;
+  }
+
+  .group-head {
+    display: none;
+  }
+}

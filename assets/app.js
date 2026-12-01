@@ -222,6 +222,8 @@
     q: ""
   };
 
+  var openGroups = {};
+
   var CAT_COUNTS = {};
   var DOMAIN_COUNTS = {};
   ITEMS.forEach(function (item, index) {
@@ -540,23 +542,65 @@
     );
   }
 
+  function groupLabel(group) {
+    return lang === "vi" ? group.nameVi || group.name : group.name;
+  }
+
+  function categoryButton(cat) {
+    var count = CAT_COUNTS[cat.id] || 0;
+    return (
+      '<button class="role' + (count === 0 ? " is-empty" : "") + '" type="button" data-category="' +
+      esc(cat.id) + '" aria-pressed="' + (state.category === cat.id ? "true" : "false") +
+      '" title="' + esc(count + " " + t("items")) + '">' +
+      '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.5 7.5A2.5 2.5 0 0 1 6 5h3.3l1.8 2H18a2.5 2.5 0 0 1 2.5 2.5v7A2.5 2.5 0 0 1 18 19H6a2.5 2.5 0 0 1-2.5-2.5v-9Z" ' +
+      'stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>' +
+      '<span class="role-name">' + esc(cat.name) + "</span>" +
+      '<span class="role-count">' + count + "</span></button>"
+    );
+  }
+
   function renderCategories() {
     var domain = DOMAIN_BY_ID[state.domain];
     railDomain.textContent = domain.name;
     railSub.textContent = fmt("railSpecialties", { n: domain.categories.length });
     var html = [allCategoryButton(domain)];
-    domain.categories.forEach(function (cat) {
-      var count = CAT_COUNTS[cat.id] || 0;
-      html.push(
-        '<button class="role' + (count === 0 ? " is-empty" : "") + '" type="button" data-category="' +
-        esc(cat.id) + '" aria-pressed="' + (state.category === cat.id ? "true" : "false") +
-        '" title="' + esc(count + " " + t("items")) + '">' +
-        '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.5 7.5A2.5 2.5 0 0 1 6 5h3.3l1.8 2H18a2.5 2.5 0 0 1 2.5 2.5v7A2.5 2.5 0 0 1 18 19H6a2.5 2.5 0 0 1-2.5-2.5v-9Z" ' +
-        'stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>' +
-        '<span class="role-name">' + esc(cat.name) + "</span>" +
-        '<span class="role-count">' + count + "</span></button>"
-      );
-    });
+
+    if (domain.groups && domain.groups.length) {
+      var byGroup = {};
+      domain.categories.forEach(function (cat) {
+        if (!byGroup[cat.group]) byGroup[cat.group] = [];
+        byGroup[cat.group].push(cat);
+      });
+      var domainOpen = openGroups[domain.id] || (openGroups[domain.id] = {});
+      var active = state.category !== "all" ? CATEGORY_BY_ID[state.category] : null;
+      var activeGroup = active && active.group ? active.group : null;
+      if (activeGroup) domainOpen[activeGroup] = true;
+
+      domain.groups.forEach(function (group) {
+        var cats = byGroup[group.id] || [];
+        if (!cats.length) return;
+        var open = !!domainOpen[group.id];
+        html.push(
+          '<div class="role-group' + (open ? " is-open" : "") + (activeGroup === group.id ? " has-active" : "") + '">' +
+          '<button class="group-head" type="button" data-group="' + esc(group.id) + '" aria-expanded="' +
+          (open ? "true" : "false") + '">' +
+          '<svg class="chev" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m4 2 4 4-4 4" ' +
+          'stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
+          '<span class="group-name">' + esc(groupLabel(group)) + "</span>" +
+          '<span class="group-count">' + cats.length + "</span></button>" +
+          '<div class="group-items">' + cats.map(categoryButton).join("") + "</div></div>"
+        );
+      });
+
+      var knownGroups = {};
+      domain.groups.forEach(function (group) { knownGroups[group.id] = true; });
+      domain.categories.forEach(function (cat) {
+        if (!cat.group || !knownGroups[cat.group]) html.push(categoryButton(cat));
+      });
+    } else {
+      html = html.concat(domain.categories.map(categoryButton));
+    }
+
     categoryList.innerHTML = html.join("");
   }
 
@@ -1166,6 +1210,17 @@
   });
 
   categoryList.addEventListener("click", function (event) {
+    var groupHead = event.target.closest(".group-head");
+    if (groupHead) {
+      var groupId = groupHead.getAttribute("data-group");
+      var section = groupHead.parentElement;
+      var open = groupHead.getAttribute("aria-expanded") !== "true";
+      groupHead.setAttribute("aria-expanded", open ? "true" : "false");
+      section.classList.toggle("is-open", open);
+      var domainState = openGroups[state.domain] || (openGroups[state.domain] = {});
+      domainState[groupId] = open;
+      return;
+    }
     var button = event.target.closest("[data-category]");
     if (!button) return;
     switchCategory(button.getAttribute("data-category"));

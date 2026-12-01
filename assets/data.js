@@ -562,220 +562,621 @@ window.CATALOG = {
       "keywords": "Video, phim, film, dựng video, production",
       "categories": [
         {
+          "id": "video-video-research",
+          "name": "Video Research",
+          "code": "VIDEO-01",
+          "keywords": "Video Research",
+          "group": "pre-production"
+        },
+        {
+          "id": "video-video-ideation",
+          "name": "Video Ideation",
+          "code": "VIDEO-02",
+          "keywords": "Video Ideation",
+          "group": "pre-production"
+        },
+        {
+          "id": "video-shot-list-generation",
+          "name": "Shot List Generation",
+          "code": "VIDEO-03",
+          "keywords": "Shot List Generation",
+          "group": "pre-production"
+        },
+        {
+          "id": "video-ai-cinematography",
+          "name": "AI Cinematography",
+          "code": "VIDEO-04",
+          "keywords": "AI Cinematography",
+          "group": "pre-production"
+        },
+        {
+          "id": "video-video-prompt-engineering",
+          "name": "Video Prompt Engineering",
+          "code": "VIDEO-05",
+          "keywords": "Video Prompt Engineering",
+          "group": "pre-production"
+        },
+        {
+          "id": "video-character-consistency",
+          "name": "Character Consistency",
+          "code": "VIDEO-06",
+          "keywords": "Character Consistency",
+          "group": "pre-production"
+        },
+        {
+          "id": "video-scene-consistency",
+          "name": "Scene Consistency",
+          "code": "VIDEO-07",
+          "keywords": "Scene Consistency",
+          "group": "pre-production"
+        },
+        {
+          "id": "video-animatic-previsualization",
+          "name": "Animatic & Previsualization",
+          "code": "VIDEO-08",
+          "keywords": "Animatic & Previsualization",
+          "group": "pre-production"
+        },
+        {
+          "id": "video-video-storyboarding",
+          "name": "Video Storyboarding",
+          "code": "VIDEO-09",
+          "keywords": "Video Storyboarding",
+          "group": "pre-production"
+        },
+        {
+          "id": "video-video-script-generation",
+          "name": "Video Script Generation",
+          "code": "VIDEO-10",
+          "keywords": "Video Script Generation",
+          "group": "pre-production"
+        },
+        {
           "id": "video-text-to-video",
           "name": "Text-to-Video",
-          "code": "VIDEO-01",
-          "keywords": "Text-to-Video"
+          "code": "VIDEO-11",
+          "keywords": "Text-to-Video",
+          "group": "generation"
         },
         {
           "id": "video-image-to-video",
           "name": "Image-to-Video",
-          "code": "VIDEO-02",
-          "keywords": "Image-to-Video"
+          "code": "VIDEO-12",
+          "keywords": "Image-to-Video",
+          "group": "generation"
         },
         {
           "id": "video-video-to-video",
           "name": "Video-to-Video",
-          "code": "VIDEO-03",
-          "keywords": "Video-to-Video"
+          "code": "VIDEO-13",
+          "keywords": "Video-to-Video",
+          "group": "generation"
         },
         {
           "id": "video-ai-video-generation",
           "name": "AI Video Generation",
-          "code": "VIDEO-04",
-          "keywords": "AI Video Generation"
-        },
-        {
-          "id": "video-video-editing",
-          "name": "Video Editing",
-          "code": "VIDEO-05",
-          "keywords": "Video Editing"
-        },
-        {
-          "id": "video-video-enhancement",
-          "name": "Video Enhancement",
-          "code": "VIDEO-06",
-          "keywords": "Video Enhancement"
-        },
-        {
-          "id": "video-video-upscaling",
-          "name": "Video Upscaling",
-          "code": "VIDEO-07",
-          "keywords": "Video Upscaling"
-        },
-        {
-          "id": "video-video-restoration",
-          "name": "Video Restoration",
-          "code": "VIDEO-08",
-          "keywords": "Video Restoration"
-        },
-        {
-          "id": "video-video-stabilization",
-          "name": "Video Stabilization",
-          "code": "VIDEO-09",
-          "keywords": "Video Stabilization"
-        },
-        {
-          "id": "video-video-background-removal",
-          "name": "Video Background Removal",
-          "code": "VIDEO-10",
-          "keywords": "Video Background Removal"
-        },
-        {
-          "id": "video-video-object-removal",
-          "name": "Video Object Removal",
-          "code": "VIDEO-11",
-          "keywords": "Video Object Removal"
-        },
-        {
-          "id": "video-video-color-grading",
-          "name": "Video Color Grading",
-          "code": "VIDEO-12",
-          "keywords": "Video Color Grading"
-        },
-        {
-          "id": "video-video-compression",
-          "name": "Video Compression",
-          "code": "VIDEO-13",
-          "keywords": "Video Compression"
-        },
-        {
-          "id": "video-video-translation",
-          "name": "Video Translation",
           "code": "VIDEO-14",
-          "keywords": "Video Translation"
-        },
-        {
-          "id": "video-video-dubbing",
-          "name": "Video Dubbing",
-          "code": "VIDEO-15",
-          "keywords": "Video Dubbing"
-        },
-        {
-          "id": "video-lip-sync",
-          "name": "Lip Sync",
-          "code": "VIDEO-16",
-          "keywords": "Lip Sync"
-        },
-        {
-          "id": "video-subtitle-caption-generation",
-          "name": "Subtitle & Caption Generation",
-          "code": "VIDEO-17",
-          "keywords": "Subtitle & Caption Generation"
+          "keywords": "AI Video Generation",
+          "group": "generation"
         },
         {
           "id": "video-ai-avatar-talking-head",
           "name": "AI Avatar & Talking Head",
+          "code": "VIDEO-15",
+          "keywords": "AI Avatar & Talking Head",
+          "group": "generation"
+        },
+        {
+          "id": "video-reference-to-video",
+          "name": "Reference-to-Video",
+          "code": "VIDEO-16",
+          "keywords": "Reference-to-Video",
+          "group": "generation"
+        },
+        {
+          "id": "video-audio-to-video",
+          "name": "Audio-to-Video",
+          "code": "VIDEO-17",
+          "keywords": "Audio-to-Video",
+          "group": "generation"
+        },
+        {
+          "id": "video-music-to-video",
+          "name": "Music-to-Video",
           "code": "VIDEO-18",
-          "keywords": "AI Avatar & Talking Head"
+          "keywords": "Music-to-Video",
+          "group": "generation"
         },
         {
-          "id": "video-faceless-video-creation",
-          "name": "Faceless Video Creation",
+          "id": "video-website-to-video",
+          "name": "Website-to-Video",
           "code": "VIDEO-19",
-          "keywords": "Faceless Video Creation"
+          "keywords": "Website-to-Video",
+          "group": "generation"
         },
         {
-          "id": "video-short-form-video-creation",
-          "name": "Short-Form Video Creation",
+          "id": "video-document-to-video",
+          "name": "Document-to-Video",
           "code": "VIDEO-20",
-          "keywords": "Short-Form Video Creation"
+          "keywords": "Document-to-Video",
+          "group": "generation"
         },
         {
-          "id": "video-long-form-video-creation",
-          "name": "Long-Form Video Creation",
+          "id": "video-video-extension",
+          "name": "Video Extension",
           "code": "VIDEO-21",
-          "keywords": "Long-Form Video Creation"
+          "keywords": "Video Extension",
+          "group": "generation"
         },
         {
-          "id": "video-youtube-video-production",
-          "name": "YouTube Video Production",
+          "id": "video-video-outpainting",
+          "name": "Video Outpainting",
           "code": "VIDEO-22",
-          "keywords": "YouTube Video Production"
+          "keywords": "Video Outpainting",
+          "group": "generation"
         },
         {
-          "id": "video-tiktok-video-production",
-          "name": "TikTok Video Production",
+          "id": "video-video-editing",
+          "name": "Video Editing",
           "code": "VIDEO-23",
-          "keywords": "TikTok Video Production"
+          "keywords": "Video Editing",
+          "group": "editing"
         },
         {
-          "id": "video-video-advertising",
-          "name": "Video Advertising",
+          "id": "video-video-background-removal",
+          "name": "Video Background Removal",
           "code": "VIDEO-24",
-          "keywords": "Video Advertising"
+          "keywords": "Video Background Removal",
+          "group": "editing"
         },
         {
-          "id": "video-product-video-creation",
-          "name": "Product Video Creation",
+          "id": "video-video-object-removal",
+          "name": "Video Object Removal",
           "code": "VIDEO-25",
-          "keywords": "Product Video Creation"
+          "keywords": "Video Object Removal",
+          "group": "editing"
         },
         {
-          "id": "video-film-production",
-          "name": "Film Production",
+          "id": "video-video-color-grading",
+          "name": "Video Color Grading",
           "code": "VIDEO-26",
-          "keywords": "Film Production"
+          "keywords": "Video Color Grading",
+          "group": "editing"
         },
         {
-          "id": "video-documentary-production",
-          "name": "Documentary Production",
+          "id": "video-video-compression",
+          "name": "Video Compression",
           "code": "VIDEO-27",
-          "keywords": "Documentary Production"
+          "keywords": "Video Compression",
+          "group": "editing"
         },
         {
           "id": "video-screen-recording",
           "name": "Screen Recording",
           "code": "VIDEO-28",
-          "keywords": "Screen Recording"
+          "keywords": "Screen Recording",
+          "group": "editing"
         },
         {
-          "id": "video-video-summarization",
-          "name": "Video Summarization",
+          "id": "video-video-inpainting",
+          "name": "Video Inpainting",
           "code": "VIDEO-29",
-          "keywords": "Video Summarization"
+          "keywords": "Video Inpainting",
+          "group": "editing"
         },
         {
-          "id": "video-video-storyboarding",
-          "name": "Video Storyboarding",
+          "id": "video-video-reframing",
+          "name": "Video Reframing",
           "code": "VIDEO-30",
-          "keywords": "Video Storyboarding"
+          "keywords": "Video Reframing",
+          "group": "editing"
         },
         {
-          "id": "video-video-script-generation",
-          "name": "Video Script Generation",
+          "id": "video-scene-detection",
+          "name": "Scene Detection",
           "code": "VIDEO-31",
-          "keywords": "Video Script Generation"
+          "keywords": "Scene Detection",
+          "group": "editing"
         },
         {
-          "id": "video-motion-graphics",
-          "name": "Motion Graphics",
+          "id": "video-video-segmentation",
+          "name": "Video Segmentation",
           "code": "VIDEO-32",
-          "keywords": "Motion Graphics"
+          "keywords": "Video Segmentation",
+          "group": "editing"
+        },
+        {
+          "id": "video-video-object-tracking",
+          "name": "Video Object Tracking",
+          "code": "VIDEO-33",
+          "keywords": "Video Object Tracking",
+          "group": "editing"
+        },
+        {
+          "id": "video-video-enhancement",
+          "name": "Video Enhancement",
+          "code": "VIDEO-34",
+          "keywords": "Video Enhancement",
+          "group": "enhancement"
+        },
+        {
+          "id": "video-video-upscaling",
+          "name": "Video Upscaling",
+          "code": "VIDEO-35",
+          "keywords": "Video Upscaling",
+          "group": "enhancement"
+        },
+        {
+          "id": "video-video-restoration",
+          "name": "Video Restoration",
+          "code": "VIDEO-36",
+          "keywords": "Video Restoration",
+          "group": "enhancement"
+        },
+        {
+          "id": "video-video-stabilization",
+          "name": "Video Stabilization",
+          "code": "VIDEO-37",
+          "keywords": "Video Stabilization",
+          "group": "enhancement"
+        },
+        {
+          "id": "video-video-frame-interpolation",
+          "name": "Video Frame Interpolation",
+          "code": "VIDEO-38",
+          "keywords": "Video Frame Interpolation",
+          "group": "enhancement"
+        },
+        {
+          "id": "video-video-colorization",
+          "name": "Video Colorization",
+          "code": "VIDEO-39",
+          "keywords": "Video Colorization",
+          "group": "enhancement"
+        },
+        {
+          "id": "video-video-denoising",
+          "name": "Video Denoising",
+          "code": "VIDEO-40",
+          "keywords": "Video Denoising",
+          "group": "enhancement"
+        },
+        {
+          "id": "video-video-deblurring",
+          "name": "Video Deblurring",
+          "code": "VIDEO-41",
+          "keywords": "Video Deblurring",
+          "group": "enhancement"
+        },
+        {
+          "id": "video-video-deinterlacing",
+          "name": "Video Deinterlacing",
+          "code": "VIDEO-42",
+          "keywords": "Video Deinterlacing",
+          "group": "enhancement"
+        },
+        {
+          "id": "video-video-quality-assessment",
+          "name": "Video Quality Assessment",
+          "code": "VIDEO-43",
+          "keywords": "Video Quality Assessment",
+          "group": "enhancement"
         },
         {
           "id": "video-visual-effects-vfx",
           "name": "Visual Effects (VFX)",
-          "code": "VIDEO-33",
-          "keywords": "Visual Effects (VFX)"
+          "code": "VIDEO-44",
+          "keywords": "Visual Effects (VFX)",
+          "group": "vfx"
+        },
+        {
+          "id": "video-motion-graphics",
+          "name": "Motion Graphics",
+          "code": "VIDEO-45",
+          "keywords": "Motion Graphics",
+          "group": "vfx"
+        },
+        {
+          "id": "video-ai-animation",
+          "name": "AI Animation",
+          "code": "VIDEO-46",
+          "keywords": "AI Animation",
+          "group": "vfx"
+        },
+        {
+          "id": "video-video-transition-generation",
+          "name": "Video Transition Generation",
+          "code": "VIDEO-47",
+          "keywords": "Video Transition Generation",
+          "group": "vfx"
+        },
+        {
+          "id": "video-video-compositing",
+          "name": "Video Compositing",
+          "code": "VIDEO-48",
+          "keywords": "Video Compositing",
+          "group": "vfx"
+        },
+        {
+          "id": "video-video-translation",
+          "name": "Video Translation",
+          "code": "VIDEO-49",
+          "keywords": "Video Translation",
+          "group": "audio"
+        },
+        {
+          "id": "video-video-dubbing",
+          "name": "Video Dubbing",
+          "code": "VIDEO-50",
+          "keywords": "Video Dubbing",
+          "group": "audio"
+        },
+        {
+          "id": "video-lip-sync",
+          "name": "Lip Sync",
+          "code": "VIDEO-51",
+          "keywords": "Lip Sync",
+          "group": "audio"
+        },
+        {
+          "id": "video-subtitle-caption-generation",
+          "name": "Subtitle & Caption Generation",
+          "code": "VIDEO-52",
+          "keywords": "Subtitle & Caption Generation",
+          "group": "audio"
+        },
+        {
+          "id": "video-faceless-video-creation",
+          "name": "Faceless Video Creation",
+          "code": "VIDEO-53",
+          "keywords": "Faceless Video Creation",
+          "group": "content"
+        },
+        {
+          "id": "video-short-form-video-creation",
+          "name": "Short-Form Video Creation",
+          "code": "VIDEO-54",
+          "keywords": "Short-Form Video Creation",
+          "group": "content"
+        },
+        {
+          "id": "video-long-form-video-creation",
+          "name": "Long-Form Video Creation",
+          "code": "VIDEO-55",
+          "keywords": "Long-Form Video Creation",
+          "group": "content"
+        },
+        {
+          "id": "video-youtube-video-production",
+          "name": "YouTube Video Production",
+          "code": "VIDEO-56",
+          "keywords": "YouTube Video Production",
+          "group": "content"
+        },
+        {
+          "id": "video-tiktok-video-production",
+          "name": "TikTok Video Production",
+          "code": "VIDEO-57",
+          "keywords": "TikTok Video Production",
+          "group": "content"
+        },
+        {
+          "id": "video-video-advertising",
+          "name": "Video Advertising",
+          "code": "VIDEO-58",
+          "keywords": "Video Advertising",
+          "group": "content"
+        },
+        {
+          "id": "video-product-video-creation",
+          "name": "Product Video Creation",
+          "code": "VIDEO-59",
+          "keywords": "Product Video Creation",
+          "group": "content"
+        },
+        {
+          "id": "video-ugc-video-creation",
+          "name": "UGC Video Creation",
+          "code": "VIDEO-60",
+          "keywords": "UGC Video Creation",
+          "group": "content"
+        },
+        {
+          "id": "video-explainer-video-creation",
+          "name": "Explainer Video Creation",
+          "code": "VIDEO-61",
+          "keywords": "Explainer Video Creation",
+          "group": "content"
+        },
+        {
+          "id": "video-educational-video-creation",
+          "name": "Educational Video Creation",
+          "code": "VIDEO-62",
+          "keywords": "Educational Video Creation",
+          "group": "content"
+        },
+        {
+          "id": "video-music-video-production",
+          "name": "Music Video Production",
+          "code": "VIDEO-63",
+          "keywords": "Music Video Production",
+          "group": "content"
+        },
+        {
+          "id": "video-podcast-video-production",
+          "name": "Podcast Video Production",
+          "code": "VIDEO-64",
+          "keywords": "Podcast Video Production",
+          "group": "content"
+        },
+        {
+          "id": "video-product-demo-video",
+          "name": "Product Demo Video",
+          "code": "VIDEO-65",
+          "keywords": "Product Demo Video",
+          "group": "content"
+        },
+        {
+          "id": "video-movie-trailer-generation",
+          "name": "Movie Trailer Generation",
+          "code": "VIDEO-66",
+          "keywords": "Movie Trailer Generation",
+          "group": "content"
+        },
+        {
+          "id": "video-real-estate-video-production",
+          "name": "Real Estate Video Production",
+          "code": "VIDEO-67",
+          "keywords": "Real Estate Video Production",
+          "group": "content"
+        },
+        {
+          "id": "video-live-streaming",
+          "name": "Live Streaming",
+          "code": "VIDEO-68",
+          "keywords": "Live Streaming",
+          "group": "content"
+        },
+        {
+          "id": "video-film-production",
+          "name": "Film Production",
+          "code": "VIDEO-69",
+          "keywords": "Film Production",
+          "group": "film"
+        },
+        {
+          "id": "video-documentary-production",
+          "name": "Documentary Production",
+          "code": "VIDEO-70",
+          "keywords": "Documentary Production",
+          "group": "film"
         },
         {
           "id": "video-video-analytics",
           "name": "Video Analytics",
-          "code": "VIDEO-34",
-          "keywords": "Video Analytics"
+          "code": "VIDEO-71",
+          "keywords": "Video Analytics",
+          "group": "analytics"
         },
         {
-          "id": "video-video-repurposing",
-          "name": "Video Repurposing",
-          "code": "VIDEO-35",
-          "keywords": "Video Repurposing"
+          "id": "video-video-summarization",
+          "name": "Video Summarization",
+          "code": "VIDEO-72",
+          "keywords": "Video Summarization",
+          "group": "analytics"
+        },
+        {
+          "id": "video-video-search-understanding",
+          "name": "Video Search & Understanding",
+          "code": "VIDEO-73",
+          "keywords": "Video Search & Understanding",
+          "group": "analytics"
+        },
+        {
+          "id": "video-video-seo",
+          "name": "Video SEO",
+          "code": "VIDEO-74",
+          "keywords": "Video SEO",
+          "group": "publishing"
+        },
+        {
+          "id": "video-video-thumbnail-generation",
+          "name": "Video Thumbnail Generation",
+          "code": "VIDEO-75",
+          "keywords": "Video Thumbnail Generation",
+          "group": "publishing"
+        },
+        {
+          "id": "video-video-content-moderation",
+          "name": "Video Content Moderation",
+          "code": "VIDEO-76",
+          "keywords": "Video Content Moderation",
+          "group": "publishing"
+        },
+        {
+          "id": "video-video-asset-management",
+          "name": "Video Asset Management",
+          "code": "VIDEO-77",
+          "keywords": "Video Asset Management",
+          "group": "publishing"
         },
         {
           "id": "video-automated-video-publishing",
           "name": "Automated Video Publishing",
-          "code": "VIDEO-36",
-          "keywords": "Automated Video Publishing"
+          "code": "VIDEO-78",
+          "keywords": "Automated Video Publishing",
+          "group": "automation"
+        },
+        {
+          "id": "video-video-repurposing",
+          "name": "Video Repurposing",
+          "code": "VIDEO-79",
+          "keywords": "Video Repurposing",
+          "group": "automation"
+        },
+        {
+          "id": "video-automatic-video-cutting",
+          "name": "Automatic Video Cutting",
+          "code": "VIDEO-80",
+          "keywords": "Automatic Video Cutting",
+          "group": "automation"
+        }
+      ],
+      "groups": [
+        {
+          "id": "pre-production",
+          "name": "Pre-Production",
+          "nameVi": "Tiền kỳ"
+        },
+        {
+          "id": "generation",
+          "name": "Video Generation",
+          "nameVi": "Tạo video"
+        },
+        {
+          "id": "editing",
+          "name": "Video Editing",
+          "nameVi": "Chỉnh sửa video"
+        },
+        {
+          "id": "enhancement",
+          "name": "Video Enhancement & Restoration",
+          "nameVi": "Nâng cao & phục hồi"
+        },
+        {
+          "id": "vfx",
+          "name": "Visual Effects & Animation",
+          "nameVi": "Hiệu ứng & hoạt hình"
+        },
+        {
+          "id": "audio",
+          "name": "Audio & Localization",
+          "nameVi": "Âm thanh & bản địa hóa"
+        },
+        {
+          "id": "content",
+          "name": "Content Production",
+          "nameVi": "Sản xuất nội dung"
+        },
+        {
+          "id": "film",
+          "name": "Film & Documentary",
+          "nameVi": "Phim & tài liệu"
+        },
+        {
+          "id": "analytics",
+          "name": "Video Analytics",
+          "nameVi": "Phân tích video"
+        },
+        {
+          "id": "publishing",
+          "name": "Publishing & Distribution",
+          "nameVi": "Xuất bản & phân phối"
+        },
+        {
+          "id": "automation",
+          "name": "Video Automation",
+          "nameVi": "Tự động hoá video"
         }
       ]
     },
@@ -9951,7 +10352,9 @@ window.CATALOG = {
       "categories": [
         "video-short-form-video-creation",
         "video-tiktok-video-production",
-        "video-youtube-video-production"
+        "video-youtube-video-production",
+        "video-faceless-video-creation",
+        "video-video-script-generation"
       ],
       "types": [
         "ai-tool",
@@ -13843,6 +14246,1937 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-212"
+    },
+    {
+      "name": "OpenMontage",
+      "desc": "Hệ thống sản xuất video bằng agent với 12 pipeline và 100+ tool cho phim, quảng cáo, video sản phẩm và storyboard.",
+      "descEn": "Agentic video production system with 12 pipelines and 100+ tools for film, ads, product videos and storyboards.",
+      "url": "https://github.com/calesthio/OpenMontage",
+      "owner": "calesthio",
+      "repo": "OpenMontage",
+      "categories": [
+        "video-long-form-video-creation",
+        "video-video-advertising",
+        "video-product-video-creation",
+        "video-film-production",
+        "video-documentary-production",
+        "video-video-storyboarding",
+        "video-motion-graphics"
+      ],
+      "types": [
+        "ai-agent",
+        "workflow"
+      ],
+      "tags": [
+        "agentic-video",
+        "film",
+        "ads",
+        "storyboard"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-213"
+    },
+    {
+      "name": "Awesome Video Skills",
+      "desc": "Tổng hợp skill, tool, framework và workflow làm video bằng code và AI agent.",
+      "descEn": "Curated skills, tools, frameworks and workflows for making video with code and AI agents.",
+      "url": "https://github.com/AaronAust1n/awesome-video-skills",
+      "owner": "AaronAust1n",
+      "repo": "awesome-video-skills",
+      "categories": [
+        "video-video-research",
+        "video-video-ideation"
+      ],
+      "types": [
+        "github-repo",
+        "community"
+      ],
+      "tags": [
+        "awesome",
+        "video",
+        "skills",
+        "agents"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-214"
+    },
+    {
+      "name": "Awesome AI Video Tools",
+      "desc": "Hơn 50 repo AI video cho tạo, dựng, streaming và hiểu video, xếp theo stars.",
+      "descEn": "50+ AI video repositories for generation, editing, streaming and understanding, sorted by stars.",
+      "url": "https://github.com/Thedurancode/awesome-ai-video-tools",
+      "owner": "Thedurancode",
+      "repo": "awesome-ai-video-tools",
+      "categories": [
+        "video-video-research",
+        "video-video-analytics"
+      ],
+      "types": [
+        "github-repo",
+        "community"
+      ],
+      "tags": [
+        "awesome",
+        "video",
+        "ai-tools",
+        "streaming"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-215"
+    },
+    {
+      "name": "AI Video Production Editor",
+      "desc": "AI film studio mã nguồn mở: kịch bản, storyboard, dựng phim, chỉnh màu và xuất video.",
+      "descEn": "Open-source AI film studio with script, storyboard, editing, color grading and export.",
+      "url": "https://github.com/LudwigKienle/ai-video-production-editor",
+      "owner": "LudwigKienle",
+      "repo": "ai-video-production-editor",
+      "categories": [
+        "video-long-form-video-creation",
+        "video-film-production",
+        "video-video-storyboarding",
+        "video-video-editing",
+        "video-video-color-grading"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "film-studio",
+        "storyboard",
+        "editing"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-216"
+    },
+    {
+      "name": "Video Studio",
+      "desc": "Bộ công cụ dựng video AI và skill cho Claude Code, giúp quy trình dựng phim lặp lại được.",
+      "descEn": "AI-native video editing toolkit and Claude Code skill for repeatable agentic editing.",
+      "url": "https://github.com/playlikeboy/video-studio",
+      "owner": "playlikeboy",
+      "repo": "video-studio",
+      "categories": [
+        "video-video-editing"
+      ],
+      "types": [
+        "ai-skill"
+      ],
+      "tags": [
+        "video-editing",
+        "claude-code",
+        "workflow"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-217"
+    },
+    {
+      "name": "VACE",
+      "desc": "Model tạo và chỉnh video all-in-one: tạo theo tham chiếu, inpainting và hơn thế.",
+      "descEn": "All-in-one video creation and editing model for reference-based generation, inpainting and more.",
+      "url": "https://github.com/ali-vilab/VACE",
+      "owner": "ali-vilab",
+      "repo": "VACE",
+      "categories": [
+        "video-video-to-video",
+        "video-video-editing",
+        "video-video-inpainting",
+        "video-reference-to-video"
+      ],
+      "types": [
+        "ai-model"
+      ],
+      "tags": [
+        "video-generation",
+        "editing",
+        "inpainting"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "alibaba",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-218"
+    },
+    {
+      "name": "Wan2.1",
+      "desc": "Dòng model tạo video quy mô lớn: text-to-video, image-to-video và chỉnh video.",
+      "descEn": "Open large-scale video generation models for text-to-video, image-to-video and video editing.",
+      "url": "https://github.com/Wan-Video/Wan2.1",
+      "owner": "Wan-Video",
+      "repo": "Wan2.1",
+      "categories": [
+        "video-video-to-video",
+        "video-text-to-video",
+        "video-image-to-video",
+        "video-ai-video-generation"
+      ],
+      "types": [
+        "ai-model"
+      ],
+      "tags": [
+        "video-generation",
+        "text-to-video",
+        "image-to-video"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "alibaba",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-219"
+    },
+    {
+      "name": "Auto-Editor",
+      "desc": "Công cụ CLI tự động cắt khoảng lặng và dựng video.",
+      "descEn": "Command-line tool that automatically removes silence and cuts video.",
+      "url": "https://github.com/WyattBlue/auto-editor",
+      "owner": "WyattBlue",
+      "repo": "auto-editor",
+      "categories": [
+        "video-video-editing",
+        "video-automatic-video-cutting"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "auto-cut",
+        "silence",
+        "cli"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-220"
+    },
+    {
+      "name": "VEX",
+      "desc": "Agent Claude Code dành cho dựng video.",
+      "descEn": "Claude Code agent for video editing.",
+      "url": "https://github.com/AKMessi/vex",
+      "owner": "AKMessi",
+      "repo": "vex",
+      "categories": [
+        "video-video-editing"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "claude-code",
+        "video-editing",
+        "agent"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-221"
+    },
+    {
+      "name": "BasicSR",
+      "desc": "Toolbox phục hồi ảnh/video: super-resolution, khử nhiễu, khử mờ.",
+      "descEn": "Image and video restoration toolbox for super-resolution, denoising and deblurring.",
+      "url": "https://github.com/XPixelGroup/BasicSR",
+      "owner": "XPixelGroup",
+      "repo": "BasicSR",
+      "categories": [
+        "video-video-restoration",
+        "video-video-upscaling",
+        "video-video-denoising",
+        "video-video-deblurring"
+      ],
+      "types": [
+        "framework"
+      ],
+      "tags": [
+        "restoration",
+        "upscaling",
+        "denoising"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-222"
+    },
+    {
+      "name": "RestoraX",
+      "desc": "Nền tảng phục hồi video/audio AI self-host với trình dựng pipeline.",
+      "descEn": "Self-hosted AI video and audio restoration platform with a pipeline builder.",
+      "url": "https://github.com/karailker/restorax",
+      "owner": "karailker",
+      "repo": "restorax",
+      "categories": [
+        "video-video-restoration",
+        "video-video-denoising"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "restoration",
+        "self-hosted",
+        "pipeline"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-223"
+    },
+    {
+      "name": "vid.stab",
+      "desc": "Thư viện chống rung video, được FFmpeg và nhiều editor dùng.",
+      "descEn": "Video stabilization library used by FFmpeg and other editors.",
+      "url": "https://github.com/georgmartius/vid.stab",
+      "owner": "georgmartius",
+      "repo": "vid.stab",
+      "categories": [
+        "video-video-stabilization"
+      ],
+      "types": [
+        "library"
+      ],
+      "tags": [
+        "stabilization",
+        "ffmpeg",
+        "library"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-224"
+    },
+    {
+      "name": "RobustVideoMatting",
+      "desc": "Matting video thời gian thực chất lượng cao để thay nền.",
+      "descEn": "High-quality real-time video matting for background replacement.",
+      "url": "https://github.com/PeterL1n/RobustVideoMatting",
+      "owner": "PeterL1n",
+      "repo": "RobustVideoMatting",
+      "categories": [
+        "video-video-background-removal"
+      ],
+      "types": [
+        "ai-model"
+      ],
+      "tags": [
+        "matting",
+        "background-removal",
+        "realtime"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-225"
+    },
+    {
+      "name": "OBS Background Removal",
+      "desc": "Plugin OBS xoá nền webcam hoặc video theo thời gian thực.",
+      "descEn": "OBS plugin that removes the background from a webcam or video in real time.",
+      "url": "https://github.com/royshil/obs-backgroundremoval",
+      "owner": "royshil",
+      "repo": "obs-backgroundremoval",
+      "categories": [
+        "video-video-background-removal"
+      ],
+      "types": [
+        "plugin"
+      ],
+      "tags": [
+        "obs",
+        "background-removal",
+        "plugin"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-226"
+    },
+    {
+      "name": "ProPainter",
+      "desc": "Model inpainting video để xoá vật thể và lấp vùng thiếu.",
+      "descEn": "Video inpainting model for removing objects and completing missing regions.",
+      "url": "https://github.com/sczhou/ProPainter",
+      "owner": "sczhou",
+      "repo": "ProPainter",
+      "categories": [
+        "video-video-object-removal",
+        "video-video-inpainting"
+      ],
+      "types": [
+        "ai-model"
+      ],
+      "tags": [
+        "inpainting",
+        "object-removal",
+        "video"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-227"
+    },
+    {
+      "name": "VideoPainter",
+      "desc": "Inpainting và chỉnh video độ dài bất kỳ với điều khiển plug-and-play.",
+      "descEn": "Any-length video inpainting and editing with plug-and-play control.",
+      "url": "https://github.com/TencentARC/VideoPainter",
+      "owner": "TencentARC",
+      "repo": "VideoPainter",
+      "categories": [
+        "video-video-object-removal",
+        "video-video-inpainting"
+      ],
+      "types": [
+        "ai-model"
+      ],
+      "tags": [
+        "inpainting",
+        "object-removal",
+        "editing"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "tencent",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-228"
+    },
+    {
+      "name": "Color Grading Skill",
+      "desc": "Skill cho agent thực hiện color grading xác định qua ffmpeg.",
+      "descEn": "Agent skill for deterministic color grading operations via ffmpeg.",
+      "url": "https://github.com/kajisho5/color-grading-skill",
+      "owner": "kajisho5",
+      "repo": "color-grading-skill",
+      "categories": [
+        "video-video-color-grading"
+      ],
+      "types": [
+        "ai-skill"
+      ],
+      "tags": [
+        "color-grading",
+        "ffmpeg",
+        "skill"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-229"
+    },
+    {
+      "name": "VideoColorMatch",
+      "desc": "Tự động khớp màu và grain giữa hai clip video.",
+      "descEn": "Match color grading and grain between two video clips automatically.",
+      "url": "https://github.com/pftq/VideoColorMatch",
+      "owner": "pftq",
+      "repo": "VideoColorMatch",
+      "categories": [
+        "video-video-color-grading"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "color-match",
+        "grain",
+        "editing"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-230"
+    },
+    {
+      "name": "FFmpeg",
+      "desc": "Framework đa phương tiện phổ quát để transcode, dựng, nén và tự động hoá video.",
+      "descEn": "The universal multimedia framework for transcoding, editing, compression and video automation.",
+      "url": "https://github.com/FFmpeg/FFmpeg",
+      "owner": "FFmpeg",
+      "repo": "FFmpeg",
+      "categories": [
+        "video-video-compression",
+        "video-video-editing"
+      ],
+      "types": [
+        "framework"
+      ],
+      "tags": [
+        "transcode",
+        "editing",
+        "compression"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-231"
+    },
+    {
+      "name": "HandBrake",
+      "desc": "Transcoder mã nguồn mở để nén và chuyển đổi video hiệu quả.",
+      "descEn": "Open-source video transcoder for efficient compression and conversion.",
+      "url": "https://github.com/HandBrake/HandBrake",
+      "owner": "HandBrake",
+      "repo": "HandBrake",
+      "categories": [
+        "video-video-compression"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "transcode",
+        "compression",
+        "conversion"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-232"
+    },
+    {
+      "name": "Purffle Shorts",
+      "desc": "Công cụ mã nguồn mở tạo YouTube Shorts và video faceless với mọi LLM.",
+      "descEn": "Open-source AI YouTube Shorts and faceless video generator with any LLM.",
+      "url": "https://github.com/Chamanrajragu/purffle-shorts",
+      "owner": "Chamanrajragu",
+      "repo": "purffle-shorts",
+      "categories": [
+        "video-faceless-video-creation",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "shorts",
+        "faceless",
+        "llm"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-233"
+    },
+    {
+      "name": "OpenShorts",
+      "desc": "AI clip generator mã nguồn mở, biến video dài thành short 9:16.",
+      "descEn": "Open-source AI clip generator that turns long videos into viral 9:16 shorts.",
+      "url": "https://github.com/mutonby/openshorts",
+      "owner": "mutonby",
+      "repo": "openshorts",
+      "categories": [
+        "video-video-repurposing",
+        "video-video-advertising",
+        "video-video-script-generation",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "shorts",
+        "repurposing",
+        "ads"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-234"
+    },
+    {
+      "name": "Remotion",
+      "desc": "Tạo video bằng React; composition và motion graphics tái sử dụng.",
+      "descEn": "Create videos programmatically with React; reusable compositions and motion graphics.",
+      "url": "https://github.com/remotion-dev/remotion",
+      "owner": "remotion-dev",
+      "repo": "remotion",
+      "categories": [
+        "video-motion-graphics",
+        "video-video-compositing"
+      ],
+      "types": [
+        "framework"
+      ],
+      "tags": [
+        "react",
+        "motion-graphics",
+        "compositing"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-235"
+    },
+    {
+      "name": "OBS Studio",
+      "desc": "Phần mềm mã nguồn mở để live stream và quay màn hình.",
+      "descEn": "Free open-source software for live streaming and screen recording.",
+      "url": "https://github.com/obsproject/obs-studio",
+      "owner": "obsproject",
+      "repo": "obs-studio",
+      "categories": [
+        "video-screen-recording",
+        "video-live-streaming"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "streaming",
+        "screen-recording",
+        "obs"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-236"
+    },
+    {
+      "name": "Summarize",
+      "desc": "Tóm tắt video bằng AI từ YouTube, X, Instagram, TikTok và hơn thế.",
+      "descEn": "AI video summarization from YouTube, X, Instagram, TikTok and more.",
+      "url": "https://github.com/martinopiaggi/summarize",
+      "owner": "martinopiaggi",
+      "repo": "summarize",
+      "categories": [
+        "video-video-summarization",
+        "video-video-search-understanding"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "summary",
+        "video-search",
+        "ai"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-237"
+    },
+    {
+      "name": "Ultralytics",
+      "desc": "Model YOLO cho object detection, segmentation và tracking trong video.",
+      "descEn": "YOLO models for object detection, segmentation and tracking in video.",
+      "url": "https://github.com/ultralytics/ultralytics",
+      "owner": "ultralytics",
+      "repo": "ultralytics",
+      "categories": [
+        "video-video-analytics",
+        "video-video-object-tracking",
+        "video-video-segmentation"
+      ],
+      "types": [
+        "framework"
+      ],
+      "tags": [
+        "yolo",
+        "detection",
+        "tracking",
+        "segmentation"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-238"
+    },
+    {
+      "name": "Supervision",
+      "desc": "Bộ công cụ computer vision tái sử dụng cho detection, tracking và annotation.",
+      "descEn": "Reusable computer-vision tools for detection, tracking and annotation.",
+      "url": "https://github.com/roboflow/supervision",
+      "owner": "roboflow",
+      "repo": "supervision",
+      "categories": [
+        "video-video-analytics",
+        "video-video-object-tracking"
+      ],
+      "types": [
+        "library"
+      ],
+      "tags": [
+        "computer-vision",
+        "tracking",
+        "annotation"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-239"
+    },
+    {
+      "name": "Local Shorts Studio",
+      "desc": "Công cụ AI local biến video gameplay hoặc URL thành YouTube Shorts có phụ đề.",
+      "descEn": "Local AI tool that turns gameplay or URLs into captioned YouTube Shorts.",
+      "url": "https://github.com/felixthadi02/local-shorts-studio",
+      "owner": "felixthadi02",
+      "repo": "local-shorts-studio",
+      "categories": [
+        "video-short-form-video-creation",
+        "video-faceless-video-creation",
+        "video-video-repurposing"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "shorts",
+        "local",
+        "captions"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-240"
+    },
+    {
+      "name": "ClipPyme",
+      "desc": "Opus Clip self-host mã nguồn mở, cắt video dài thành short viral.",
+      "descEn": "Self-hosted Opus Clip alternative that turns long videos into viral shorts.",
+      "url": "https://github.com/fralapo/clippyme",
+      "owner": "fralapo",
+      "repo": "clippyme",
+      "categories": [
+        "video-video-repurposing",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "shorts",
+        "repurposing",
+        "self-hosted"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-241"
+    },
+    {
+      "name": "Chopify",
+      "desc": "Công cụ cắt video AI local cho Shorts, Reels, TikTok, có dashboard.",
+      "descEn": "Local AI video clipper for Shorts, Reels and TikTok with a browser dashboard.",
+      "url": "https://github.com/mehbul/chopify",
+      "owner": "mehbul",
+      "repo": "chopify",
+      "categories": [
+        "video-video-repurposing",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "shorts",
+        "clipper",
+        "local"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-242"
+    },
+    {
+      "name": "Postiz Agents",
+      "desc": "CLI Postiz Agents kết nối Claude/OpenClaw để lên lịch đăng bài.",
+      "descEn": "Postiz Agents CLI that connects Claude/OpenClaw to schedule social posts.",
+      "url": "https://github.com/gitroomhq/postiz-agent",
+      "owner": "gitroomhq",
+      "repo": "postiz-agent",
+      "categories": [
+        "video-automated-video-publishing"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "social",
+        "scheduling",
+        "postiz",
+        "agent"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-243"
+    },
+    {
+      "name": "YouTube Automation Agent",
+      "desc": "Pipeline tự động sản xuất và publish YouTube Shorts.",
+      "descEn": "Autonomous YouTube Shorts pipeline for producing and publishing videos.",
+      "url": "https://github.com/prabujayant/youtube-automation-agent",
+      "owner": "prabujayant",
+      "repo": "youtube-automation-agent",
+      "categories": [
+        "video-automated-video-publishing",
+        "video-youtube-video-production"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "youtube",
+        "shorts",
+        "automation",
+        "publishing"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-244"
+    },
+    {
+      "name": "SAM 2",
+      "desc": "SAM 2 của Meta để phân tách và theo dõi đối tượng trong ảnh/video.",
+      "descEn": "Meta Segment Anything Model 2 for segmentation and tracking in images and video.",
+      "url": "https://github.com/facebookresearch/sam2",
+      "owner": "facebookresearch",
+      "repo": "sam2",
+      "categories": [
+        "video-video-segmentation",
+        "video-video-object-tracking",
+        "video-video-analytics"
+      ],
+      "types": [
+        "ai-model"
+      ],
+      "tags": [
+        "segmentation",
+        "tracking",
+        "sam"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "meta",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-245"
+    },
+    {
+      "name": "RIFE",
+      "desc": "Nội suy khung hình video thời gian thực để tăng FPS và làm mượt chuyển động.",
+      "descEn": "Real-time video frame interpolation for higher FPS and smooth motion.",
+      "url": "https://github.com/hzwer/ECCV2022-RIFE",
+      "owner": "hzwer",
+      "repo": "ECCV2022-RIFE",
+      "categories": [
+        "video-video-frame-interpolation",
+        "video-video-enhancement"
+      ],
+      "types": [
+        "ai-model"
+      ],
+      "tags": [
+        "frame-interpolation",
+        "fps",
+        "smooth"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-246"
+    },
+    {
+      "name": "TransNetV2",
+      "desc": "Phát hiện ranh giới cảnh bằng neural network để chia video thành scene.",
+      "descEn": "Neural shot-boundary detection for splitting video into scenes.",
+      "url": "https://github.com/soCzech/TransNetV2",
+      "owner": "soCzech",
+      "repo": "TransNetV2",
+      "categories": [
+        "video-scene-detection"
+      ],
+      "types": [
+        "ai-model"
+      ],
+      "tags": [
+        "scene-detection",
+        "shot-boundary"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-247"
+    },
+    {
+      "name": "PySceneDetect",
+      "desc": "Phát hiện cảnh và chuyển cảnh bằng Python/OpenCV, tự động cắt video.",
+      "descEn": "Python/OpenCV scene-cut and transition detection with automatic splitting.",
+      "url": "https://github.com/Breakthrough/PySceneDetect",
+      "owner": "Breakthrough",
+      "repo": "PySceneDetect",
+      "categories": [
+        "video-scene-detection",
+        "video-automatic-video-cutting"
+      ],
+      "types": [
+        "library"
+      ],
+      "tags": [
+        "scene-detection",
+        "auto-cut",
+        "python"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-248"
+    },
+    {
+      "name": "HyperFrames",
+      "desc": "AI video editor mã nguồn mở: dựng footage hoặc tạo/remake video với Claude Code.",
+      "descEn": "Open-source AI video editor: edit footage or generate and remake videos with Claude Code.",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "owner": "heygen-com",
+      "repo": "hyperframes",
+      "categories": [
+        "video-website-to-video",
+        "video-motion-graphics"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "video-editor",
+        "claude-code",
+        "website-to-video"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-249"
+    },
+    {
+      "name": "Remotion Skills",
+      "desc": "Skill cho agent để làm video và motion graphics bằng Remotion.",
+      "descEn": "Agent skills for building videos and motion graphics with Remotion.",
+      "url": "https://github.com/remotion-dev/skills",
+      "owner": "remotion-dev",
+      "repo": "skills",
+      "categories": [
+        "video-motion-graphics",
+        "video-video-compositing"
+      ],
+      "types": [
+        "ai-skill"
+      ],
+      "tags": [
+        "remotion",
+        "skills",
+        "motion-graphics"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-250"
+    },
+    {
+      "name": "Motion Video Skill",
+      "desc": "Skill cho agent làm motion graphics, video quảng cáo và nhân vật 15–90 giây.",
+      "descEn": "Agent skill for 15–90s motion graphics, promo and character videos.",
+      "url": "https://github.com/unclejobs-ai/motion-video-skill",
+      "owner": "unclejobs-ai",
+      "repo": "motion-video-skill",
+      "categories": [
+        "video-motion-graphics",
+        "video-video-advertising"
+      ],
+      "types": [
+        "ai-skill"
+      ],
+      "tags": [
+        "motion-graphics",
+        "promo",
+        "video"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-251"
+    },
+    {
+      "name": "SadTalker",
+      "desc": "Tạo talking-head từ một ảnh và audio.",
+      "descEn": "Audio-driven talking-head animation from a single image.",
+      "url": "https://github.com/OpenTalker/SadTalker",
+      "owner": "OpenTalker",
+      "repo": "SadTalker",
+      "categories": [
+        "video-audio-to-video",
+        "video-ai-avatar-talking-head"
+      ],
+      "types": [
+        "ai-model"
+      ],
+      "tags": [
+        "talking-head",
+        "audio-to-video",
+        "avatar"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-252"
+    },
+    {
+      "name": "Video Colorizer",
+      "desc": "Tô màu video đen trắng bằng DDColor và làm mượt màu.",
+      "descEn": "Colorize black-and-white video with DDColor and color smoothing.",
+      "url": "https://github.com/fluhartyml/video-colorizer",
+      "owner": "fluhartyml",
+      "repo": "video-colorizer",
+      "categories": [
+        "video-video-colorization"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "colorization",
+        "black-and-white",
+        "video"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-253"
+    },
+    {
+      "name": "Awesome Video Understanding",
+      "desc": "Tổng hợp API, model, MCP server, dataset và paper về hiểu video.",
+      "descEn": "Curated video understanding APIs, models, MCP servers, datasets and papers.",
+      "url": "https://github.com/video-context/awesome-video-understanding",
+      "owner": "video-context",
+      "repo": "awesome-video-understanding",
+      "categories": [
+        "video-video-search-understanding",
+        "video-video-analytics"
+      ],
+      "types": [
+        "github-repo",
+        "community"
+      ],
+      "tags": [
+        "awesome",
+        "video-understanding",
+        "datasets"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-254"
+    },
+    {
+      "name": "Awesome Agent Video",
+      "desc": "Công cụ và tài liệu làm video bằng code và coding agent.",
+      "descEn": "Tools and references for making video with code and coding agents.",
+      "url": "https://github.com/vawe-hq/awesome-agent-video",
+      "owner": "vawe-hq",
+      "repo": "awesome-agent-video",
+      "categories": [
+        "video-video-research",
+        "video-video-ideation"
+      ],
+      "types": [
+        "github-repo",
+        "community"
+      ],
+      "tags": [
+        "awesome",
+        "agents",
+        "video-code"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-255"
     }
   ]
 };

@@ -35,7 +35,7 @@
 
 AI Everything is a **static, open catalog** of AI resources across many fields — not a re-host of the resources themselves. Click a card to open its details, then use the source button to visit the original GitHub repo or official page.
 
-The current catalog is **212 resources across 23 fields and 443 specialties**, with **25 resource types** and **13 filters**. Resource coverage is growing: specialties that do not have resources yet are still displayed and marked as being updated, so contributors can see where help is needed.
+The current catalog is **255 resources across 23 fields and 487 specialties**, with **25 resource types** and **13 filters**. Resource coverage is growing: specialties that do not have resources yet are still displayed and marked as being updated, so contributors can see where help is needed.
 
 - **23 fields:** Developer, Content Creation & Writing, Digital Marketing, Social Media Management, Video & Film Production, Image & Photography, Graphic Design, Audio & Music, Animation & 3D, E-commerce, Business & Management, Automation & AI Agents, Data & Analytics, Education & Learning, Research & Science, Finance & Accounting, Document & Office, Cybersecurity, Legal & Compliance, Healthcare & Wellness, Architecture & Engineering, Personal Productivity, Translation & Languages.
 - **25 resource types:** AI Tools, AI Skills, AI Agents, AI Models, MCP Servers, Prompts, Workflows, Plugins, Extensions, APIs, SDKs, Frameworks, Libraries, GitHub Repositories, Templates, Datasets, Documentation, Tutorials, Courses, Communities, Benchmarks, AI Rules, AI Hooks, AI Memory, AI Platforms.
@@ -48,6 +48,7 @@ The current catalog is **212 resources across 23 fields and 443 specialties**, w
 - **Light and dark themes.** The design keeps its editorial, icon-led character in both themes.
 - **Resource details.** Click any card to open a detail dialog with live GitHub stars/forks (cached), a type-aware “how to use” hint, the guide link, and prominent **Open on GitHub** / **Star repo** buttons.
 - **Deployment and App Store readiness.** Developer now includes Website Cloning, Web Deployment and Mobile App Deployment, with deployment tooling and App Store compliance playbooks.
+- **Grouped video workspace.** Video & Film Production is organized into 11 production stages (pre-production, generation, editing, enhancement, VFX, audio, content, film, analytics, publishing, automation), with collapsible groups in the sidebar.
 - **Fast, local search.** Search works without diacritics (`bao mat` finds `bảo mật`) and matches names, descriptions, categories and resource types in both languages. Metadata is available through the 13 filters.
 - **Shareable filter state.** Filters and search are encoded in the URL hash, for example:
   `#domain=marketing&cat=marketing-seo-specialist&types=ai-tool&pricing=free&q=seo`
@@ -88,7 +89,7 @@ The catalog lives in [`assets/data.js`](assets/data.js) and is the single source
 - `facets` — the 13 filters and their allowed values.
 - `items` — the resources. Each item has:
   - `name`, `desc` (Vietnamese), `descEn` (English), `url`, `owner`, `repo`;
-  - `categories`: an array of specialty IDs (many-to-many);
+  - `categories`: an array of specialty IDs (many-to-many); domains can add `groups` and categories can carry a `group` for a grouped sidebar;
   - `types`: an array of resource-type IDs; the first one is the card's primary type;
   - `meta`: one value (or an array where appropriate) for each of the 13 filters;
   - an optional `icon` (`avatar`, `brand`, `letter` or `image`).
@@ -223,7 +224,7 @@ If the catalog is useful to you, a star is the simplest way to support it. It al
 
 **AI Everything** là danh mục tĩnh, mã nguồn mở về tài nguyên AI cho **23 lĩnh vực** — không sao chép nội dung của các dự án gốc, chỉ lưu mô tả ngắn, phân loại và liên kết.
 
-- **212 tài nguyên**, **443 chuyên môn**, **25 loại tài nguyên**, **13 bộ lọc**.
+- **255 tài nguyên**, **487 chuyên môn**, **25 loại tài nguyên**, **13 bộ lọc**.
 - Mỗi tài nguyên chỉ lưu một lần nhưng có thể thuộc nhiều chuyên môn/lĩnh vực (many-to-many).
 - Mô tả song ngữ Việt–Anh; giao diện sáng/tối; tìm kiếm tiếng Việt không dấu; bộ lọc lưu trên URL.
 - Các chuyên môn chưa có tài nguyên vẫn hiển thị trạng thái “đang cập nhật” để mời đóng góp.

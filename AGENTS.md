@@ -8,8 +8,8 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 
 Current state (December 2026):
 
-- 23 fields, 443 specialties (the taxonomy is intentionally larger than current coverage).
-- 212 resources.
+- 23 fields, 487 specialties (the taxonomy is intentionally larger than current coverage).
+- 255 resources.
 - 25 resource types.
 - 13 filters.
 - 249 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
@@ -94,7 +94,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - Language: all UI strings live in the `I18N` object in `app.js`; dynamic labels use the data's `nameVi` fields. Add both VI and EN strings.
 - Type colors map to CSS variables (`--amber`, `--green`, `--violet`, `--blue`, `--coral`, `--yellow`, `--teal`, `--cyan`, `--neutral`, `--orange`).
 - Cards use the GitHub owner avatar by default; `icon` can be a brand slug, letter tile or image. Keep the white/paper icon tile and the orange accent.
-- Cards are buttons (`data-resource`) that open the resource detail dialog, not direct links. The dialog shows GitHub stars/forks (cached per repo), types/categories, a type-aware usage hint, the README/guide link, and **Open on GitHub** / **Star repo** actions. The header GitHub popover belongs to the catalog repo, not individual resources.
+- Domains can define `groups` (with `nameVi`) and categories a `group`; the sidebar renders collapsible group headings on desktop, flattened on mobile. Cards are buttons (`data-resource`) that open the resource detail dialog, not direct links. The dialog shows GitHub stars/forks (cached per repo), types/categories, a type-aware usage hint, the README/guide link, and **Open on GitHub** / **Star repo** actions. The header GitHub popover belongs to the catalog repo, not individual resources.
 - Favor deep links and shareable filter state (`#domain=...&cat=...&types=...&q=...`).
 - The header GitHub popover fetches `https://api.github.com/repos/BoyKa74/Vu_AI_Everything` for stars/forks; failures are non-fatal.
 - Keep the catalogue's text warm and specific. Avoid generic AI-marketing language.
@@ -115,8 +115,9 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-01 — experience.** Added VI/EN descriptions and UI, light/dark themes, domain rail, filter drawer, deep-link state, GitHub star popover with stars/forks/usage, README, contributor updater, validator + CI, CODEOWNERS, PR template, `llms.txt`, Schema.org data and this memory file.
 - **2026-12-01 — resource detail dialog.** Cards now open a dialog instead of navigating: stars/forks from the resource's GitHub repo (sessionStorage cache, 1 hour), type/category context, a type-aware “how to use” hint, a README/guide link, and Open on GitHub / Star repo actions. The header GitHub popover remains the catalog repo's star CTA.
 - **2026-12-01 — deployment & App Store.** Added Developer specialties Website Cloning, Web Deployment and Mobile App Deployment (Developer now 24 specialties) plus 12 resources: SingleFile, Vercel CLI, Wrangler, Coolify, Deploy Pages, Netlify CLI, Fastlane, Expo, Bitrise CLI, the 128-check App Store Compliance playbook (mjmirza), App Store Review Skill (safaiyeh) and Mobile Release Playbook (raazseth).
+- **2026-12-01 — video expansion.** Video & Film Production now has 80 specialties (44 new) grouped into 11 production stages, with 43 new video resources: OpenMontage, HyperFrames, VACE, Wan2.1, ProPainter, SAM 2, BasicSR, RIFE, PySceneDetect, Remotion Skills, OpenShorts, MoneyPrinter-related tools and more. The sidebar uses collapsible groups on desktop and flattens to the horizontal specialty rail on mobile.
 - **Open owner action.** Branch protection is documented but must be enabled in GitHub by the owner. The repository is prepared for it; no code change is needed.
-- **Open data work.** 249/443 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
+- **Open data work.** 254/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 
 ## Roadmap
 
