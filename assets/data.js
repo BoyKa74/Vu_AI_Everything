@@ -132,6 +132,24 @@ window.CATALOG = {
           "name": "SEO / GEO Engineer",
           "code": "DEV-21",
           "keywords": "SEO / GEO Engineer"
+        },
+        {
+          "id": "developer-website-cloning",
+          "name": "Website Cloning",
+          "code": "DEV-22",
+          "keywords": "Website Cloning"
+        },
+        {
+          "id": "developer-web-deployment",
+          "name": "Web Deployment",
+          "code": "DEV-23",
+          "keywords": "Web Deployment"
+        },
+        {
+          "id": "developer-mobile-app-deployment",
+          "name": "Mobile App Deployment",
+          "code": "DEV-24",
+          "keywords": "Mobile App Deployment"
         }
       ]
     },
@@ -3506,7 +3524,8 @@ window.CATALOG = {
       "owner": "abi",
       "repo": "screenshot-to-code",
       "categories": [
-        "developer-frontend-developer"
+        "developer-frontend-developer",
+        "developer-website-cloning"
       ],
       "types": [
         "ai-tool"
@@ -3551,7 +3570,8 @@ window.CATALOG = {
       "owner": "onlook-dev",
       "repo": "onlook",
       "categories": [
-        "developer-frontend-developer"
+        "developer-frontend-developer",
+        "developer-website-cloning"
       ],
       "types": [
         "ai-tool"
@@ -3595,7 +3615,8 @@ window.CATALOG = {
       "owner": "wandb",
       "repo": "openui",
       "categories": [
-        "developer-frontend-developer"
+        "developer-frontend-developer",
+        "developer-website-cloning"
       ],
       "types": [
         "ai-tool"
@@ -3686,7 +3707,8 @@ window.CATALOG = {
       "owner": "builderio",
       "repo": "builder",
       "categories": [
-        "developer-frontend-developer"
+        "developer-frontend-developer",
+        "developer-website-cloning"
       ],
       "types": [
         "ai-tool"
@@ -13259,6 +13281,568 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-200"
+    },
+    {
+      "name": "SingleFile",
+      "desc": "Lưu trọn một trang web thành file HTML duy nhất, giữ nguyên giao diện và tài nguyên.",
+      "descEn": "Save a complete web page as one faithful HTML file with its assets.",
+      "url": "https://github.com/gildas-lormeau/SingleFile",
+      "owner": "gildas-lormeau",
+      "repo": "SingleFile",
+      "categories": [
+        "developer-website-cloning"
+      ],
+      "types": [
+        "extension"
+      ],
+      "tags": [
+        "clone-web",
+        "save-page",
+        "html",
+        "web-archive"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-201"
+    },
+    {
+      "name": "Vercel CLI",
+      "desc": "CLI deploy, preview và quản lý project trên Vercel.",
+      "descEn": "Deploy, preview and manage Vercel projects from the CLI.",
+      "url": "https://github.com/vercel/vercel",
+      "owner": "vercel",
+      "repo": "vercel",
+      "categories": [
+        "developer-web-deployment",
+        "developer-cloud-engineer",
+        "developer-devops-engineer"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "deploy",
+        "vercel",
+        "cli",
+        "hosting"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "vercel",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-202"
+    },
+    {
+      "name": "Wrangler",
+      "desc": "CLI chính thức để build và deploy Cloudflare Workers.",
+      "descEn": "Official CLI to build and deploy Cloudflare Workers.",
+      "url": "https://github.com/cloudflare/workers-sdk",
+      "owner": "cloudflare",
+      "repo": "workers-sdk",
+      "categories": [
+        "developer-web-deployment",
+        "developer-cloud-engineer"
+      ],
+      "types": [
+        "sdk"
+      ],
+      "tags": [
+        "cloudflare",
+        "workers",
+        "deploy",
+        "cli"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-203"
+    },
+    {
+      "name": "Coolify",
+      "desc": "PaaS self-host thay thế Vercel/Heroku, deploy app và database.",
+      "descEn": "Self-hosted PaaS alternative to Vercel/Heroku for apps and databases.",
+      "url": "https://github.com/coollabsio/coolify",
+      "owner": "coollabsio",
+      "repo": "coolify",
+      "categories": [
+        "developer-web-deployment",
+        "developer-devops-engineer",
+        "developer-cloud-engineer"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "paas",
+        "self-hosted",
+        "deployment",
+        "docker"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-204"
+    },
+    {
+      "name": "Deploy Pages",
+      "desc": "GitHub Action chính thức để publish artifact lên GitHub Pages.",
+      "descEn": "Official GitHub Action to publish artifacts to GitHub Pages.",
+      "url": "https://github.com/actions/deploy-pages",
+      "owner": "actions",
+      "repo": "deploy-pages",
+      "categories": [
+        "developer-web-deployment",
+        "developer-devops-engineer"
+      ],
+      "types": [
+        "workflow",
+        "plugin"
+      ],
+      "tags": [
+        "github-pages",
+        "deploy",
+        "github-action",
+        "static-site"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "github",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-205"
+    },
+    {
+      "name": "Netlify CLI",
+      "desc": "CLI deploy, dev và quản lý site Netlify.",
+      "descEn": "CLI to develop, deploy and manage Netlify sites.",
+      "url": "https://github.com/netlify/cli",
+      "owner": "netlify",
+      "repo": "cli",
+      "categories": [
+        "developer-web-deployment",
+        "developer-devops-engineer"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "netlify",
+        "deploy",
+        "cli",
+        "hosting"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-206"
+    },
+    {
+      "name": "Fastlane",
+      "desc": "Tự động hoá build, screenshot, metadata và release iOS/Android.",
+      "descEn": "Automate builds, screenshots, metadata and releases for iOS and Android.",
+      "url": "https://github.com/fastlane/fastlane",
+      "owner": "fastlane",
+      "repo": "fastlane",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-mobile-developer",
+        "developer-devops-engineer"
+      ],
+      "types": [
+        "ai-tool",
+        "workflow"
+      ],
+      "tags": [
+        "ios",
+        "android",
+        "release",
+        "app-store",
+        "ci"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-207"
+    },
+    {
+      "name": "Expo",
+      "desc": "Framework React Native và EAS để build/submit app iOS/Android.",
+      "descEn": "React Native framework with EAS build and submit for iOS and Android.",
+      "url": "https://github.com/expo/expo",
+      "owner": "expo",
+      "repo": "expo",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-mobile-developer"
+      ],
+      "types": [
+        "framework"
+      ],
+      "tags": [
+        "react-native",
+        "expo",
+        "eas",
+        "build",
+        "submit"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "ios",
+          "android",
+          "web",
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-208"
+    },
+    {
+      "name": "Bitrise CLI",
+      "desc": "Chạy pipeline CI/CD mobile trên máy local hoặc CI.",
+      "descEn": "Run mobile CI/CD pipelines locally or in CI.",
+      "url": "https://github.com/bitrise-io/bitrise",
+      "owner": "bitrise-io",
+      "repo": "bitrise",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-devops-engineer"
+      ],
+      "types": [
+        "ai-tool"
+      ],
+      "tags": [
+        "ci-cd",
+        "mobile",
+        "pipeline",
+        "build"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-209"
+    },
+    {
+      "name": "App Store Compliance",
+      "desc": "Playbook + pre-submission guard với 128 check giúp tránh bị App Store/Google Play từ chối.",
+      "descEn": "Open playbook and pre-submission guard with 128 documented checks to avoid App Store and Google Play rejections.",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "owner": "mjmirza",
+      "repo": "app-store-compliance",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-code-reviewer",
+        "developer-mobile-developer"
+      ],
+      "types": [
+        "documentation",
+        "github-repo"
+      ],
+      "tags": [
+        "app-store",
+        "google-play",
+        "review",
+        "checklist",
+        "compliance"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-210"
+    },
+    {
+      "name": "App Store Review Skill",
+      "desc": "Skill AI kiểm tra codebase iOS/React Native/Expo theo App Store Review Guidelines trước khi submit.",
+      "descEn": "AI skill that audits iOS, React Native and Expo code against the App Store Review Guidelines before submission.",
+      "url": "https://github.com/safaiyeh/app-store-review-skill",
+      "owner": "safaiyeh",
+      "repo": "app-store-review-skill",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "ai-skill",
+        "plugin"
+      ],
+      "tags": [
+        "app-store",
+        "review",
+        "ios",
+        "react-native",
+        "expo"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-211"
+    },
+    {
+      "name": "Mobile Release Playbook",
+      "desc": "Hướng dẫn build, test, release và maintain app mobile trên App Store/Google Play.",
+      "descEn": "Practical guide to build, test, release and maintain mobile apps on the App Store and Google Play.",
+      "url": "https://github.com/raazseth/Mobile-Release-Playbook",
+      "owner": "raazseth",
+      "repo": "Mobile-Release-Playbook",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "documentation",
+        "github-repo"
+      ],
+      "tags": [
+        "mobile",
+        "release",
+        "app-store",
+        "google-play",
+        "playbook"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-212"
     }
   ]
 };

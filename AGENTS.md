@@ -8,8 +8,8 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 
 Current state (December 2026):
 
-- 23 fields, 440 specialties (the taxonomy is intentionally larger than current coverage).
-- 200 resources.
+- 23 fields, 443 specialties (the taxonomy is intentionally larger than current coverage).
+- 212 resources.
 - 25 resource types.
 - 13 filters.
 - 249 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
@@ -114,8 +114,9 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-01 — expansion.** Rebuilt the taxonomy to 23 fields / 440 specialties; added 25 resource types and 13 filters; moved to many-to-many categories; expanded Developer to 21 specialties including SEO/GEO; added resources for developer infrastructure, SEO/marketing, content, social, video, image, design, audio, 3D, automation, data, education, research, finance, documents, cybersecurity, e-commerce, business, legal, health, architecture, productivity, translation, AI models/platforms and proprietary tools.
 - **2026-12-01 — experience.** Added VI/EN descriptions and UI, light/dark themes, domain rail, filter drawer, deep-link state, GitHub star popover with stars/forks/usage, README, contributor updater, validator + CI, CODEOWNERS, PR template, `llms.txt`, Schema.org data and this memory file.
 - **2026-12-01 — resource detail dialog.** Cards now open a dialog instead of navigating: stars/forks from the resource's GitHub repo (sessionStorage cache, 1 hour), type/category context, a type-aware “how to use” hint, a README/guide link, and Open on GitHub / Star repo actions. The header GitHub popover remains the catalog repo's star CTA.
+- **2026-12-01 — deployment & App Store.** Added Developer specialties Website Cloning, Web Deployment and Mobile App Deployment (Developer now 24 specialties) plus 12 resources: SingleFile, Vercel CLI, Wrangler, Coolify, Deploy Pages, Netlify CLI, Fastlane, Expo, Bitrise CLI, the 128-check App Store Compliance playbook (mjmirza), App Store Review Skill (safaiyeh) and Mobile Release Playbook (raazseth).
 - **Open owner action.** Branch protection is documented but must be enabled in GitHub by the owner. The repository is prepared for it; no code change is needed.
-- **Open data work.** 249/440 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
+- **Open data work.** 249/443 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 
 ## Roadmap
 
