@@ -16177,6 +16177,59 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-255"
+    },
+    {
+      "name": "Memnora Chat",
+      "desc": "Trợ lý trò chuyện AI trên web theo mô hình freemium, do Memnora Enterprizes Corp cung cấp, hiện sử dụng API của OpenAI. Được thiết kế để duy trì bộ nhớ lâu dài, nhận biết ngữ cảnh cảm xúc và giữ tính liên tục giữa các cuộc trò chuyện, với Resonance Memory và tài nguyên môn đồ hóa Cơ Đốc.",
+      "descEn": "Freemium web-based AI chat assistant from Memnora Enterprizes Corp, currently using the OpenAI API. Designed for persistent memory, emotional-context awareness and continuity across conversations, with Resonance Memory and Christian discipleship resources.",
+      "url": "https://memnorachat.com",
+      "owner": "memnora-enterprizes-corp",
+      "repo": "memnora-chat",
+      "categories": [
+        "automation-personal-ai-assistant",
+        "productivity-personal-knowledge-management",
+        "productivity-personal-assistant"
+      ],
+      "types": [
+        "ai-memory",
+        "ai-tool"
+      ],
+      "tags": [
+        "memory",
+        "personal-ai",
+        "chat",
+        "personalization",
+        "resonance-memory",
+        "openai-api"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "MC"
+      },
+      "meta": {
+        "pricing": "freemium",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "unverified",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-256"
     }
   ]
 };
