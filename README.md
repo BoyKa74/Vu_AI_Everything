@@ -7,7 +7,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/BoyKa74/Vu_AI_Everything?style=flat-square)](https://github.com/BoyKa74/Vu_AI_Everything/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/BoyKa74/Vu_AI_Everything?style=flat-square)](https://github.com/BoyKa74/Vu_AI_Everything/network/members)
 [![Validate catalog](https://github.com/BoyKa74/Vu_AI_Everything/actions/workflows/validate.yml/badge.svg)](https://github.com/BoyKa74/Vu_AI_Everything/actions/workflows/validate.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](LICENSE)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](LICENSE)
 
 [Live site](https://boyka74.github.io/Vu_AI_Everything/) · [Features](#features) · [Data model](#data-model) · [Contributing](#contributing) · [Contributors](#contributors) · [Tiếng Việt](#tiếng-việt)
 
@@ -214,7 +214,7 @@ If the catalog is useful to you, a star is the simplest way to support it. It al
 
 ## License and credits
 
-- The site code and catalog metadata in this repository are released under the [MIT License](LICENSE).
+- The site code and catalog metadata in this repository are released under the [Apache License 2.0](LICENSE). Copyright 2026 MaiVanAnhVu.Dev — see [NOTICE](NOTICE).
 - Every linked resource keeps its own license and trademarks. The catalog only stores names, short descriptions, metadata and links; it does not re-host the resources.
 - Built with vanilla HTML, CSS and JavaScript. Fonts: Archivo, IBM Plex Sans and IBM Plex Mono (Google Fonts). Icons: GitHub avatars, Simple Icons and the official Playwright mark.
 

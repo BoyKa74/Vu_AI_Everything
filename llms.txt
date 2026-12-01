@@ -34,4 +34,4 @@ The site supports local search without Vietnamese diacritics and shareable hash 
 
 - The repository is public and prepared for PR-only contributions; the maintainer reviews every change.
 - Resource coverage is growing; specialties without resources display an “updating” state and are open for contributions.
-- Each linked resource retains its own license and trademarks. The site code and catalog metadata are MIT licensed.
+- Each linked resource retains its own license and trademarks. The site code and catalog metadata are Apache-2.0 licensed (copyright 2026 MaiVanAnhVu.Dev; see NOTICE).
