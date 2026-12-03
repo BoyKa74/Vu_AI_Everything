@@ -16177,6 +16177,55 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-255"
+    },
+    {
+      "name": "Akii: SEO & AI Search Optimizer",
+      "desc": "Plugin mã nguồn mở cho Claude Code. Kiểm tra SEO, tìm liên kết hỏng và tạo dữ liệu có cấu trúc cho trang web.",
+      "descEn": "Free MIT-licensed plugin for Claude Code. Audit SEO, find broken links and add structured data to pages.",
+      "url": "https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer",
+      "owner": "akii-technologies-ltd",
+      "repo": "akii-seo-ai-search-optimizer",
+      "categories": [
+        "developer-seo-geo-engineer",
+        "marketing-seo-specialist",
+        "marketing-geo-generative-engine-optimization",
+        "marketing-aeo-answer-engine-optimization"
+      ],
+      "types": [
+        "plugin",
+        "ai-skill"
+      ],
+      "tags": [
+        "seo",
+        "geo",
+        "aeo",
+        "claude-code",
+        "json-ld"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "akii-seo-ai-search-optimizer"
     }
   ]
 };
