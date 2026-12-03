@@ -35,7 +35,7 @@
 
 AI Everything is a **static, open catalog** of AI resources across many fields — not a re-host of the resources themselves. Click a card to open its details, then use the source button to visit the original GitHub repo or official page.
 
-The current catalog is **255 resources across 23 fields and 487 specialties**, with **25 resource types** and **13 filters**. Resource coverage is growing: specialties that do not have resources yet are still displayed and marked as being updated, so contributors can see where help is needed.
+The current catalog is **257 resources across 23 fields and 487 specialties**, with **25 resource types** and **13 filters**. Resource coverage is growing: specialties that do not have resources yet are still displayed and marked as being updated, so contributors can see where help is needed.
 
 - **23 fields:** Developer, Content Creation & Writing, Digital Marketing, Social Media Management, Video & Film Production, Image & Photography, Graphic Design, Audio & Music, Animation & 3D, E-commerce, Business & Management, Automation & AI Agents, Data & Analytics, Education & Learning, Research & Science, Finance & Accounting, Document & Office, Cybersecurity, Legal & Compliance, Healthcare & Wellness, Architecture & Engineering, Personal Productivity, Translation & Languages.
 - **25 resource types:** AI Tools, AI Skills, AI Agents, AI Models, MCP Servers, Prompts, Workflows, Plugins, Extensions, APIs, SDKs, Frameworks, Libraries, GitHub Repositories, Templates, Datasets, Documentation, Tutorials, Courses, Communities, Benchmarks, AI Rules, AI Hooks, AI Memory, AI Platforms.
@@ -143,7 +143,7 @@ The site itself follows the emerging “answer-engine” playbook it catalogs:
 
 ## Contributing
 
-The repository is public, and **main is intended to be protected**. The maintainer reviews every pull request before merge; contributors cannot push directly to `main`.
+The repository is public, and **`main` is protected**. The maintainer reviews every pull request before merge; contributors cannot push directly to `main`.
 
 ### The flow
 
@@ -169,9 +169,11 @@ The repository is public, and **main is intended to be protected**. The maintain
 - Unrelated rewrites of the site, deletions of existing data, or changes that bypass the taxonomy.
 - Secrets, credentials, trackers, or anything with an unclear license.
 
-### Protecting `main` (owner, one-time setup)
+### Branch protection on `main`
 
-The repository files are prepared for review-based contributions. GitHub still requires the owner to enable the protection rule:
+Branch protection is enabled on `main`: require a pull request, 1 approval, dismiss stale approvals, Code Owners review, the **Validate catalog** status check, and block force pushes and deletions.
+
+To audit or recreate the rule:
 
 1. **Settings → Branches → Add branch protection rule** (or use **Rulesets**).
 2. Branch name pattern: `main`.
@@ -182,7 +184,7 @@ The repository files are prepared for review-based contributions. GitHub still r
 7. Enable **Block force pushes** and **Restrict deletions**.
 8. Do not allow contributors to bypass the rule.
 
-The [PR template](.github/PULL_REQUEST_TEMPLATE.md), [validator](scripts/validate_catalog.py), and [validation workflow](.github/workflows/validate.yml) are already included. The protection setting itself cannot be enabled from inside the repository.
+The [PR template](.github/PULL_REQUEST_TEMPLATE.md), [validator](scripts/validate_catalog.py), and [validation workflow](.github/workflows/validate.yml) are already included. The protection rule is configured in GitHub; these repository files keep the review flow, validator and CI in sync.
 
 ## Contributors
 
@@ -195,9 +197,7 @@ GITHUB_TOKEN=... python3 scripts/update_contributors.py
 
 <!-- CONTRIBUTORS:START -->
 <table>
-  <tr>
-    <td align="center" valign="top"><a href="https://github.com/BoyKa74"><img src="https://github.com/BoyKa74.png?size=96" width="72" height="72" alt="BoyKa74"><br><sub><b>BoyKa74</b></sub></a></td>
-  </tr>
+  <tr><td align="center" valign="top"><a href="https://github.com/BoyKa74"><img src="https://avatars.githubusercontent.com/u/134234281?v=4" width="72" height="72" alt="BoyKa74"><br><sub><b>BoyKa74</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/akii-technologies"><img src="https://avatars.githubusercontent.com/u/170073448?v=4" width="72" height="72" alt="akii-technologies"><br><sub><b>akii-technologies</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/Dwightvaughn1"><img src="https://avatars.githubusercontent.com/u/175578208?v=4" width="72" height="72" alt="Dwightvaughn1"><br><sub><b>Dwightvaughn1</b></sub></a></td></tr>
 </table>
 <!-- CONTRIBUTORS:END -->
 
@@ -225,7 +225,7 @@ If the catalog is useful to you, a star is the simplest way to support it. It al
 
 **AI Everything** là danh mục tĩnh, mã nguồn mở về tài nguyên AI cho **23 lĩnh vực** — không sao chép nội dung của các dự án gốc, chỉ lưu mô tả ngắn, phân loại và liên kết.
 
-- **255 tài nguyên**, **487 chuyên môn**, **25 loại tài nguyên**, **13 bộ lọc**.
+- **257 tài nguyên**, **487 chuyên môn**, **25 loại tài nguyên**, **13 bộ lọc**.
 - Mỗi tài nguyên chỉ lưu một lần nhưng có thể thuộc nhiều chuyên môn/lĩnh vực (many-to-many).
 - Mô tả song ngữ Việt–Anh; giao diện sáng/tối; tìm kiếm tiếng Việt không dấu; bộ lọc lưu trên URL.
 - Các chuyên môn chưa có tài nguyên vẫn hiển thị trạng thái “đang cập nhật” để mời đóng góp.

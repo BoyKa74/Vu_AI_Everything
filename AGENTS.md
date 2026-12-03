@@ -9,10 +9,10 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 Current state (December 2026):
 
 - 23 fields, 487 specialties (the taxonomy is intentionally larger than current coverage).
-- 255 resources.
+- 257 resources.
 - 25 resource types.
 - 13 filters.
-- 249 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
+- 254 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
 - Data lives in `assets/data.js`; the UI is `index.html` + `assets/styles.css` + `assets/app.js`.
 
 ## What the owner asked for (keep these decisions)
@@ -103,7 +103,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 ## Contribution and security rules
 
 - Public repo; contributors must fork and open a PR. Do not push to `main` from a contribution.
-- The maintainer must enable branch protection (Settings → Branches / Rulesets): require a PR, 1 approval, Code Owners review, the **Validate catalog** status check, block force pushes and restrict deletions.
+- Branch protection is enabled on `main`: require a PR, 1 approval, Code Owners review, the **Validate catalog** status check, block force pushes and restrict deletions.
 - `CODEOWNERS` routes every review to the maintainer.
 - The CI validator must pass. Do not bypass it.
 - Do not add secrets, credentials, trackers or copied third-party content.
@@ -117,7 +117,8 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-01 — resource detail dialog.** Cards now open a dialog instead of navigating: stars/forks from the resource's GitHub repo (sessionStorage cache, 1 hour), type/category context, a type-aware “how to use” hint, a README/guide link, and Open on GitHub / Star repo actions. The header GitHub popover remains the catalog repo's star CTA.
 - **2026-12-01 — deployment & App Store.** Added Developer specialties Website Cloning, Web Deployment and Mobile App Deployment (Developer now 24 specialties) plus 12 resources: SingleFile, Vercel CLI, Wrangler, Coolify, Deploy Pages, Netlify CLI, Fastlane, Expo, Bitrise CLI, the 128-check App Store Compliance playbook (mjmirza), App Store Review Skill (safaiyeh) and Mobile Release Playbook (raazseth).
 - **2026-12-01 — video expansion.** Video & Film Production now has 80 specialties (44 new) grouped into 11 production stages, with 43 new video resources: OpenMontage, HyperFrames, VACE, Wan2.1, ProPainter, SAM 2, BasicSR, RIFE, PySceneDetect, Remotion Skills, OpenShorts, MoneyPrinter-related tools and more. The sidebar uses collapsible groups on desktop and flattens to the horizontal specialty rail on mobile.
-- **Open owner action.** Branch protection is documented but must be enabled in GitHub by the owner. The repository is prepared for it; no code change is needed.
+- **2026-12-03 — community resources.** Merged PR #2 (Akii SEO & AI Search Optimizer, MIT Claude Code plugin) and PR #1 (Memnora Chat, freemium AI memory chat). PR #1 conflicted with #2 at the end of `assets/data.js`; resolved by keeping both entries, then merged. Catalog now 257 resources / 487 specialties; contributors Dwightvaughn1 and akii-technologies. Static counts and metadata updated.
+- **Branch protection.** Enabled on `main`: pull request + 1 approval + Code Owners review + **Validate catalog** status check; force pushes and deletions blocked.
 - **Open data work.** 254/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 
 ## Roadmap
