@@ -16279,6 +16279,120 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-256"
+    },
+    {
+      "name": "CutVoke",
+      "desc": "Trình dựng video desktop mã nguồn mở (MIT), chạy cục bộ, có sẵn MCP server (stdio): người dùng và AI agent (Claude Code, Codex, Cursor) cùng chỉnh sửa một timeline đa track. Agent có thể nhập media, cắt, thêm phụ đề, keyframe, xem trước khung hình thật và xuất MP4. Bản xem trước v0.3.6; bản desktop đóng gói FFmpeg (GPLv3).",
+      "descEn": "Open-source (MIT), local-first desktop video editor with a built-in stdio MCP server: humans and AI agents (Claude Code, Codex, Cursor) edit the same multitrack timeline. Agents can import media, cut, caption, keyframe, preview real frames and export MP4. v0.3.6 preview; desktop builds bundle GPLv3 FFmpeg.",
+      "url": "https://github.com/frankShan001/CutVoke",
+      "owner": "frankShan001",
+      "repo": "CutVoke",
+      "categories": [
+        "video-video-editing",
+        "video-subtitle-caption-generation"
+      ],
+      "types": [
+        "ai-tool",
+        "mcp-server"
+      ],
+      "tags": [
+        "video-editing",
+        "mcp",
+        "local-first",
+        "ffmpeg",
+        "timeline"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "CV"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "cursor"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "status": "beta",
+        "updated": "2026-12"
+      },
+      "id": "res-257"
     }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   ]
 };
