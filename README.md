@@ -15,6 +15,33 @@
 
 > **If this saves you time, leave the repo a star.** It helps more people find the catalog — and have a wonderful day.
 
+<a name="contributors"></a>
+## 💖 Thank You to Our Contributors
+
+Built by the community. For the community.
+
+AI Everything is built in the open, one small contribution at a time.
+
+Thank you to the developers, writers, designers, and curious minds who have shared a resource, fixed a broken link, sharpened a description, reviewed a change, or simply told us what was missing.
+
+Your time and care make this catalog more useful for the next person who arrives here.
+
+Every contribution matters. Every improvement counts. Every contributor makes a difference.
+
+To everyone who has contributed so far — and to everyone who will join next — thank you. Every contribution, however small, leaves the catalog better than it was.
+
+### 🌟 Our Amazing Contributors
+
+[![Contributors](https://contrib.rocks/image?repo=BoyKa74/Vu_AI_Everything)](https://github.com/BoyKa74/Vu_AI_Everything/graphs/contributors)
+
+**Want to see your avatar here?**
+
+Open a pull request with a resource, a fix, or a small improvement. The maintainer will review and merge approved contributions.
+
+[Become a Contributor](#contributing)
+
+Together, we make AI more accessible to everyone.
+
 ![AI Everything — dark theme](assets/preview-dark.png)
 
 <details>
@@ -185,34 +212,6 @@ To audit or recreate the rule:
 8. Do not allow contributors to bypass the rule.
 
 The [PR template](.github/PULL_REQUEST_TEMPLATE.md), [validator](scripts/validate_catalog.py), and [validation workflow](.github/workflows/validate.yml) are already included. The protection rule is configured in GitHub; these repository files keep the review flow, validator and CI in sync.
-
-## Contributors
-
-### 💖 Thank You to Our Contributors
-
-Built by the community. For the community.
-
-AI Everything is built in the open, one small contribution at a time.
-
-Thank you to the developers, writers, designers, and curious minds who have shared a resource, fixed a broken link, sharpened a description, reviewed a change, or simply told us what was missing.
-
-Your time and care make this catalog more useful for the next person who arrives here.
-
-Every contribution matters. Every improvement counts. Every contributor makes a difference.
-
-To everyone who has contributed so far — and to everyone who will join next — thank you. Every contribution, however small, leaves the catalog better than it was.
-
-### 🌟 Our Amazing Contributors
-
-[![Contributors](https://contrib.rocks/image?repo=BoyKa74/Vu_AI_Everything)](https://github.com/BoyKa74/Vu_AI_Everything/graphs/contributors)
-
-**Want to see your avatar here?**
-
-Open a pull request with a resource, a fix, or a small improvement. The maintainer will review and merge approved contributions.
-
-[Become a Contributor](#contributing)
-
-Together, we make AI more accessible to everyone.
 
 ## AI memory
 
