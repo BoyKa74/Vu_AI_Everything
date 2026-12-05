@@ -37,6 +37,9 @@
   --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
   --font-body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
   --font-mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
 }
 
 [data-theme="light"] {
@@ -78,10 +81,6 @@
 
 * {
   box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
 }
 
 body {
@@ -216,7 +215,7 @@ button {
   font: 11px var(--font-mono);
   letter-spacing: 0.03em;
   text-decoration: none;
-  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
 }
 
 .gh svg {
@@ -379,7 +378,7 @@ button {
   line-height: 1.2;
   text-align: left;
   cursor: pointer;
-  transition: color 0.14s ease, background 0.14s ease;
+  transition: color 0.14s ease, background-color 0.14s ease;
 }
 
 .role::before {
@@ -465,7 +464,7 @@ button {
   font-size: 11.5px;
   text-align: left;
   cursor: pointer;
-  transition: color 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+  transition: color 0.14s ease, border-color 0.14s ease, background-color 0.14s ease;
 }
 
 .type-btn[data-type="all"] {
@@ -602,7 +601,7 @@ button {
   border: 1px solid var(--line);
   border-radius: 9px;
   background: var(--card);
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  transition: border-color 0.15s ease;
 }
 
 .search > svg {
@@ -688,13 +687,12 @@ button {
   background: var(--card);
   color: inherit;
   text-decoration: none;
-  transition: background 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
 }
 
 .card:hover {
   background: var(--card-hover);
   border-color: var(--line-strong);
-  transform: translateY(-2px);
 }
 
 .card:focus-visible {
@@ -846,7 +844,7 @@ button {
   place-items: center;
   color: var(--dim);
   flex: none;
-  transition: color 0.15s ease, transform 0.15s ease;
+  transition: color 0.15s ease;
 }
 
 .go svg {
@@ -856,7 +854,6 @@ button {
 
 .card:hover .go {
   color: var(--accent);
-  transform: translate(1px, -1px);
 }
 
 /* ---------- Empty / footer ---------- */
@@ -867,6 +864,16 @@ button {
   border: 1px dashed var(--line-strong);
   border-radius: var(--radius);
   text-align: center;
+  opacity: 1;
+  transform: none;
+  transition: opacity 200ms var(--ease-out), transform 200ms var(--ease-out);
+}
+
+@starting-style {
+  .empty:not([hidden]) {
+    opacity: 0;
+    transform: translateY(4px) scale(0.98);
+  }
 }
 
 .empty-mark {
@@ -897,12 +904,16 @@ button {
   color: var(--ink);
   font: 11px var(--font-mono);
   cursor: pointer;
-  transition: border-color 0.15s ease, color 0.15s ease;
+  transition: border-color 0.15s ease, color 0.15s ease, transform 160ms var(--ease-out);
 }
 
 .btn:hover {
   border-color: var(--accent);
   color: var(--accent);
+}
+
+.btn:active {
+  transform: scale(0.97);
 }
 
 .site-foot {
@@ -973,38 +984,6 @@ button {
 }
 
 /* ---------- Motion ---------- */
-
-@media (prefers-reduced-motion: no-preference) {
-  .grid.is-first .card {
-    animation: card-in 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
-    animation-delay: calc(var(--i, 0) * 16ms);
-  }
-
-  @keyframes card-in {
-    from {
-      opacity: 0;
-      translate: 0 7px;
-    }
-    to {
-      opacity: 1;
-      translate: 0 0;
-    }
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
-    transition-duration: 0.01ms !important;
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-  }
-}
 
 /* ---------- Responsive ---------- */
 
@@ -1299,13 +1278,17 @@ button {
   background: transparent;
   color: var(--muted);
   cursor: pointer;
-  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease, transform 160ms var(--ease-out);
 }
 
 .icon-btn:hover {
   color: var(--ink);
   border-color: var(--line-strong);
   background: var(--hover);
+}
+
+.icon-btn:active {
+  transform: scale(0.97);
 }
 
 .lang-btn {
@@ -1351,12 +1334,16 @@ button {
   font: 10.5px var(--font-mono);
   letter-spacing: 0.03em;
   cursor: pointer;
-  transition: color 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+  transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease, transform 160ms var(--ease-out);
 }
 
 .gh-btn:hover {
   background: var(--accent);
   color: var(--on-accent);
+}
+
+.gh-btn:active {
+  transform: scale(0.97);
 }
 
 .gh-btn > svg:first-child {
@@ -1370,6 +1357,11 @@ button {
   height: 12px;
   opacity: 0.7;
   flex: none;
+  transition: transform 160ms var(--ease-out);
+}
+
+.gh-btn[aria-expanded="true"] .chev {
+  transform: rotate(180deg);
 }
 
 .gh-count {
@@ -1389,6 +1381,15 @@ button {
   border-radius: 12px;
   background: var(--card);
   box-shadow: var(--pop-shadow);
+  transform-origin: top right;
+  opacity: 0;
+  transform: translateY(-4px) scale(0.96);
+  transition: opacity 160ms var(--ease-out), transform 160ms var(--ease-out);
+}
+
+.gh-popover.is-open {
+  opacity: 1;
+  transform: none;
 }
 
 .gh-popover::before {
@@ -1466,6 +1467,7 @@ button {
   color: var(--on-accent);
   font: 600 11px var(--font-mono);
   text-decoration: none;
+  transition: transform 160ms var(--ease-out);
 }
 
 .gh-cta svg {
@@ -1475,6 +1477,10 @@ button {
 
 .gh-cta:hover {
   filter: brightness(1.06);
+}
+
+.gh-cta:active {
+  transform: scale(0.97);
 }
 
 .gh-pop-links {
@@ -1540,13 +1546,17 @@ button {
   color: var(--muted);
   font: 11.5px var(--font-body);
   cursor: pointer;
-  transition: color 0.14s ease, border-color 0.14s ease, background 0.14s ease;
+  transition: color 0.14s ease, border-color 0.14s ease, background-color 0.14s ease, transform 160ms var(--ease-out);
 }
 
 .domain-chip:hover {
   border-color: var(--line-strong);
   color: var(--ink);
   background: var(--hover);
+}
+
+.domain-chip:active {
+  transform: scale(0.97);
 }
 
 .domain-chip[aria-pressed="true"] {
@@ -1610,7 +1620,7 @@ button {
   letter-spacing: 0.03em;
   white-space: nowrap;
   cursor: pointer;
-  transition: color 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease, transform 160ms var(--ease-out);
 }
 
 .filter-open > svg {
@@ -1622,6 +1632,10 @@ button {
 .filter-open:hover {
   border-color: var(--line-strong);
   color: var(--ink);
+}
+
+.filter-open:active {
+  transform: scale(0.97);
 }
 
 .filter-open[aria-expanded="true"] {
@@ -1749,7 +1763,7 @@ body.is-locked {
   z-index: 80;
   background: var(--scrim);
   opacity: 0;
-  transition: opacity 0.2s ease;
+  transition: opacity 0.24s var(--ease-out);
 }
 
 .drawer-backdrop.is-open {
@@ -1769,7 +1783,7 @@ body.is-locked {
   background: var(--bg);
   border-left: 1px solid var(--line-strong);
   transform: translateX(100%);
-  transition: transform 0.22s ease;
+  transition: transform 0.32s var(--ease-drawer);
 }
 
 .drawer.is-open {
@@ -1813,12 +1827,17 @@ body.is-locked {
   color: var(--muted);
   cursor: pointer;
   flex: none;
+  transition: color 0.14s ease, border-color 0.14s ease, background-color 0.14s ease, transform 160ms var(--ease-out);
 }
 
 .drawer-close:hover {
   color: var(--ink);
   border-color: var(--line-strong);
   background: var(--hover);
+}
+
+.drawer-close:active {
+  transform: scale(0.97);
 }
 
 .drawer-close svg {
@@ -1865,6 +1884,7 @@ body.is-locked {
   color: var(--muted);
   font: 11px var(--font-body);
   cursor: pointer;
+  transition: color 0.14s ease, border-color 0.14s ease, background-color 0.14s ease, transform 160ms var(--ease-out);
 }
 
 .type-chip .tcount {
@@ -1875,6 +1895,10 @@ body.is-locked {
 .type-chip:hover {
   border-color: var(--line-strong);
   color: var(--ink);
+}
+
+.type-chip:active {
+  transform: scale(0.97);
 }
 
 .type-chip[aria-pressed="true"] {
@@ -2020,6 +2044,7 @@ body.is-locked {
     left: 16px;
     width: auto;
     max-width: none;
+    transform-origin: top center;
   }
 
   .gh-popover::before {
@@ -2062,7 +2087,7 @@ body.is-locked {
   z-index: 100;
   background: var(--scrim);
   opacity: 0;
-  transition: opacity 0.18s ease;
+  transition: opacity 0.2s var(--ease-out);
 }
 
 .modal-backdrop.is-open {
@@ -2083,8 +2108,8 @@ body.is-locked {
   background: var(--card);
   box-shadow: var(--pop-shadow);
   opacity: 0;
-  transform: translate(-50%, -48%) scale(0.98);
-  transition: opacity 0.18s ease, transform 0.18s ease;
+  transform: translate(-50%, -48%) scale(0.97);
+  transition: opacity 0.2s var(--ease-out), transform 0.2s var(--ease-out);
   scrollbar-width: thin;
   scrollbar-color: var(--line-strong) transparent;
 }
@@ -2310,7 +2335,7 @@ body.is-locked {
   font: 11px var(--font-mono);
   text-align: left;
   cursor: pointer;
-  transition: color 0.14s ease, background 0.14s ease;
+  transition: color 0.14s ease, background-color 0.14s ease;
 }
 
 .group-head:hover {
@@ -2323,7 +2348,7 @@ body.is-locked {
   height: 11px;
   color: var(--dim);
   flex: none;
-  transition: transform 0.14s ease, color 0.14s ease;
+  transition: transform 0.18s var(--ease-out), color 0.14s ease;
 }
 
 .group-head[aria-expanded="true"] .chev {
@@ -2356,13 +2381,26 @@ body.is-locked {
 }
 
 .group-items {
-  display: none;
-  flex-direction: column;
-  gap: 2px;
+  display: grid;
+  grid-template-rows: 0fr;
+  opacity: 0;
+  visibility: hidden;
+  transition: grid-template-rows 200ms var(--ease-out), opacity 180ms var(--ease-out), visibility 0s linear 200ms;
 }
 
 .role-group.is-open .group-items {
+  grid-template-rows: 1fr;
+  opacity: 1;
+  visibility: visible;
+  transition: grid-template-rows 200ms var(--ease-out), opacity 180ms var(--ease-out), visibility 0s;
+}
+
+.group-items-inner {
   display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-height: 0;
+  overflow: hidden;
 }
 
 @media (min-width: 941px) {
@@ -2373,8 +2411,14 @@ body.is-locked {
 
 @media (max-width: 940px) {
   .role-group,
-  .role-group .group-items {
+  .role-group .group-items,
+  .role-group .group-items-inner {
     display: contents;
+  }
+
+  .role-group .group-items {
+    opacity: 1;
+    visibility: visible;
   }
 
   .group-head {
@@ -2407,20 +2451,71 @@ body.is-locked {
   border-radius: 50%;
   background: var(--green);
   flex: none;
-  animation: presence-pulse 2.4s ease-in-out infinite;
 }
 
 .presence-sep {
   color: var(--line-strong);
 }
 
-@keyframes presence-pulse {
-  0%, 100% { opacity: 1; }
-  50% { opacity: 0.4; }
-}
+/* ---------- Reduced motion ---------- */
 
 @media (prefers-reduced-motion: reduce) {
-  .presence-dot {
-    animation: none;
+  .drawer {
+    transform: none;
+    opacity: 0;
+    transition: opacity 0.16s ease;
+  }
+
+  .drawer.is-open {
+    opacity: 1;
+  }
+
+  .resource-modal {
+    transform: translate(-50%, -50%);
+    transition: opacity 0.16s ease;
+  }
+
+  .resource-modal.is-open {
+    transform: translate(-50%, -50%);
+  }
+
+  .gh-popover {
+    transform: none;
+    transition: opacity 140ms ease;
+  }
+
+  .gh-btn .chev,
+  .group-head .chev {
+    transition: color 0.14s ease;
+  }
+
+  .group-items {
+    transition: opacity 140ms ease, visibility 0s linear 140ms;
+  }
+
+  .role-group.is-open .group-items {
+    transition: opacity 140ms ease, visibility 0s;
+  }
+
+  .empty {
+    transition: opacity 160ms ease;
+  }
+
+  @starting-style {
+    .empty:not([hidden]) {
+      opacity: 0;
+      transform: none;
+    }
+  }
+
+  .btn:active,
+  .icon-btn:active,
+  .gh-btn:active,
+  .gh-cta:active,
+  .filter-open:active,
+  .drawer-close:active,
+  .domain-chip:active,
+  .type-chip:active {
+    transform: none;
   }
 }
