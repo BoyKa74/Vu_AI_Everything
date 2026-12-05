@@ -16747,6 +16747,65 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-265"
+    },
+    {
+      "name": "AI Skills for UI",
+      "desc": "Bộ 20 AI skill và 4 workflow mã nguồn mở của Emil Kowalski (aiforui.dev) giúp agent xây dựng giao diện mượt mà: animation 60fps, cử chỉ (gestures), tối ưu mobile/Expo, sửa layout shift và review UI.",
+      "descEn": "Open-source collection of 20 AI skills and 4 workflows by Emil Kowalski (aiforui.dev) that teach agents to build polished interfaces: 60fps animations, gestures, mobile/Expo polish, layout shift fixes, and UI reviews.",
+      "url": "https://github.com/emilkowalski/skills",
+      "owner": "emilkowalski",
+      "repo": "skills",
+      "categories": [
+        "developer-frontend-developer",
+        "developer-ui-ux-designer",
+        "developer-mobile-developer",
+        "developer-performance-engineer",
+        "graphic-ui-design",
+        "graphic-ux-design",
+        "graphic-web-design",
+        "graphic-design-system"
+      ],
+      "types": [
+        "ai-skill",
+        "workflow"
+      ],
+      "tags": [
+        "ui",
+        "animation",
+        "gestures",
+        "design-engineering",
+        "mobile",
+        "expo",
+        "aiforui",
+        "skill"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-266"
     }
   ]
 };
