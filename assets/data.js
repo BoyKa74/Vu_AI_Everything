@@ -16336,6 +16336,417 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-257"
+    },
+    {
+      "name": "Claude-BugHunter",
+      "desc": "Bộ 85 kỹ năng và 16 slash command cho Claude Code, hỗ trợ bug hunting và red-team: 681 mẫu báo cáo đã công bố, 24 nhóm lỗ hổng, ma trận tấn công identity/hạ tầng và tích hợp Burp MCP.",
+      "descEn": "Claude Code skill bundle for bug hunting and external red-team work: 85 skills, 16 slash commands, 681 disclosed-report patterns across 24 vulnerability classes, identity/infrastructure attack matrices and Burp MCP integration.",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "owner": "elementalsouls",
+      "repo": "Claude-BugHunter",
+      "categories": [
+        "cybersecurity-penetration-testing",
+        "cybersecurity-vulnerability-assessment",
+        "developer-security-engineer"
+      ],
+      "types": [
+        "ai-skill"
+      ],
+      "tags": [
+        "security",
+        "bug-bounty",
+        "red-team",
+        "penetration-testing",
+        "claude-code"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-258"
+    },
+    {
+      "name": "Firecrawl",
+      "desc": "Hạ tầng dữ liệu web cho AI agent: scrape, crawl và search; chuyển trang thành Markdown sạch, cung cấp API, MCP server và SDK để agent đọc/act trên web.",
+      "descEn": "Web data infrastructure for AI agents: scrape, crawl and search, turn pages into clean Markdown, with an API, MCP server and SDKs so agents can read and act on the web.",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "owner": "firecrawl",
+      "repo": "firecrawl",
+      "categories": [
+        "automation-web-scraping",
+        "automation-data-extraction",
+        "data-data-extraction",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server",
+        "api",
+        "ai-tool"
+      ],
+      "tags": [
+        "web-scraping",
+        "crawler",
+        "markdown",
+        "mcp",
+        "api"
+      ],
+      "meta": {
+        "pricing": "freemium",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "cli"
+        ],
+        "ai": [
+          "mcp",
+          "any"
+        ],
+        "deployment": [
+          "cloud",
+          "self-hosted"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-259"
+    },
+    {
+      "name": "CLI-Anything",
+      "desc": "Framework biến phần mềm desktop/ứng dụng thành CLI chuẩn agent-native để AI agent điều khiển; có CLI-Hub để cài đặt và quản lý.",
+      "descEn": "Framework that turns desktop software and apps into agent-native CLIs that AI agents can drive, with CLI-Hub for install and management.",
+      "url": "https://github.com/HKUDS/CLI-Anything",
+      "owner": "HKUDS",
+      "repo": "CLI-Anything",
+      "categories": [
+        "automation-ai-agent-development",
+        "automation-computer-use-agents",
+        "developer-software-architect"
+      ],
+      "types": [
+        "framework",
+        "ai-tool"
+      ],
+      "tags": [
+        "cli",
+        "agents",
+        "desktop-automation",
+        "agent-native"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-260"
+    },
+    {
+      "name": "AutoClip",
+      "desc": "Công cụ desktop mã nguồn mở, local-first, tự động cắt video dài thành clip ngắn có phụ đề, ảnh bìa và caption; có MCP server cho AI agent và xuất cho TikTok/Reels/Shorts.",
+      "descEn": "Open-source local-first desktop app that turns long videos into short clips with captions, covers and post copy; built-in MCP server for AI agents, export-ready for TikTok/Reels/Shorts.",
+      "url": "https://github.com/zhouxiaoka/autoclip",
+      "owner": "zhouxiaoka",
+      "repo": "autoclip",
+      "categories": [
+        "video-video-editing",
+        "video-automatic-video-cutting",
+        "video-video-repurposing",
+        "video-subtitle-caption-generation",
+        "video-short-form-video-creation",
+        "social-tiktok-management",
+        "social-instagram-management",
+        "social-youtube-management"
+      ],
+      "types": [
+        "ai-tool",
+        "mcp-server"
+      ],
+      "tags": [
+        "video-editing",
+        "short-form",
+        "subtitles",
+        "mcp",
+        "tiktok"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "cli"
+        ],
+        "ai": [
+          "mcp",
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-261"
+    },
+    {
+      "name": "last30days",
+      "desc": "Agent skill tìm kiếm xã hội: nghiên cứu một chủ đề trong 30 ngày gần nhất trên Reddit, X, YouTube, TikTok, HN, Polymarket và 15+ nguồn; xếp hạng theo upvote/like/view.",
+      "descEn": "Agentic social search skill: research any topic across the last 30 days on Reddit, X, YouTube, TikTok, HN, Polymarket and 15+ sources, ranked by upvotes, likes and views.",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "owner": "mvanhorn",
+      "repo": "last30days-skill",
+      "categories": [
+        "automation-autonomous-research-agents",
+        "research-knowledge-discovery",
+        "social-trend-analysis",
+        "social-social-listening"
+      ],
+      "types": [
+        "ai-skill"
+      ],
+      "tags": [
+        "research",
+        "social-search",
+        "trends",
+        "claude-code",
+        "osint"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "copilot",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en",
+          "vi",
+          "zh"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-262"
+    },
+    {
+      "name": "MiniMind",
+      "desc": "Dự án huấn luyện LLM 64M từ đầu trong khoảng 2 giờ trên GPU cá nhân; code PyTorch tối giản cho pretrain, SFT, LoRA, RLHF/DPO, RLAIF, tool use và distillation.",
+      "descEn": "Train a 64M LLM from scratch in about 2 hours on a personal GPU; minimal PyTorch code for pretraining, SFT, LoRA, RLHF/DPO, RLAIF, tool use and distillation.",
+      "url": "https://github.com/jingyaogong/minimind",
+      "owner": "jingyaogong",
+      "repo": "minimind",
+      "categories": [
+        "data-machine-learning",
+        "data-deep-learning",
+        "data-natural-language-processing",
+        "education-programming-education",
+        "research-academic-research"
+      ],
+      "types": [
+        "ai-model",
+        "tutorial"
+      ],
+      "tags": [
+        "llm",
+        "small-language-model",
+        "training",
+        "education"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-263"
+    },
+    {
+      "name": "OpenSRE",
+      "desc": "AI agent mã nguồn mở cho độ tin cậy CI/CD: đọc run thất bại, truy nguyên nhân và đề xuất fix; self-hosted, dùng model của bạn, tích hợp Slack/Datadog/Grafana.",
+      "descEn": "Open-source AI agent for CI/CD reliability: reads a failed run, traces the cause and proposes a fix; self-hosted with your own models, with Slack/Datadog/Grafana integrations.",
+      "url": "https://github.com/Tracer-Cloud/opensre",
+      "owner": "Tracer-Cloud",
+      "repo": "opensre",
+      "categories": [
+        "developer-site-reliability-engineer-sre",
+        "developer-devops-engineer",
+        "automation-ai-agent-development"
+      ],
+      "types": [
+        "ai-agent"
+      ],
+      "tags": [
+        "sre",
+        "incident-response",
+        "devops",
+        "observability",
+        "ai-agent"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "beta",
+        "updated": "2026-12"
+      },
+      "id": "res-264"
+    },
+    {
+      "name": "AFFiNE",
+      "desc": "Nền tảng knowledge base mã nguồn mở, local-first: ghi chú, tài liệu, bảng và whiteboard trong một workspace; có AI hỗ trợ, hướng tới thay thế Notion + Miro.",
+      "descEn": "Open-source, local-first knowledge base: notes, docs, tables and whiteboards in one workspace, with AI assistance; a Notion + Miro alternative.",
+      "url": "https://github.com/toeverything/AFFiNE",
+      "owner": "toeverything",
+      "repo": "AFFiNE",
+      "categories": [
+        "productivity-personal-knowledge-management",
+        "productivity-note-taking"
+      ],
+      "types": [
+        "ai-platform",
+        "ai-tool"
+      ],
+      "tags": [
+        "knowledge-base",
+        "notes",
+        "docs",
+        "collaboration",
+        "ai"
+      ],
+      "meta": {
+        "pricing": "freemium",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "windows",
+          "macos",
+          "linux",
+          "ios",
+          "android"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud",
+          "self-hosted",
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-265"
     }
   ]
 };
