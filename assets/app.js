@@ -208,7 +208,6 @@
 
   var lang = "vi";
   var theme = "dark";
-  var firstRender = true;
   var lastStats = null;
 
   try {
@@ -421,7 +420,10 @@
   var ghForks = document.getElementById("gh-forks");
   var ghStarsInline = document.getElementById("gh-stars-inline");
   var ghWrap = ghBtn.parentElement;
+  var ghOpen = false;
+  var ghCloseTimer = 0;
   var drawerOpen = false;
+  var drawerCloseTimer = 0;
   var lastFocus = null;
   var resourceModal = document.getElementById("resource-modal");
   var resourceBackdrop = document.getElementById("resource-backdrop");
@@ -441,6 +443,7 @@
   var resourceLinkLabel = document.getElementById("resource-link-label");
   var resourceStar = document.getElementById("resource-star");
   var resourceOpen = false;
+  var resourceCloseTimer = 0;
   var resourceLastFocus = null;
   var resourceRequestId = 0;
   var ITEM_BY_ID = {};
@@ -511,7 +514,7 @@
     var color = primary ? primary.color : "neutral";
     return (
       '<button class="card" type="button" data-resource="' + esc(item.id) + '" aria-haspopup="dialog" title="' +
-      esc(item.owner + "/" + item.repo) + '" style="--i:' + Math.min(item._index, 18) + '">' +
+      esc(item.owner + "/" + item.repo) + '">' +
       '<div class="card-top">' + iconHTML(item) +
       '<span class="code">' + String(item._index).padStart(3, "0") + "</span></div>" +
       '<h3 class="card-title">' + esc(item.name) + "</h3>" +
@@ -599,7 +602,7 @@
           'stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>' +
           '<span class="group-name">' + esc(groupLabel(group)) + "</span>" +
           '<span class="group-count">' + cats.length + "</span></button>" +
-          '<div class="group-items">' + cats.map(categoryButton).join("") + "</div></div>"
+          '<div class="group-items"><div class="group-items-inner">' + cats.map(categoryButton).join("") + "</div></div></div>"
         );
       });
 
@@ -855,12 +858,6 @@
     updatePressed();
     syncFilterControls();
     syncURL();
-
-    if (firstRender) {
-      firstRender = false;
-      grid.classList.add("is-first");
-      window.setTimeout(function () { grid.classList.remove("is-first"); }, 1300);
-    }
   }
 
   function resetFilters() {
@@ -923,13 +920,27 @@
   }
 
   function toggleGh(force) {
-    var shouldOpen = typeof force === "boolean" ? force : ghPopover.hidden;
-    ghPopover.hidden = !shouldOpen;
+    var shouldOpen = typeof force === "boolean" ? force : !ghOpen;
+    if (shouldOpen === ghOpen) return;
+    window.clearTimeout(ghCloseTimer);
+    ghOpen = shouldOpen;
     ghBtn.setAttribute("aria-expanded", shouldOpen ? "true" : "false");
     if (shouldOpen) {
+      ghPopover.hidden = false;
       setFetchStats();
       ghStars.textContent = lastStats ? lastStats.stars.toLocaleString(lang === "vi" ? "vi-VN" : "en-US") : "—";
       ghForks.textContent = lastStats ? lastStats.forks.toLocaleString(lang === "vi" ? "vi-VN" : "en-US") : "—";
+      window.requestAnimationFrame(function () {
+        window.requestAnimationFrame(function () {
+          if (!ghOpen) return;
+          ghPopover.classList.add("is-open");
+        });
+      });
+    } else {
+      ghPopover.classList.remove("is-open");
+      ghCloseTimer = window.setTimeout(function () {
+        if (!ghOpen) ghPopover.hidden = true;
+      }, 170);
     }
   }
 
@@ -1127,6 +1138,7 @@
   function openResource(id, trigger) {
     var item = ITEM_BY_ID[id];
     if (!item) return;
+    window.clearTimeout(resourceCloseTimer);
     resourceOpen = true;
     resourceLastFocus = trigger || document.activeElement;
     renderResource(item);
@@ -1134,8 +1146,11 @@
     resourceModal.hidden = false;
     updateBodyLock();
     window.requestAnimationFrame(function () {
-      resourceBackdrop.classList.add("is-open");
-      resourceModal.classList.add("is-open");
+      window.requestAnimationFrame(function () {
+        if (!resourceOpen) return;
+        resourceBackdrop.classList.add("is-open");
+        resourceModal.classList.add("is-open");
+      });
     });
     resourceClose.focus({ preventScroll: true });
   }
@@ -1144,15 +1159,16 @@
     if (!resourceOpen) return;
     resourceOpen = false;
     resourceRequestId += 1;
+    window.clearTimeout(resourceCloseTimer);
     resourceModal.classList.remove("is-open");
     resourceBackdrop.classList.remove("is-open");
     updateBodyLock();
-    window.setTimeout(function () {
+    resourceCloseTimer = window.setTimeout(function () {
       if (!resourceOpen) {
         resourceModal.hidden = true;
         resourceBackdrop.hidden = true;
       }
-    }, 180);
+    }, 210);
     if (resourceLastFocus && resourceLastFocus.focus) resourceLastFocus.focus({ preventScroll: true });
   }
 
@@ -1175,6 +1191,7 @@
 
   function openDrawer() {
     if (drawerOpen) return;
+    window.clearTimeout(drawerCloseTimer);
     drawerOpen = true;
     lastFocus = document.activeElement;
     filterDrawer.hidden = false;
@@ -1182,8 +1199,11 @@
     updateBodyLock();
     filterOpen.setAttribute("aria-expanded", "true");
     window.requestAnimationFrame(function () {
-      filterDrawer.classList.add("is-open");
-      filterBackdrop.classList.add("is-open");
+      window.requestAnimationFrame(function () {
+        if (!drawerOpen) return;
+        filterDrawer.classList.add("is-open");
+        filterBackdrop.classList.add("is-open");
+      });
     });
     filterClose.focus({ preventScroll: true });
   }
@@ -1191,16 +1211,17 @@
   function closeDrawer() {
     if (!drawerOpen) return;
     drawerOpen = false;
+    window.clearTimeout(drawerCloseTimer);
     filterDrawer.classList.remove("is-open");
     filterBackdrop.classList.remove("is-open");
     filterOpen.setAttribute("aria-expanded", "false");
     updateBodyLock();
-    window.setTimeout(function () {
+    drawerCloseTimer = window.setTimeout(function () {
       if (!drawerOpen) {
         filterDrawer.hidden = true;
         filterBackdrop.hidden = true;
       }
-    }, 230);
+    }, 330);
     if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
   }
 
@@ -1386,7 +1407,7 @@
   });
 
   document.addEventListener("click", function (event) {
-    if (!ghPopover.hidden && !ghWrap.contains(event.target)) toggleGh(false);
+    if (ghOpen && !ghWrap.contains(event.target)) toggleGh(false);
   });
 
   window.addEventListener("hashchange", function () {
@@ -1432,7 +1453,7 @@
         closeDrawer();
         return;
       }
-      if (!ghPopover.hidden) {
+      if (ghOpen) {
         toggleGh(false);
         ghBtn.focus();
         return;
