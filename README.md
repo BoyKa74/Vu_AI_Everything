@@ -16,33 +16,33 @@
 > **If this saves you time, leave the repo a star.** It helps more people find the catalog — and have a wonderful day.
 
 <a name="contributors"></a>
-## 💖 Thank You to Our Contributors
+<h2 align="center">💖 Thank You to Our Contributors</h2>
 
-Built by the community. For the community.
+<p align="center">Built by the community. For the community.</p>
 
-AI Everything is built in the open, one small contribution at a time.
+<p align="center">AI Everything is built in the open, one small contribution at a time.</p>
 
-Thank you to the developers, writers, designers, and curious minds who have shared a resource, fixed a broken link, sharpened a description, reviewed a change, or simply told us what was missing.
+<p align="center">Thank you to the developers, writers, designers, and curious minds who have shared a resource, fixed a broken link, sharpened a description, reviewed a change, or simply told us what was missing.</p>
 
-Your time and care make this catalog more useful for the next person who arrives here.
+<p align="center">Your time and care make this catalog more useful for the next person who arrives here.</p>
 
-Every contribution matters. Every improvement counts. Every contributor makes a difference.
+<p align="center">Every contribution matters. Every improvement counts. Every contributor makes a difference.</p>
 
-To everyone who has contributed so far — and to everyone who will join next — thank you. Every contribution, however small, leaves the catalog better than it was.
+<p align="center">To everyone who has contributed so far — and to everyone who will join next — thank you. Every contribution, however small, leaves the catalog better than it was.</p>
 
-### 🌟 Our Amazing Contributors
+<h3 align="center">🌟 Our Amazing Contributors</h3>
 
-[![Contributors](https://contrib.rocks/image?repo=BoyKa74/Vu_AI_Everything&max=100&v=20261205)](https://github.com/BoyKa74/Vu_AI_Everything/graphs/contributors)
+<p align="center"><a href="https://github.com/BoyKa74/Vu_AI_Everything/graphs/contributors"><img src="https://contrib.rocks/image?repo=BoyKa74/Vu_AI_Everything&amp;max=100&amp;v=20261205" alt="Contributors"></a></p>
 
-**Contributors:** [BoyKa74](https://github.com/BoyKa74), [akii-technologies](https://github.com/akii-technologies), [Dwightvaughn1](https://github.com/Dwightvaughn1), [frankShan001](https://github.com/frankShan001), [chinCom](https://github.com/chinCom).
+<p align="center"><strong>Contributors:</strong> <a href="https://github.com/BoyKa74">BoyKa74</a>, <a href="https://github.com/akii-technologies">akii-technologies</a>, <a href="https://github.com/Dwightvaughn1">Dwightvaughn1</a>, <a href="https://github.com/frankShan001">frankShan001</a>, <a href="https://github.com/chinCom">chinCom</a>.</p>
 
-**Want to see your avatar here?**
+<p align="center"><strong>Want to see your avatar here?</strong></p>
 
-Open a pull request with a resource, a fix, or a small improvement. The maintainer will review and merge approved contributions.
+<p align="center">Open a pull request with a resource, a fix, or a small improvement. The maintainer will review and merge approved contributions.</p>
 
-[Become a Contributor](#contributing)
+<p align="center"><a href="#contributing">Become a Contributor</a></p>
 
-Together, we make AI more accessible to everyone.
+<p align="center">Together, we make AI more accessible to everyone.</p>
 
 ![AI Everything — dark theme](assets/preview-dark.png)
 
