@@ -32,7 +32,11 @@
 
 <h3 align="center">🌟 Our Amazing Contributors</h3>
 
-<p align="center"><a href="https://github.com/BoyKa74/Vu_AI_Everything/graphs/contributors"><img src="https://contrib.rocks/image?repo=BoyKa74/Vu_AI_Everything&amp;max=100&amp;v=20261205b" alt="Contributors"></a></p>
+<!-- CONTRIBUTORS:START -->
+<table>
+  <tr><td align="center" valign="top"><a href="https://github.com/BoyKa74"><img src="https://avatars.githubusercontent.com/u/134234281?v=4" width="72" height="72" alt="BoyKa74"><br><sub><b>BoyKa74</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/chinCom"><img src="https://avatars.githubusercontent.com/u/115263999?v=4" width="72" height="72" alt="chinCom"><br><sub><b>chinCom</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/akii-technologies"><img src="https://avatars.githubusercontent.com/u/170073448?v=4" width="72" height="72" alt="akii-technologies"><br><sub><b>akii-technologies</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/Dwightvaughn1"><img src="https://avatars.githubusercontent.com/u/175578208?v=4" width="72" height="72" alt="Dwightvaughn1"><br><sub><b>Dwightvaughn1</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/frankShan001"><img src="https://avatars.githubusercontent.com/u/283344886?v=4" width="72" height="72" alt="frankShan001"><br><sub><b>frankShan001</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/thuong204"><img src="https://avatars.githubusercontent.com/u/130146047?v=4" width="72" height="72" alt="thuong204"><br><sub><b>thuong204</b></sub></a></td></tr>
+</table>
+<!-- CONTRIBUTORS:END -->
 
 <p align="center"><strong>Contributors:</strong> <a href="https://github.com/BoyKa74">BoyKa74</a>, <a href="https://github.com/akii-technologies">akii-technologies</a>, <a href="https://github.com/Dwightvaughn1">Dwightvaughn1</a>, <a href="https://github.com/frankShan001">frankShan001</a>, <a href="https://github.com/chinCom">chinCom</a>, <a href="https://github.com/thuong204">thuong204</a>.</p>
 
