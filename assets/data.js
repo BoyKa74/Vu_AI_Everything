@@ -16806,6 +16806,407 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-266"
+    },
+    {
+      "name": "gbrain",
+      "desc": "Bộ nhớ dùng chung có trích dẫn cho AI agent, lưu trên Markdown và đồng bộ qua MCP/CLI; lưu quyết định ở Claude Code rồi đọc lại từ Codex, Cursor hay ChatGPT.",
+      "descEn": "Shared, cited memory for AI agents, stored as plain Markdown and synced over MCP/CLI; save a decision in Claude Code and recall it in Codex, Cursor or ChatGPT.",
+      "url": "https://github.com/garrytan/gbrain",
+      "owner": "garrytan",
+      "repo": "gbrain",
+      "categories": [
+        "automation-ai-coding-agents",
+        "automation-mcp-integration",
+        "productivity-personal-knowledge-management"
+      ],
+      "types": [
+        "ai-memory",
+        "mcp-server",
+        "ai-tool"
+      ],
+      "tags": [
+        "memory",
+        "mcp",
+        "markdown",
+        "knowledge-graph",
+        "citations"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "GB"
+      },
+      "meta": {
+        "pricing": "freemium",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli",
+          "macos",
+          "linux",
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "mcp",
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-267"
+    },
+    {
+      "name": "LLM Wiki (Karpathy)",
+      "desc": "Idea file của Andrej Karpathy: agent tự xây và duy trì một wiki Markdown bền vững từ nguồn thô, thay vì RAG lại từ đầu mỗi câu hỏi.",
+      "descEn": "Andrej Karpathy's idea file for an agent that builds and maintains a persistent Markdown wiki from source material instead of re-deriving knowledge with RAG on every question.",
+      "url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+      "owner": "karpathy",
+      "repo": "llm-wiki",
+      "categories": [
+        "productivity-personal-knowledge-management",
+        "automation-ai-coding-agents",
+        "automation-autonomous-research-agents"
+      ],
+      "types": [
+        "ai-memory",
+        "documentation",
+        "prompt"
+      ],
+      "tags": [
+        "memory",
+        "wiki",
+        "markdown",
+        "knowledge-base",
+        "pattern"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "LW"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform",
+          "web"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "codex"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unknown",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-268"
+    },
+    {
+      "name": "ai-memory",
+      "desc": "Bộ nhớ dài hạn cho các CLI coding agent, giúp chuyển từ Claude Code sang Codex giữa chừng mà vẫn giữ ngữ cảnh và bàn giao công việc.",
+      "descEn": "Long-term memory for coding-agent CLIs, so work can move from Claude Code to Codex mid-task without losing context or handoff quality.",
+      "url": "https://github.com/akitaonrails/ai-memory",
+      "owner": "akitaonrails",
+      "repo": "ai-memory",
+      "categories": [
+        "automation-ai-coding-agents",
+        "developer-ai-engineer",
+        "productivity-personal-knowledge-management"
+      ],
+      "types": [
+        "ai-memory",
+        "ai-tool"
+      ],
+      "tags": [
+        "memory",
+        "handoff",
+        "claude-code",
+        "codex",
+        "coding-agents"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "AM"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli",
+          "macos",
+          "linux",
+          "cross-platform"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-269"
+    },
+    {
+      "name": "COG second brain",
+      "desc": "Second brain tự tiến hóa với hơn 35 AI skill, 10 agent và people CRM, không cần database; dữ liệu sống trong Obsidian/Markdown.",
+      "descEn": "A self-evolving second brain with 35+ AI skills, 10 agents and a people CRM, with no database required; knowledge lives in Obsidian/Markdown.",
+      "url": "https://github.com/huytieu/COG-second-brain",
+      "owner": "huytieu",
+      "repo": "COG-second-brain",
+      "categories": [
+        "automation-personal-ai-assistant",
+        "productivity-personal-knowledge-management",
+        "productivity-personal-automation"
+      ],
+      "types": [
+        "ai-memory",
+        "ai-tool"
+      ],
+      "tags": [
+        "memory",
+        "second-brain",
+        "obsidian",
+        "markdown",
+        "people-crm"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "COG"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform",
+          "macos",
+          "windows",
+          "linux"
+        ],
+        "ai": [
+          "claude",
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-270"
+    },
+    {
+      "name": "Agent Second Brain",
+      "desc": "Second brain luôn bật qua Telegram: gửi voice note, agent chuyển thành ghi chú có liên kết trong Obsidian và chạy 24/7 trên VPS.",
+      "descEn": "An always-on second brain via Telegram: send a voice note and the agent turns it into linked Obsidian notes, running 24/7 on a VPS.",
+      "url": "https://github.com/smixs/agent-second-brain",
+      "owner": "smixs",
+      "repo": "agent-second-brain",
+      "categories": [
+        "automation-personal-ai-assistant",
+        "productivity-personal-knowledge-management",
+        "automation-voice-agents"
+      ],
+      "types": [
+        "ai-memory",
+        "ai-agent"
+      ],
+      "tags": [
+        "memory",
+        "telegram",
+        "voice",
+        "obsidian",
+        "second-brain"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "ASB"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "linux",
+          "web"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "self-hosted"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-271"
+    },
+    {
+      "name": "Open Second Brain",
+      "desc": "Bộ nhớ local-first cho AI agent sống trong Obsidian; dream pass hằng đêm biến các sửa lỗi lặp lại thành rule có độ tin cậy đo được.",
+      "descEn": "Local-first memory for AI agents that lives in Obsidian; a nightly dream pass turns repeated corrections into measured, confirmed rules.",
+      "url": "https://github.com/itechmeat/open-second-brain",
+      "owner": "itechmeat",
+      "repo": "open-second-brain",
+      "categories": [
+        "automation-ai-coding-agents",
+        "automation-mcp-integration",
+        "productivity-personal-knowledge-management"
+      ],
+      "types": [
+        "ai-memory",
+        "mcp-server",
+        "ai-tool"
+      ],
+      "tags": [
+        "memory",
+        "obsidian",
+        "mcp",
+        "local-first",
+        "rules"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "O2B"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "mcp",
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-272"
+    },
+    {
+      "name": "claude-second-brain",
+      "desc": "Một lệnh npx dựng wiki cá nhân với Obsidian, tìm kiếm local qmd và Git; AI agent duy trì knowledge base có trích dẫn.",
+      "descEn": "One npx command scaffolds a personal wiki with Obsidian, local qmd search and Git; an AI agent maintains the cited knowledge base.",
+      "url": "https://github.com/jessepinkman9900/claude-second-brain",
+      "owner": "jessepinkman9900",
+      "repo": "claude-second-brain",
+      "categories": [
+        "productivity-personal-knowledge-management",
+        "automation-ai-coding-agents",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-memory",
+        "ai-tool",
+        "ai-skill"
+      ],
+      "tags": [
+        "memory",
+        "obsidian",
+        "qmd",
+        "local-search",
+        "wiki"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "CSB"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli",
+          "macos",
+          "linux",
+          "web"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "copilot"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-273"
     }
   ]
 };

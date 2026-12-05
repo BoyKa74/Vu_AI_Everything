@@ -32,7 +32,9 @@ To everyone who has contributed so far — and to everyone who will join next �
 
 ### 🌟 Our Amazing Contributors
 
-[![Contributors](https://contrib.rocks/image?repo=BoyKa74/Vu_AI_Everything)](https://github.com/BoyKa74/Vu_AI_Everything/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=BoyKa74/Vu_AI_Everything&max=100&v=20261205)](https://github.com/BoyKa74/Vu_AI_Everything/graphs/contributors)
+
+**Contributors:** [BoyKa74](https://github.com/BoyKa74), [akii-technologies](https://github.com/akii-technologies), [Dwightvaughn1](https://github.com/Dwightvaughn1), [frankShan001](https://github.com/frankShan001), [chinCom](https://github.com/chinCom).
 
 **Want to see your avatar here?**
 
@@ -62,7 +64,7 @@ Together, we make AI more accessible to everyone.
 
 AI Everything is a **static, open catalog** of AI resources across many fields — not a re-host of the resources themselves. Click a card to open its details, then use the source button to visit the original GitHub repo or official page.
 
-The current catalog is **267 resources across 23 fields and 487 specialties**, with **25 resource types** and **13 filters**. Resource coverage is growing: specialties that do not have resources yet are still displayed and marked as being updated, so contributors can see where help is needed.
+The current catalog is **274 resources across 23 fields and 487 specialties**, with **25 resource types** and **13 filters**. Resource coverage is growing: specialties that do not have resources yet are still displayed and marked as being updated, so contributors can see where help is needed.
 
 - **23 fields:** Developer, Content Creation & Writing, Digital Marketing, Social Media Management, Video & Film Production, Image & Photography, Graphic Design, Audio & Music, Animation & 3D, E-commerce, Business & Management, Automation & AI Agents, Data & Analytics, Education & Learning, Research & Science, Finance & Accounting, Document & Office, Cybersecurity, Legal & Compliance, Healthcare & Wellness, Architecture & Engineering, Personal Productivity, Translation & Languages.
 - **25 resource types:** AI Tools, AI Skills, AI Agents, AI Models, MCP Servers, Prompts, Workflows, Plugins, Extensions, APIs, SDKs, Frameworks, Libraries, GitHub Repositories, Templates, Datasets, Documentation, Tutorials, Courses, Communities, Benchmarks, AI Rules, AI Hooks, AI Memory, AI Platforms.
@@ -237,7 +239,7 @@ If the catalog is useful to you, a star is the simplest way to support it. It al
 
 **AI Everything** là danh mục tĩnh, mã nguồn mở về tài nguyên AI cho **23 lĩnh vực** — không sao chép nội dung của các dự án gốc, chỉ lưu mô tả ngắn, phân loại và liên kết.
 
-- **267 tài nguyên**, **487 chuyên môn**, **25 loại tài nguyên**, **13 bộ lọc**.
+- **274 tài nguyên**, **487 chuyên môn**, **25 loại tài nguyên**, **13 bộ lọc**.
 - Mỗi tài nguyên chỉ lưu một lần nhưng có thể thuộc nhiều chuyên môn/lĩnh vực (many-to-many).
 - Mô tả song ngữ Việt–Anh; giao diện sáng/tối; tìm kiếm tiếng Việt không dấu; bộ lọc lưu trên URL.
 - Các chuyên môn chưa có tài nguyên vẫn hiển thị trạng thái “đang cập nhật” để mời đóng góp.
