@@ -188,12 +188,22 @@ The [PR template](.github/PULL_REQUEST_TEMPLATE.md), [validator](scripts/validat
 
 ## Contributors
 
-After a pull request is merged, run the contributor updater (or add the avatar manually). The script uses the public GitHub contributors API and rewrites the block below; each avatar links to the contributor's GitHub profile.
+AI Everything is built in the open, one small contribution at a time. Thank you to the developers, writers, designers and curious minds who have shared a resource, fixed a broken link, sharpened a description, reviewed a change, or simply told us what was missing. Your time and care make this catalog more useful for the next person who arrives here.
+
+To everyone who has contributed so far — and to everyone who will join next — thank you. Every contribution, however small, leaves the catalog better than it was.
+
+Want to see your avatar here? Open a pull request with a resource, a fix or a small improvement; the maintainer reviews and merges it.
+
+<details>
+<summary>Maintainer note: refreshing the contributor block</summary>
+
+After a merge, run the contributor updater (or add the avatar manually). The script uses the public GitHub contributors API and rewrites the block below; each avatar links to the contributor's GitHub profile.
 
 ```bash
 GITHUB_TOKEN=... python3 scripts/update_contributors.py
 # then commit the README change
 ```
+</details>
 
 <!-- CONTRIBUTORS:START -->
 <table>
@@ -237,15 +247,15 @@ python3 -m http.server 8000
 # mở http://localhost:8000
 ```
 
-**Đóng góp:** fork → tạo branch → thêm/sửa tài nguyên → chạy `python3 scripts/validate_catalog.py` → mở pull request. Nhánh `main` được thiết kế để bảo vệ: mọi thay đổi cần PR, ít nhất 1 approval và CI pass. Chủ repo cần bật branch protection một lần trong **Settings → Branches** (hướng dẫn chi tiết ở phần tiếng Anh).
+**Đóng góp:** fork → tạo branch → thêm/sửa tài nguyên → chạy `python3 scripts/validate_catalog.py` → mở pull request. Nhánh `main` đã được bảo vệ: mọi thay đổi cần PR, ít nhất 1 approval và CI pass; force push và xoá nhánh bị chặn.
 
-**Cập nhật avatar người đóng góp:** sau khi merge PR, chủ repo chạy:
+### Người đóng góp
 
-```bash
-GITHUB_TOKEN=... python3 scripts/update_contributors.py
-```
+AI Everything được xây dựng mở, từng đóng góp nhỏ một. Cảm ơn các developer, writer, designer và những người tò mò đã chia sẻ tài nguyên, sửa link hỏng, cải thiện mô tả, review thay đổi hoặc chỉ đơn giản là góp ý điều còn thiếu. Thời gian và sự quan tâm của mọi người giúp catalog hữu ích hơn cho người đến sau.
 
-rồi commit README. Avatar trong mục Contributors đều click được và dẫn tới profile GitHub tương ứng.
+Cảm ơn những người đã đồng hành cùng catalog — và cả những người sẽ tham gia tiếp theo. Mỗi đóng góp, dù nhỏ, đều làm catalog tốt hơn. Avatar của mọi người ở mục [Contributors](#contributors) phía trên.
+
+> Muốn avatar của bạn xuất hiện ở đây? Mở PR với một tài nguyên, bản sửa lỗi hoặc cải thiện nhỏ; chủ repo sẽ review và merge.
 
 **Nếu thấy hữu ích:** tặng repo một ngôi sao nhé. Cảm ơn bạn và chúc một ngày tốt lành.
 
