@@ -32,9 +32,9 @@
 
 <h3 align="center">🌟 Our Amazing Contributors</h3>
 
-<p align="center"><a href="https://github.com/BoyKa74/Vu_AI_Everything/graphs/contributors"><img src="https://contrib.rocks/image?repo=BoyKa74/Vu_AI_Everything&amp;max=100&amp;v=20261205" alt="Contributors"></a></p>
+<p align="center"><a href="https://github.com/BoyKa74/Vu_AI_Everything/graphs/contributors"><img src="https://contrib.rocks/image?repo=BoyKa74/Vu_AI_Everything&amp;max=100&amp;v=20261205b" alt="Contributors"></a></p>
 
-<p align="center"><strong>Contributors:</strong> <a href="https://github.com/BoyKa74">BoyKa74</a>, <a href="https://github.com/akii-technologies">akii-technologies</a>, <a href="https://github.com/Dwightvaughn1">Dwightvaughn1</a>, <a href="https://github.com/frankShan001">frankShan001</a>, <a href="https://github.com/chinCom">chinCom</a>.</p>
+<p align="center"><strong>Contributors:</strong> <a href="https://github.com/BoyKa74">BoyKa74</a>, <a href="https://github.com/akii-technologies">akii-technologies</a>, <a href="https://github.com/Dwightvaughn1">Dwightvaughn1</a>, <a href="https://github.com/frankShan001">frankShan001</a>, <a href="https://github.com/chinCom">chinCom</a>, <a href="https://github.com/thuong204">thuong204</a>.</p>
 
 <p align="center"><strong>Want to see your avatar here?</strong></p>
 
