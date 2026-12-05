@@ -4,7 +4,7 @@
 
 ## Main
 
-- [Live catalog](https://boyka74.github.io/Vu_AI_Everything/): filterable static site with 266 resources, 23 fields, 487 specialties, 25 resource types and 13 filters.
+- [Live catalog](https://boyka74.github.io/Vu_AI_Everything/): filterable static site with 267 resources, 23 fields, 487 specialties, 25 resource types and 13 filters.
 - [README](https://github.com/BoyKa74/Vu_AI_Everything/blob/main/README.md): usage, data model, contribution rules and branch-protection setup.
 - [Canonical data](https://raw.githubusercontent.com/BoyKa74/Vu_AI_Everything/main/assets/data.js): `window.CATALOG` with the full taxonomy and resource records.
 - [Project memory for AI agents](https://github.com/BoyKa74/Vu_AI_Everything/blob/main/AGENTS.md): data rules, UI conventions and decisions.

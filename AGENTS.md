@@ -9,7 +9,7 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 Current state (December 2026):
 
 - 23 fields, 487 specialties (the taxonomy is intentionally larger than current coverage).
-- 266 resources.
+- 267 resources.
 - 25 resource types.
 - 13 filters.
 - 243 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
@@ -120,6 +120,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-03 — community resources.** Merged PR #2 (Akii SEO & AI Search Optimizer, MIT Claude Code plugin) and PR #1 (Memnora Chat, freemium AI memory chat). PR #1 conflicted with #2 at the end of `assets/data.js`; resolved by keeping both entries, then merged. Catalog now 257 resources / 487 specialties; contributors Dwightvaughn1 and akii-technologies. Static counts and metadata updated.
 - **2026-12-05 — CutVoke.** Merged PR #3 (CutVoke, local-first open-source video editor with MCP server) into Video & Film Production. Data-only; URL/repo checked; validator passes. Catalog now 258 resources; contributor frankShan001. Static counts and previews refreshed.
 - **2026-12-05 — AI-relevant batch.** Added Claude-BugHunter, Firecrawl, CLI-Anything, AutoClip, last30days, MiniMind, OpenSRE and AFFiNE as one many-to-many object each. Skipped Ghost-Downloader-3 and diagram-design (not AI-focused) and the already-present Superpowers and App Store Compliance. Catalog now 266 resources; 243 empty specialties; validator passes. Static counts and previews refreshed.
+- **2026-12-05 — PR #5.** Merged the next catalog update; catalog now 267 resources. Refreshed the README contributor thank-you section with contrib.rocks and synced the static counts in README, AGENTS, llms.txt and index.html.
 - **Branch protection.** Enabled on `main`: pull request + 1 approval + Code Owners review + **Validate catalog** status check; force pushes and deletions blocked.
 - **Open data work.** 243/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 
