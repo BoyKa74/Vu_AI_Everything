@@ -17207,6 +17207,53 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-273"
+    },
+    {
+      "name": "Ghost",
+      "desc": "CMS mã nguồn mở để dựng blog, newsletter và membership; theme Handlebars, Content API headless, self-host được.",
+      "descEn": "Open-source CMS for blogs, newsletters and memberships; Handlebars themes, headless Content API, self-hostable.",
+      "url": "https://github.com/TryGhost/Ghost",
+      "owner": "TryGhost",
+      "repo": "Ghost",
+      "categories": [
+        "developer-frontend-developer",
+        "content-blog-writer"
+      ],
+      "types": [
+        "github-repo"
+      ],
+      "tags": [
+        "cms",
+        "blog",
+        "newsletter",
+        "headless",
+        "publishing"
+      ],
+      "meta": {
+        "pricing": "freemium",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-274"
     }
   ]
 };
