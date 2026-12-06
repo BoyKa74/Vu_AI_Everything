@@ -784,6 +784,19 @@
   }
 
   function syncURL() {
+    var isDefault = state.domain === DOMAINS[0].id &&
+      state.category === "all" &&
+      !state.types.length &&
+      !Object.keys(state.facets).length &&
+      !searchEl.value.trim();
+    if (isDefault) {
+      try {
+        if (location.hash) {
+          history.replaceState(null, "", location.pathname + location.search);
+        }
+      } catch (error) {}
+      return;
+    }
     var params = new URLSearchParams();
     params.set("domain", state.domain);
     if (state.category !== "all") params.set("cat", state.category);
