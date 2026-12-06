@@ -9,7 +9,7 @@
 [![Validate catalog](https://github.com/BoyKa74/Vu_AI_Everything/actions/workflows/validate.yml/badge.svg)](https://github.com/BoyKa74/Vu_AI_Everything/actions/workflows/validate.yml)
 [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](LICENSE)
 
-[Live site](https://boyka74.github.io/Vu_AI_Everything/) · [Features](#features) · [Data model](#data-model) · [Contributing](#contributing) · [Contributors](#contributors) · [Tiếng Việt](#tiếng-việt)
+[Live site](https://vuaieverything.com/) · [Features](#features) · [Data model](#data-model) · [Contributing](#contributing) · [Contributors](#contributors) · [Tiếng Việt](#tiếng-việt)
 
 </div>
 
@@ -110,7 +110,7 @@ python3 scripts/validate_catalog.py
 2. Go to **Settings → Pages**.
 3. Under **Build and deployment**, choose **Deploy from a branch**.
 4. Select branch **main** and folder **/ (root)**.
-5. Save. The site will be available at `https://boyka74.github.io/Vu_AI_Everything/`.
+5. Save. The site will be available at `https://vuaieverything.com/`.
 
 The site is a single-page static app; hash links such as `#domain=cybersecurity` are shareable.
 
