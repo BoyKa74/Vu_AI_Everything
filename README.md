@@ -34,11 +34,11 @@
 
 <!-- CONTRIBUTORS:START -->
 <table>
-  <tr><td align="center" valign="top"><a href="https://github.com/BoyKa74"><img src="https://avatars.githubusercontent.com/u/134234281?v=4" width="72" height="72" alt="BoyKa74"><br><sub><b>BoyKa74</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/chinCom"><img src="https://avatars.githubusercontent.com/u/115263999?v=4" width="72" height="72" alt="chinCom"><br><sub><b>chinCom</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/akii-technologies"><img src="https://avatars.githubusercontent.com/u/170073448?v=4" width="72" height="72" alt="akii-technologies"><br><sub><b>akii-technologies</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/Dwightvaughn1"><img src="https://avatars.githubusercontent.com/u/175578208?v=4" width="72" height="72" alt="Dwightvaughn1"><br><sub><b>Dwightvaughn1</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/frankShan001"><img src="https://avatars.githubusercontent.com/u/283344886?v=4" width="72" height="72" alt="frankShan001"><br><sub><b>frankShan001</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/thuong204"><img src="https://avatars.githubusercontent.com/u/130146047?v=4" width="72" height="72" alt="thuong204"><br><sub><b>thuong204</b></sub></a></td></tr>
+  <tr><td align="center" valign="top"><a href="https://github.com/BoyKa74"><img src="https://avatars.githubusercontent.com/u/134234281?v=4" width="72" height="72" alt="BoyKa74"><br><sub><b>BoyKa74</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/chinCom"><img src="https://avatars.githubusercontent.com/u/115263999?v=4" width="72" height="72" alt="chinCom"><br><sub><b>chinCom</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/akii-technologies"><img src="https://avatars.githubusercontent.com/u/170073448?v=4" width="72" height="72" alt="akii-technologies"><br><sub><b>akii-technologies</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/Dwightvaughn1"><img src="https://avatars.githubusercontent.com/u/175578208?v=4" width="72" height="72" alt="Dwightvaughn1"><br><sub><b>Dwightvaughn1</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/pushkarsingh32"><img src="https://avatars.githubusercontent.com/u/29558481?v=4" width="72" height="72" alt="pushkarsingh32"><br><sub><b>pushkarsingh32</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/frankShan001"><img src="https://avatars.githubusercontent.com/u/283344886?v=4" width="72" height="72" alt="frankShan001"><br><sub><b>frankShan001</b></sub></a></td><td align="center" valign="top"><a href="https://github.com/thuong204"><img src="https://avatars.githubusercontent.com/u/130146047?v=4" width="72" height="72" alt="thuong204"><br><sub><b>thuong204</b></sub></a></td></tr>
 </table>
 <!-- CONTRIBUTORS:END -->
 
-<p align="center"><strong>Contributors:</strong> <a href="https://github.com/BoyKa74">BoyKa74</a>, <a href="https://github.com/akii-technologies">akii-technologies</a>, <a href="https://github.com/Dwightvaughn1">Dwightvaughn1</a>, <a href="https://github.com/frankShan001">frankShan001</a>, <a href="https://github.com/chinCom">chinCom</a>, <a href="https://github.com/thuong204">thuong204</a>.</p>
+<p align="center"><strong>Contributors:</strong> <a href="https://github.com/BoyKa74">BoyKa74</a>, <a href="https://github.com/akii-technologies">akii-technologies</a>, <a href="https://github.com/Dwightvaughn1">Dwightvaughn1</a>, <a href="https://github.com/frankShan001">frankShan001</a>, <a href="https://github.com/chinCom">chinCom</a>, <a href="https://github.com/thuong204">thuong204</a>, <a href="https://github.com/pushkarsingh32">pushkarsingh32</a>.</p>
 
 <p align="center"><strong>Want to see your avatar here?</strong></p>
 
@@ -68,7 +68,7 @@
 
 AI Everything is a **static, open catalog** of AI resources across many fields — not a re-host of the resources themselves. Click a card to open its details, then use the source button to visit the original GitHub repo or official page.
 
-The current catalog is **275 resources across 23 fields and 487 specialties**, with **25 resource types** and **13 filters**. Resource coverage is growing: specialties that do not have resources yet are still displayed and marked as being updated, so contributors can see where help is needed.
+The current catalog is **276 resources across 23 fields and 487 specialties**, with **25 resource types** and **13 filters**. Resource coverage is growing: specialties that do not have resources yet are still displayed and marked as being updated, so contributors can see where help is needed.
 
 - **23 fields:** Developer, Content Creation & Writing, Digital Marketing, Social Media Management, Video & Film Production, Image & Photography, Graphic Design, Audio & Music, Animation & 3D, E-commerce, Business & Management, Automation & AI Agents, Data & Analytics, Education & Learning, Research & Science, Finance & Accounting, Document & Office, Cybersecurity, Legal & Compliance, Healthcare & Wellness, Architecture & Engineering, Personal Productivity, Translation & Languages.
 - **25 resource types:** AI Tools, AI Skills, AI Agents, AI Models, MCP Servers, Prompts, Workflows, Plugins, Extensions, APIs, SDKs, Frameworks, Libraries, GitHub Repositories, Templates, Datasets, Documentation, Tutorials, Courses, Communities, Benchmarks, AI Rules, AI Hooks, AI Memory, AI Platforms.
@@ -243,7 +243,7 @@ If the catalog is useful to you, a star is the simplest way to support it. It al
 
 **AI Everything** là danh mục tĩnh, mã nguồn mở về tài nguyên AI cho **23 lĩnh vực** — không sao chép nội dung của các dự án gốc, chỉ lưu mô tả ngắn, phân loại và liên kết.
 
-- **275 tài nguyên**, **487 chuyên môn**, **25 loại tài nguyên**, **13 bộ lọc**.
+- **276 tài nguyên**, **487 chuyên môn**, **25 loại tài nguyên**, **13 bộ lọc**.
 - Mỗi tài nguyên chỉ lưu một lần nhưng có thể thuộc nhiều chuyên môn/lĩnh vực (many-to-many).
 - Mô tả song ngữ Việt–Anh; giao diện sáng/tối; tìm kiếm tiếng Việt không dấu; bộ lọc lưu trên URL.
 - Các chuyên môn chưa có tài nguyên vẫn hiển thị trạng thái “đang cập nhật” để mời đóng góp.
