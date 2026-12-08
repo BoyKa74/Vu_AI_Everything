@@ -17254,6 +17254,63 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-274"
+    },
+    {
+      "name": "GetYouTubeTranscript",
+      "desc": "Công cụ web lấy bản chép lời (transcript) của video YouTube từ đường link, kèm mốc thời gian, theo ngôn ngữ phụ đề có sẵn của video, và tóm tắt nội dung bằng AI. Có thêm tiện ích Chrome, REST API và MCP server để AI agent (Claude, Cursor...) đọc transcript YouTube. Mô hình freemium, trả phí theo credit.",
+      "descEn": "Web tool that gets the transcript of a YouTube video from its link, with timestamps, in the caption language the video has, and summarizes it with AI. Also has a Chrome extension, a REST API and an MCP server so AI agents (Claude, Cursor...) can read YouTube transcripts. Freemium, paid by credits.",
+      "url": "https://getyoutubetranscript.com/vi/youtube-transcript-generator",
+      "owner": "tubeagentkit",
+      "repo": "youtube-mcp",
+      "categories": [
+        "translation-transcription",
+        "video-video-summarization",
+        "video-video-research"
+      ],
+      "types": [
+        "ai-tool",
+        "mcp-server",
+        "api",
+        "extension"
+      ],
+      "tags": [
+        "youtube",
+        "transcript",
+        "subtitles",
+        "summary",
+        "mcp",
+        "api"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "YT"
+      },
+      "meta": {
+        "pricing": "freemium",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "unverified",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en",
+          "vi"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-275"
     }
   ]
 };
