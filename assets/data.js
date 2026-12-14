@@ -17311,6 +17311,1002 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-275"
+    },
+    {
+      "name": "Magnitude",
+      "desc": "Engine suy luận mã nguồn mở chạy model local bằng cách chia model giữa GPU, RAM và SSD, hỗ trợ Apple Silicon, NVIDIA, AMD và Intel.",
+      "descEn": "Open-source inference engine that splits models across GPU, RAM and SSD so local models run on everyday Macs and PCs (Apple Silicon, NVIDIA, AMD, Intel).",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "owner": "magnitudedev",
+      "repo": "magnitude",
+      "categories": [
+        "developer-ai-engineer",
+        "data-machine-learning"
+      ],
+      "types": [
+        "ai-platform",
+        "ai-tool"
+      ],
+      "tags": [
+        "local-llm",
+        "inference",
+        "gpu",
+        "apple-silicon",
+        "nvidia"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "MG"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-276"
+    },
+    {
+      "name": "ICM Architect",
+      "desc": "Agent skill thiết kế quy trình, ý tưởng hoặc vấn đề thành workspace ICM — dùng cấu trúc thư mục làm kiến trúc agent.",
+      "descEn": "Agent skill that turns a process, idea or problem into an ICM workspace, using folder structure as the agent architecture.",
+      "url": "https://github.com/RinDig/icm-architect",
+      "owner": "RinDig",
+      "repo": "icm-architect",
+      "categories": [
+        "automation-ai-agent-development",
+        "developer-software-architect"
+      ],
+      "types": [
+        "ai-skill"
+      ],
+      "tags": [
+        "agent-skill",
+        "workspace",
+        "architecture",
+        "workflow"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "ICM"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli",
+          "ide"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-277"
+    },
+    {
+      "name": "LangBot",
+      "desc": "Nền tảng agent AI chạy trong chat: workflow, knowledge, plugin và bot cho Discord, Slack, Telegram, LINE, WeChat...; self-host hoặc dùng cloud.",
+      "descEn": "AI agent platform for chat with workflows, knowledge, plugins and bots for Discord, Slack, Telegram, LINE, WeChat and more; self-host or use the cloud.",
+      "url": "https://github.com/langbot-app/LangBot",
+      "owner": "langbot-app",
+      "repo": "LangBot",
+      "categories": [
+        "automation-chatbot-development",
+        "automation-multi-agent-systems",
+        "automation-workflow-automation"
+      ],
+      "types": [
+        "ai-agent",
+        "ai-platform"
+      ],
+      "tags": [
+        "chatbot",
+        "agents",
+        "workflow",
+        "knowledge-base",
+        "plugins"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "LB"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "self-hosted",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-278"
+    },
+    {
+      "name": "Context Mode",
+      "desc": "Plugin local giữ output của tool ngoài context window của coding agent, dùng sandbox và tìm kiếm SQLite FTS5; hỗ trợ Claude Code, Codex, Copilot...",
+      "descEn": "Local plugin that keeps tool output out of a coding agent's context window using a sandbox and SQLite FTS5 search; works with Claude Code, Codex, Copilot and more.",
+      "url": "https://github.com/mksglu/context-mode",
+      "owner": "mksglu",
+      "repo": "context-mode",
+      "categories": [
+        "automation-ai-coding-agents",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "plugin",
+        "extension"
+      ],
+      "tags": [
+        "context",
+        "coding-agent",
+        "sqlite",
+        "sandbox"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "CM"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "cli",
+          "ide"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "copilot"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-279"
+    },
+    {
+      "name": "Basalt",
+      "desc": "Engine suy luận local tối ưu cho NVIDIA Blackwell, giúp chạy model AI trên máy cá nhân.",
+      "descEn": "Local inference engine optimized for NVIDIA Blackwell GPUs for running AI models on your own machine.",
+      "url": "https://github.com/jesdga95/basalt",
+      "owner": "jesdga95",
+      "repo": "basalt",
+      "categories": [
+        "developer-ai-engineer",
+        "data-machine-learning"
+      ],
+      "types": [
+        "ai-platform",
+        "ai-tool"
+      ],
+      "tags": [
+        "local-llm",
+        "inference",
+        "nvidia",
+        "blackwell"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "BS"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-280"
+    },
+    {
+      "name": "Decepticon",
+      "desc": "Agent hacking tự động cho red team: tự thực hiện trinh sát, khai thác và kiểm thử xâm nhập.",
+      "descEn": "Autonomous hacking agent for red teams that runs reconnaissance and exploit testing.",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "repo": "Decepticon",
+      "categories": [
+        "cybersecurity-penetration-testing",
+        "automation-ai-agent-development"
+      ],
+      "types": [
+        "ai-agent",
+        "ai-tool"
+      ],
+      "tags": [
+        "security",
+        "red-team",
+        "hacking",
+        "autonomous"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "DC"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-281"
+    },
+    {
+      "name": "Thesys OpenUI",
+      "desc": "Chuẩn mở cho generative UI: để agent tạo giao diện động từ dữ liệu và hành động, kèm thư viện React.",
+      "descEn": "Open standard for generative UI that lets agents render dynamic interfaces, with a React library.",
+      "url": "https://github.com/thesysdev/openui",
+      "owner": "thesysdev",
+      "repo": "openui",
+      "categories": [
+        "developer-frontend-developer",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "framework",
+        "library"
+      ],
+      "tags": [
+        "generative-ui",
+        "react",
+        "agents",
+        "standard"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "OUI"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-282"
+    },
+    {
+      "name": "Strata",
+      "desc": "Engine suy luận chạy model AI lớn trên phần cứng phổ thông, cài một click cho Windows, Linux, macOS; hỗ trợ Intel, AMD, NVIDIA, Apple.",
+      "descEn": "Inference engine for running large AI models on consumer hardware with one-click install on Windows, Linux and macOS; supports Intel, AMD, NVIDIA and Apple.",
+      "url": "https://github.com/Niko1221/Strata",
+      "owner": "Niko1221",
+      "repo": "Strata",
+      "categories": [
+        "developer-ai-engineer",
+        "data-machine-learning"
+      ],
+      "types": [
+        "ai-platform",
+        "ai-tool"
+      ],
+      "tags": [
+        "local-llm",
+        "inference",
+        "consumer-hardware",
+        "one-click"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "ST"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-283"
+    },
+    {
+      "name": "World Monitor",
+      "desc": "Dashboard tình báo toàn cầu thời gian thực mã nguồn mở, kèm REST API và MCP server: địa chính trị, xung đột, eo biển, thị trường, rủi ro quốc gia.",
+      "descEn": "Open-source real-time global intelligence dashboard with a REST API and MCP server: geopolitics, conflicts, shipping chokepoints, markets and country risk.",
+      "url": "https://github.com/koala73/worldmonitor",
+      "owner": "koala73",
+      "repo": "worldmonitor",
+      "categories": [
+        "research-knowledge-discovery",
+        "data-dashboard-creation",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "ai-tool",
+        "mcp-server",
+        "api"
+      ],
+      "tags": [
+        "osint",
+        "dashboard",
+        "geopolitics",
+        "mcp"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "WM"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "cloud",
+          "self-hosted"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-284"
+    },
+    {
+      "name": "Orca",
+      "desc": "Chạy cả đội bot bằng subscription của bạn (Claude Code, Codex, Grok...), có desktop, mobile và runtime từ xa.",
+      "descEn": "Run a fleet of bots on your own subscriptions (Claude Code, Codex, Grok...) with desktop, mobile and remote runtime.",
+      "url": "https://github.com/stablyai/orca",
+      "owner": "stablyai",
+      "repo": "orca",
+      "categories": [
+        "automation-ai-coding-agents",
+        "automation-agent-orchestration",
+        "automation-multi-agent-systems"
+      ],
+      "types": [
+        "ai-platform",
+        "ai-agent"
+      ],
+      "tags": [
+        "agents",
+        "coding",
+        "orchestration",
+        "mobile"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "OR"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "ios",
+          "android",
+          "web"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-285"
+    },
+    {
+      "name": "OpenWorker",
+      "desc": "Desktop app cho công việc hằng ngày (nghiên cứu, viết, review code) và harness SDK để xây agentic app; mang model cloud hoặc local, có phân quyền.",
+      "descEn": "Desktop app for everyday work (research, writing, code review) plus a harness SDK for building agentic apps; bring cloud or local models with permission controls.",
+      "url": "https://github.com/andrewyng/openworker",
+      "owner": "andrewyng",
+      "repo": "openworker",
+      "categories": [
+        "automation-personal-ai-assistant",
+        "automation-ai-agent-development"
+      ],
+      "types": [
+        "ai-platform",
+        "sdk"
+      ],
+      "tags": [
+        "desktop",
+        "agents",
+        "sdk",
+        "productivity"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "OW"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux",
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local",
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-286"
+    },
+    {
+      "name": "Locally Uncensored",
+      "desc": "Studio AI local all-in-one cho desktop: chat, tạo ảnh/video và coding agent, chạy Windows/Linux không cần Docker.",
+      "descEn": "All-in-one local AI studio for desktop: chat, image/video generation and a coding agent on Windows/Linux without Docker.",
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "owner": "PurpleDoubleD",
+      "repo": "locally-uncensored",
+      "categories": [
+        "automation-personal-ai-assistant",
+        "image-text-to-image",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-platform",
+        "ai-tool"
+      ],
+      "tags": [
+        "local-ai",
+        "desktop",
+        "image-generation",
+        "coding-agent"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "LU"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-287"
+    },
+    {
+      "name": "Infisical",
+      "desc": "Nền tảng mã nguồn mở quản lý secret, chứng chỉ, quyền truy cập và cả secret cho AI agent.",
+      "descEn": "Open-source platform for managing secrets, certificates, access and secrets for AI agents.",
+      "url": "https://github.com/Infisical/infisical",
+      "owner": "Infisical",
+      "repo": "infisical",
+      "categories": [
+        "cybersecurity-secret-detection",
+        "cybersecurity-cloud-security",
+        "developer-devops-engineer"
+      ],
+      "types": [
+        "github-repo"
+      ],
+      "tags": [
+        "secrets",
+        "security",
+        "pki",
+        "agents"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "INF"
+      },
+      "meta": {
+        "pricing": "freemium",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "cli",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud",
+          "self-hosted"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-288"
+    },
+    {
+      "name": "Unsloth",
+      "desc": "Chạy và fine-tune LLM, model diffusion local (GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX...) nhanh và tiết kiệm bộ nhớ.",
+      "descEn": "Run and fine-tune LLMs and diffusion models locally (GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX...) with fast, memory-efficient training.",
+      "url": "https://github.com/unslothai/unsloth",
+      "owner": "unslothai",
+      "repo": "unsloth",
+      "categories": [
+        "data-machine-learning",
+        "developer-ai-engineer",
+        "image-text-to-image"
+      ],
+      "types": [
+        "ai-tool",
+        "library"
+      ],
+      "tags": [
+        "fine-tuning",
+        "llm",
+        "local",
+        "diffusion"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "US"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "linux",
+          "windows",
+          "macos"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-289"
+    },
+    {
+      "name": "OpenCLI",
+      "desc": "Biến mọi website thành CLI và điều khiển Chrome đã đăng nhập cho AI agent (Claude Code, Cursor, MCP), hơn 170 adapter.",
+      "descEn": "Turn any website into a CLI and automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP) with 170+ adapters.",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "owner": "jackwener",
+      "repo": "OpenCLI",
+      "categories": [
+        "automation-browser-automation",
+        "automation-web-scraping",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "ai-tool",
+        "extension"
+      ],
+      "tags": [
+        "browser-automation",
+        "cli",
+        "mcp",
+        "chrome"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "OCLI"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli",
+          "web"
+        ],
+        "ai": [
+          "claude",
+          "cursor",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-290"
+    },
+    {
+      "name": "Awesome Design MD",
+      "desc": "Bộ sưu tập file DESIGN.md phân tích design system của các thương hiệu nổi tiếng; thả vào project để coding agent tạo UI khớp phong cách.",
+      "descEn": "A collection of DESIGN.md files distilled from popular brand design systems; drop one into a project and let coding agents generate matching UI.",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "owner": "VoltAgent",
+      "repo": "awesome-design-md",
+      "categories": [
+        "developer-frontend-developer",
+        "developer-ui-ux-designer"
+      ],
+      "types": [
+        "template",
+        "ai-rule"
+      ],
+      "tags": [
+        "design-system",
+        "ui",
+        "coding-agents",
+        "templates"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "DM"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-291"
+    },
+    {
+      "name": "Hindsight",
+      "desc": "Lớp memory cho AI agent biết học và ghi nhớ theo thời gian.",
+      "descEn": "Agent memory layer that learns and remembers over time.",
+      "url": "https://github.com/hindsightai/hindsight",
+      "owner": "hindsightai",
+      "repo": "hindsight",
+      "categories": [
+        "automation-ai-agent-development",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-memory",
+        "ai-tool"
+      ],
+      "tags": [
+        "memory",
+        "agents",
+        "learning"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "HS"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "cli"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud",
+          "self-hosted"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-292"
+    },
+    {
+      "name": "OMLX",
+      "desc": "Server suy luận LLM cho Apple Silicon với continuous batching và SSD caching, quản lý từ menu bar macOS.",
+      "descEn": "LLM inference server for Apple Silicon with continuous batching and SSD caching, managed from the macOS menu bar.",
+      "url": "https://github.com/jundot/omlx",
+      "owner": "jundot",
+      "repo": "omlx",
+      "categories": [
+        "developer-ai-engineer",
+        "data-machine-learning"
+      ],
+      "types": [
+        "ai-platform",
+        "api"
+      ],
+      "tags": [
+        "apple-silicon",
+        "inference",
+        "mlx",
+        "local"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "OMX"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-293"
+    },
+    {
+      "name": "Archify",
+      "desc": "Biến ý tưởng, kế hoạch hoặc codebase thành sơ đồ tương tác hoặc câu trả lời một trang; có chẩn đoán kiến trúc, video story và PR walkthrough.",
+      "descEn": "Turn an idea, plan or codebase into an interactive diagram or one-page answer, with architecture diagnosis, story video and PR walkthroughs.",
+      "url": "https://github.com/tt-a1i/archify",
+      "owner": "tt-a1i",
+      "repo": "archify",
+      "categories": [
+        "developer-software-architect",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "ai-tool",
+        "ai-skill"
+      ],
+      "tags": [
+        "diagrams",
+        "architecture",
+        "coding-agents",
+        "visualization"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "AR"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "claude",
+          "codex"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-294"
     }
   ]
 };
