@@ -18307,6 +18307,349 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-294"
+    },
+    {
+      "name": "Hookcut MCP",
+      "desc": "MCP server biến video dài thành video ngắn dọc có thương hiệu và phụ đề; cần cài uv.",
+      "descEn": "MCP server that turns long videos into branded, captioned vertical shorts; requires uv.",
+      "url": "https://github.com/CancelYourSaas/hookcut-mcp",
+      "owner": "CancelYourSaas",
+      "repo": "hookcut-mcp",
+      "categories": [
+        "video-short-form-video-creation",
+        "video-video-editing",
+        "video-subtitle-caption-generation",
+        "video-automatic-video-cutting",
+        "video-video-repurposing",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-tool"
+      ],
+      "tags": [
+        "mcp",
+        "video",
+        "shorts",
+        "captions",
+        "vertical-video",
+        "content-repurposing"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "HC"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-295"
+    },
+    {
+      "name": "Slidecut MCP",
+      "desc": "MCP server tạo slideshow ảnh cho TikTok và Instagram; cần cài uv.",
+      "descEn": "MCP server that creates TikTok and Instagram photo slideshows; requires uv.",
+      "url": "https://github.com/CancelYourSaas/slidecut-mcp",
+      "owner": "CancelYourSaas",
+      "repo": "slidecut-mcp",
+      "categories": [
+        "video-short-form-video-creation",
+        "video-tiktok-video-production",
+        "social-instagram-management",
+        "video-video-editing",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-tool"
+      ],
+      "tags": [
+        "mcp",
+        "video",
+        "slideshow",
+        "tiktok",
+        "instagram",
+        "photo"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "SC"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-296"
+    },
+    {
+      "name": "Publishr MCP",
+      "desc": "MCP server viết, chấm điểm và đăng bài SEO lên WordPress, Ghost, Notion, Shopify, HubSpot và webhook; cần cài uv.",
+      "descEn": "MCP server that writes, scores and publishes SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot and webhooks; requires uv.",
+      "url": "https://github.com/CancelYourSaas/publishr-mcp",
+      "owner": "CancelYourSaas",
+      "repo": "publishr-mcp",
+      "categories": [
+        "content-seo-content-writer",
+        "content-blog-writer",
+        "content-article-writer",
+        "marketing-content-marketing",
+        "marketing-seo-specialist",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-tool"
+      ],
+      "tags": [
+        "mcp",
+        "seo",
+        "blog",
+        "wordpress",
+        "ghost",
+        "notion",
+        "shopify",
+        "hubspot"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "PB"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-297"
+    },
+    {
+      "name": "SEO MCP",
+      "desc": "MCP server cho Google Search Console, GA4, Bing Webmaster, IndexNow, crawl site và kiểm tra mức sẵn sàng/khả năng hiển thị trên AI.",
+      "descEn": "MCP server for Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling and AI-readiness and visibility checks.",
+      "url": "https://github.com/CancelYourSaas/seo-mcp",
+      "owner": "CancelYourSaas",
+      "repo": "seo-mcp",
+      "categories": [
+        "marketing-seo-specialist",
+        "developer-seo-geo-engineer",
+        "marketing-geo-generative-engine-optimization",
+        "marketing-aeo-answer-engine-optimization",
+        "marketing-marketing-analytics",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-tool"
+      ],
+      "tags": [
+        "mcp",
+        "seo",
+        "search-console",
+        "ga4",
+        "indexnow",
+        "geo",
+        "aeo"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "SEO"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-298"
+    },
+    {
+      "name": "AI Detector MCP",
+      "desc": "MCP server, CLI và cổng kiểm tra khi git push giúp phát hiện nội dung nghe như do AI viết.",
+      "descEn": "MCP server, CLI and git-push gate that flags AI-sounding copy.",
+      "url": "https://github.com/CancelYourSaas/ai-detector",
+      "owner": "CancelYourSaas",
+      "repo": "ai-detector",
+      "categories": [
+        "content-content-editing",
+        "content-proofreading",
+        "content-ai-content-humanization",
+        "content-seo-content-writer",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-tool"
+      ],
+      "tags": [
+        "mcp",
+        "ai-detection",
+        "content-quality",
+        "cli",
+        "git-hooks"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "AI"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-299"
+    },
+    {
+      "name": "X MCP",
+      "desc": "MCP server tìm bài đăng và cơ hội trả lời trên X, soạn nháp, lên lịch và đăng qua tiện ích Chrome trong trình duyệt của người dùng.",
+      "descEn": "MCP server that finds X posts and reply opportunities, drafts, schedules and posts through a Chrome extension in the user's browser.",
+      "url": "https://github.com/CancelYourSaas/x-mcp",
+      "owner": "CancelYourSaas",
+      "repo": "x-mcp",
+      "categories": [
+        "social-x-twitter-management",
+        "social-social-media-manager",
+        "social-community-management",
+        "social-content-scheduling",
+        "social-automated-posting",
+        "social-social-listening",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-tool"
+      ],
+      "tags": [
+        "mcp",
+        "x",
+        "twitter",
+        "social-media",
+        "scheduling",
+        "chrome-extension"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "XM"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-300"
     }
   ]
 };
