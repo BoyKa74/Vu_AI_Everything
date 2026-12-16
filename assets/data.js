@@ -18767,6 +18767,61 @@ window.CATALOG = {
       "id": "res-302"
     },
     {
+      "name": "Kleap",
+      "desc": "Kleap tạo một website hoặc ứng dụng đang chạy từ mô tả bằng ngôn ngữ thông thường, rồi lưu trữ nó. Máy chủ MCP của Kleap cho phép agent tạo, chỉnh sửa và xuất bản website, đồng thời kiểm tra trang đã thực sự hoạt động.",
+      "descEn": "Kleap builds a live website or app from a plain-language description, then hosts it. Its MCP server lets an agent create, edit and publish sites and check that the page is really serving.",
+      "url": "https://github.com/kleaphq/cli",
+      "owner": "kleaphq",
+      "repo": "cli",
+      "categories": [
+        "developer-full-stack-developer",
+        "developer-web-deployment",
+        "graphic-web-design"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "website-builder",
+        "hosting",
+        "mcp",
+        "no-code"
+      ],
+      "meta": {
+        "pricing": "freemium",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "cli",
+          "ide",
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "cursor",
+          "mcp"
+        ],
+        "deployment": [
+          "cloud",
+          "hybrid"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-303"
+    },
+    {
       "name": "Robot Speed",
       "desc": "Máy chủ MCP lưu trữ cho SEO: kiểm tra SEO, tốc độ trang, thẻ meta, liên kết hỏng, schema và khả năng hiển thị trên AI. Endpoint miễn phí không cần tài khoản, có giới hạn tần suất và chỉ đọc.",
       "descEn": "Hosted MCP server for SEO audits, page speed, meta tags, broken links, schema and AI visibility checks. The free endpoint needs no account and is rate-limited and read-only.",
@@ -18819,7 +18874,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-303"
+      "id": "res-304"
     }
   ]
 };
