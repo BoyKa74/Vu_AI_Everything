@@ -42,7 +42,9 @@ Current state (December 2026):
 | `assets/og-image.png` | Social preview |
 | `scripts/validate_catalog.py` | Data validator used locally and in CI |
 | `scripts/update_contributors.py` | Updates the README contributor avatar block |
+| `scripts/check_links.py` | Weekly link-health checker (dead/renamed/archived sources) |
 | `.github/workflows/validate.yml` | CI validation on PRs and main |
+| `.github/workflows/link-health.yml` | Scheduled link-health report + tracking issue |
 | `.github/CODEOWNERS` | Routes reviews to the maintainer |
 | `.github/PULL_REQUEST_TEMPLATE.md` | Contribution checklist |
 | `llms.txt` | AI crawler map of the project |
@@ -94,7 +96,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - Language: all UI strings live in the `I18N` object in `app.js`; dynamic labels use the data's `nameVi` fields. Add both VI and EN strings.
 - Type colors map to CSS variables (`--amber`, `--green`, `--violet`, `--blue`, `--coral`, `--yellow`, `--teal`, `--cyan`, `--neutral`, `--orange`).
 - Cards use the GitHub owner avatar by default; `icon` can be a brand slug, letter tile or image. Keep the white/paper icon tile and the orange accent.
-- Domains can define `groups` (with `nameVi`) and categories a `group`; the sidebar renders collapsible group headings on desktop, flattened on mobile. Cards are buttons (`data-resource`) that open the resource detail dialog, not direct links. The dialog shows GitHub stars/forks (cached per repo), types/categories, a type-aware usage hint, the README/guide link, and **Open on GitHub** / **Star repo** actions. The header GitHub popover belongs to the catalog repo, not individual resources.
+- Domains can define `groups` (with `nameVi`) and categories a `group`; the sidebar renders collapsible group headings on desktop, flattened on mobile. Cards are buttons (`data-resource`) that open the resource detail dialog, not direct links. The dialog shows GitHub stars/forks (cached per repo), types/categories, a type-aware usage hint, the README/guide link, an **Archived copy** link to the Wayback Machine, a notice when repo data cannot be loaded (deleted/renamed repo), and **Open on GitHub** / **Star repo** actions. The header GitHub popover belongs to the catalog repo, not individual resources.
 - Favor deep links and shareable filter state (`#domain=...&cat=...&types=...&q=...`).
 - The header GitHub popover fetches `https://api.github.com/repos/BoyKa74/Vu_AI_Everything` for stars/forks; failures are non-fatal.
 - The hero presence line (online / visits) is **simulated client-side** (no analytics/backend): seeded numbers and localStorage, with a “simulated” tooltip. Never present it as real analytics.
@@ -133,6 +135,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-16 — Health Vietnam.** Merged PR #12 (Health Vietnam 15-language health directory, 41 browser-private clinical calculators, 5 SKILL.md agent skills and a zero-auth Remote MCP) into Healthcare and Medical Research. Security review: data-only, HTTPS GitHub URL verified (CC BY 4.0, content matches), repo scan clean, no HTML/script/odd unicode, validator passes. Catalog now 303 resources / 487 specialties; 235 empty. The commit author email was not linked to pluginmd, so `scripts/update_contributors.py` now also includes merged PR authors; pluginmd added to the README thank-you list.
 - **2026-12-16 — Kleap.** Merged PR #13 (Kleap, plain-language website/app builder with hosting, CLI and MCP server) into Full-Stack Developer, Web Deployment and Web Design. Security review: data-only, HTTPS GitHub URL verified (MIT, kleaphq/cli), no HTML/script/odd unicode, validator passes. Catalog now 304 resources / 487 specialties; 235 empty. Contributor Eliottdupuy added to the README thank-you list.
 - **2026-12-16 — Robot Speed.** Merged PR #14 (hosted read-only SEO audit MCP server) into SEO/GEO and Keyword Research specialties. Conflict with PR #13 resolved on the contributor branch by merging main and renumbering the id to res-304; security review: data-only, HTTPS GitHub URL verified (MIT, robot-speed/mcp), no HTML/script/odd unicode. Catalog now 305 resources / 487 specialties; 235 empty; validator passes.
+- **2026-12-16 — link health + archived fallback.** Resource dialog now includes a "View archived copy" link to the Wayback Machine and shows a notice when GitHub repo stats fail to load (repo may be deleted or renamed). Added `scripts/check_links.py` (GitHub API checks for repo/archived/rename plus conservative HEAD/GET probes; markdown report; never fails the build) and the weekly `.github/workflows/link-health.yml` workflow (report artifact + opens/comments a tracking issue when dead, renamed or archived links are found). First local run: 305 links — AutoCat repo 404, 13 renamed repos, 4 archived repos, 1 site blocked by bot protection (Midjourney).
 - **Branch protection.** Enabled on `main`: pull request + 1 approval + Code Owners review + **Validate catalog** status check; force pushes and deletions blocked.
 - **Open data work.** 235/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 
@@ -142,7 +145,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 2. Add more real proprietary/freemium examples if the owner wants the pricing facets to be more diverse.
 3. Optionally add a PAT-driven contributor-update workflow (the current updater is manual by design for branch-protection safety).
 4. Keep the README stats, OG image and meta description in sync when the catalog count changes.
-5. Consider a link-health CI job with conservative rate limits; do not make the build depend on live third-party URLs.
+5. Keep the weekly link-health report triaged (`scripts/check_links.py` + `.github/workflows/link-health.yml`); fix dead links, update renamed repos, and mark retired sources `deprecated`. The workflow never fails the build.
 
 ## Guardrails for future agents
 

@@ -88,6 +88,8 @@
       presenceNote: "Số liệu mô phỏng",
       usageTitle: "Cách dùng",
       readGuide: "Đọc hướng dẫn",
+      viewArchive: "Xem bản lưu",
+      repoUnavailable: "Không tải được dữ liệu repo — repo có thể đã bị xoá hoặc đổi tên.",
       openGithub: "Mở trên GitHub",
       openWebsite: "Mở trang chủ",
       website: "Website",
@@ -175,6 +177,8 @@
       presenceNote: "Simulated numbers",
       usageTitle: "How to use",
       readGuide: "Read the guide",
+      viewArchive: "Archived copy",
+      repoUnavailable: "Couldn't load repo data — it may have been deleted or renamed.",
       openGithub: "Open on GitHub",
       openWebsite: "Open website",
       website: "Website",
@@ -439,6 +443,8 @@
   var resourceForks = document.getElementById("resource-forks");
   var resourceUsage = document.getElementById("resource-usage");
   var resourceGuide = document.getElementById("resource-guide");
+  var resourceArchive = document.getElementById("resource-archive");
+  var resourceNotice = document.getElementById("resource-notice");
   var resourceLink = document.getElementById("resource-link");
   var resourceLinkLabel = document.getElementById("resource-link-label");
   var resourceStar = document.getElementById("resource-star");
@@ -446,6 +452,7 @@
   var resourceCloseTimer = 0;
   var resourceLastFocus = null;
   var resourceRequestId = 0;
+  var resourceCurrentItem = null;
   var ITEM_BY_ID = {};
   ITEMS.forEach(function (entry) { ITEM_BY_ID[entry.id] = entry; });
   var repoStatsCache = {};
@@ -1099,6 +1106,7 @@
 
   function renderResource(item) {
     var info = githubInfo(item);
+    resourceCurrentItem = item;
     resourceIcon.innerHTML = iconHTML(item);
     resourceTitle.textContent = item.name;
     resourceDesc.textContent = itemDesc(item);
@@ -1125,6 +1133,9 @@
     resourceStar.hidden = !info.repo;
     resourceGuide.hidden = !info.isGithub;
     resourceGuide.href = info.repo ? info.repo.root + "#readme" : item.url;
+    resourceArchive.href = "https://web.archive.org/web/*/" + item.url;
+    resourceNotice.hidden = true;
+    resourceNotice.textContent = "";
     resourceUsage.textContent = usageFor(item, info);
     resourceStats.hidden = !info.repo;
 
@@ -1140,6 +1151,10 @@
         loadRepoStats(info.repo, function (stats) {
           if (requestId !== resourceRequestId) return;
           setResourceStats(stats);
+          if (!stats) {
+            resourceNotice.textContent = t("repoUnavailable");
+            resourceNotice.hidden = false;
+          }
         });
       }
       resourceStar.href = info.repo.root;
@@ -1307,6 +1322,7 @@
     renderCategories();
     renderFilterControls();
     render();
+    if (resourceOpen && resourceCurrentItem) renderResource(resourceCurrentItem);
     if (lastStats) applyRepoStats(lastStats.stars, lastStats.forks);
   }
 
