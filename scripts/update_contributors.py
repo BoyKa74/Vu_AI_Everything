@@ -26,8 +26,7 @@ END = "<!-- CONTRIBUTORS:END -->"
 PER_ROW = 7
 
 
-def fetch_contributors():
-    url = f"https://api.github.com/repos/{REPO}/contributors?per_page=100"
+def api_request(url):
     headers = {
         "Accept": "application/vnd.github+json",
         "User-Agent": "ai-everything-contributors",
@@ -37,6 +36,28 @@ def fetch_contributors():
     request = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(request, timeout=30) as response:
         return json.load(response)
+
+
+def fetch_contributors():
+    return api_request(f"https://api.github.com/repos/{REPO}/contributors?per_page=100")
+
+
+def fetch_merged_pr_authors():
+    pulls = api_request(f"https://api.github.com/repos/{REPO}/pulls?state=closed&per_page=100")
+    merged = []
+    for pull in pulls:
+        if not pull.get("merged_at"):
+            continue
+        user = pull.get("user") or {}
+        login = user.get("login")
+        if not login or login.endswith("[bot]"):
+            continue
+        merged.append({
+            "login": login,
+            "html_url": user.get("html_url") or f"https://github.com/{login}",
+            "avatar_url": user.get("avatar_url") or f"https://github.com/{login}.png?size=96",
+        })
+    return merged
 
 
 def build_block(contributors):
@@ -72,6 +93,15 @@ def main():
         print(f"ERROR: cannot fetch contributors for {REPO}: {exc}")
         print("Tip: pass GITHUB_TOKEN to avoid the anonymous API rate limit.")
         return 1
+
+    known = {c.get("login") for c in contributors}
+    try:
+        for author in fetch_merged_pr_authors():
+            if author["login"] not in known:
+                contributors.append(author)
+                known.add(author["login"])
+    except Exception as exc:
+        print(f"WARN: cannot fetch merged PR authors: {exc}")
 
     block = build_block(contributors)
     readme = README.read_text(encoding="utf-8")
