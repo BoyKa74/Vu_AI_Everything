@@ -18309,6 +18309,53 @@ window.CATALOG = {
       "id": "res-294"
     },
     {
+      "name": "AutoCat",
+      "desc": "MCP server chỉ đọc dữ liệu token Solana: giá, vốn hóa, thanh khoản, holder, quyền mint/freeze, LP lock và điểm rủi ro RugCheck, kèm 50 lỗi Solana đã giải mã.",
+      "descEn": "Read-only Solana token data for AI agents: price, market cap, FDV, liquidity, 24h volume, holders, mint and freeze authority, LP lock, top holder, the Token-2022 transfer fee, and the RugCheck score with its open risk flags, plus 50 decoded Solana errors.",
+      "url": "https://github.com/ij8055563-wq/Autocat-mec",
+      "owner": "ij8055563-wq",
+      "repo": "Autocat-mec",
+      "categories": [
+        "developer-blockchain-developer"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "solana",
+        "crypto",
+        "token-security",
+        "rugcheck",
+        "mcp",
+        "read-only"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli",
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-295"
+    },
+    {
       "name": "Hookcut MCP",
       "desc": "MCP server biến video dài thành video ngắn dọc có thương hiệu và phụ đề; cần cài uv.",
       "descEn": "MCP server that turns long videos into branded, captioned vertical shorts; requires uv.",
@@ -18363,7 +18410,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-295"
+      "id": "res-296"
     },
     {
       "name": "Slidecut MCP",
@@ -18419,7 +18466,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-296"
+      "id": "res-297"
     },
     {
       "name": "Publishr MCP",
@@ -18478,7 +18525,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-297"
+      "id": "res-298"
     },
     {
       "name": "SEO MCP",
@@ -18536,7 +18583,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-298"
+      "id": "res-299"
     },
     {
       "name": "AI Detector MCP",
@@ -18591,7 +18638,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-299"
+      "id": "res-300"
     },
     {
       "name": "X MCP",
@@ -18649,7 +18696,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-300"
+      "id": "res-301"
     }
   ]
 };
