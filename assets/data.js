@@ -18875,6 +18875,62 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-304"
+    },
+    {
+      "name": "MaxGrowth AI Crawler Checker",
+      "desc": "Công cụ kiểm tra miễn phí không cần đăng nhập cho phép rà soát quyền truy cập robots.txt của 22 bot AI (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot) và xác thực /llms.txt, đi kèm CLI Python 3 mã nguồn mở MIT.",
+      "descEn": "Free, no-signup browser checker and MIT Python 3 CLI for auditing robots.txt access across 22 AI crawlers (GPTBot, ClaudeBot, PerplexityBot, OAI-SearchBot, Google-Extended) plus /llms.txt presence and format validation.",
+      "url": "https://maxgrowth.ai/en/research/ai-crawler-checker.html",
+      "owner": "Pocketaigc",
+      "repo": "ai-crawler-robots-audit",
+      "categories": [
+        "developer-seo-geo-engineer",
+        "marketing-seo-specialist",
+        "marketing-geo-generative-engine-optimization"
+      ],
+      "types": [
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "seo",
+        "geo",
+        "ai-crawlers",
+        "robots-txt",
+        "llms-txt",
+        "audit"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "MG"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud",
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-305"
     }
   ]
 };
