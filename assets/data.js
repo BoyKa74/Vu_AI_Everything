@@ -18697,6 +18697,74 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-301"
+    },
+    {
+      "name": "Health Vietnam",
+      "desc": "Thư mục tham khảo y khoa 15 ngôn ngữ (CC BY 4.0), 41 công cụ tính lâm sàng chạy trên trình duyệt, 5 Agent Skills (SKILL.md) và Remote MCP không cần xác thực.",
+      "descEn": "15-language evidence-based health directory (CC BY 4.0), 41 browser-private clinical calculators, 5 SKILL.md agent skills, and zero-auth Remote MCP.",
+      "url": "https://github.com/healthvietnam/healthvietnam.com",
+      "owner": "healthvietnam",
+      "repo": "healthvietnam.com",
+      "categories": [
+        "healthcare-health-information",
+        "healthcare-clinical-research",
+        "healthcare-nutrition-planning",
+        "research-medical-research"
+      ],
+      "types": [
+        "ai-skill",
+        "mcp-server",
+        "api",
+        "dataset",
+        "github-repo"
+      ],
+      "tags": [
+        "healthcare",
+        "clinical-calculators",
+        "mcp",
+        "agent-skills",
+        "nutrition",
+        "multilingual"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "HV"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "cli",
+          "ide",
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini",
+          "mcp"
+        ],
+        "deployment": [
+          "cloud",
+          "hybrid"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "vi",
+          "en",
+          "zh"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-302"
     }
   ]
 };
