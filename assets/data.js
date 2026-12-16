@@ -18820,6 +18820,61 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-303"
+    },
+    {
+      "name": "Robot Speed",
+      "desc": "Máy chủ MCP lưu trữ cho SEO: kiểm tra SEO, tốc độ trang, thẻ meta, liên kết hỏng, schema và khả năng hiển thị trên AI. Endpoint miễn phí không cần tài khoản, có giới hạn tần suất và chỉ đọc.",
+      "descEn": "Hosted MCP server for SEO audits, page speed, meta tags, broken links, schema and AI visibility checks. The free endpoint needs no account and is rate-limited and read-only.",
+      "url": "https://github.com/robot-speed/mcp",
+      "owner": "robot-speed",
+      "repo": "mcp",
+      "categories": [
+        "developer-seo-geo-engineer",
+        "marketing-seo-specialist",
+        "marketing-keyword-research",
+        "marketing-geo-generative-engine-optimization"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "seo",
+        "audit",
+        "keywords",
+        "ai-visibility",
+        "mcp"
+      ],
+      "meta": {
+        "pricing": "freemium",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "ide",
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "cursor",
+          "mcp"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-304"
     }
   ]
 };
