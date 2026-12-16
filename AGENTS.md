@@ -9,10 +9,10 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 Current state (December 2026):
 
 - 23 fields, 487 specialties (the taxonomy is intentionally larger than current coverage).
-- 295 resources.
+- 302 resources.
 - 25 resource types.
 - 13 filters.
-- 240 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
+- 238 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
 - Data lives in `assets/data.js`; the UI is `index.html` + `assets/styles.css` + `assets/app.js`.
 
 ## What the owner asked for (keep these decisions)
@@ -128,8 +128,10 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-06 — clean URL + sponsorship.** The root page now keeps a clean `https://vuaieverything.com/` URL: the hash is only written when a non-default domain/filter is active (deep links still work; `#domain=developer` is cleared). Added `.github/FUNDING.yml` (`github: BoyKa74`) so the Sponsor button appears once GitHub Sponsors is approved.
 - **2026-12-06 — GetYouTubeTranscript.** Merged PR #9 (freemium YouTube transcript/summary tool with Chrome extension, REST API and MCP server) into Translation, Video Summarization and Video Research. Catalog now 276 resources / 487 specialties; validator passes. Contributor pushkarsingh32 added to the README thank-you list. The PR's CI run never triggered automatically; closing and reopening the PR re-queued it for approval.
 - **2026-12-14 — trending batch.** Added 19 AI-relevant GitHub trending repos from the weekly chart (Magnitude, ICM Architect, LangBot, Context Mode, Basalt, Decepticon, Thesys OpenUI, Strata, World Monitor, Orca, OpenWorker, Locally Uncensored, Infisical, Unsloth, OpenCLI, Awesome Design MD, Hindsight, OMLX, Archify), each with bilingual descriptions and full meta. Automation → Chatbot Development is no longer empty. Catalog now 295 resources; 240 empty specialties; validator passes.
+- **2026-12-14 — AutoCat.** Merged PR #10 (AutoCat, read-only Solana token data MCP server) into Blockchain Developer. Security review: data-only, HTTPS GitHub URL verified (MIT), no HTML/script/odd unicode, validator passes. Catalog now 296 resources / 487 specialties; 240 empty. Contributor ij8055563-wq added to the README thank-you list.
+- **2026-12-14 — CancelYourSaas MCPs.** Merged PR #11 (Hookcut, Slidecut, Publishr, SEO, AI Detector and X MCP servers) across video, content, marketing, social and MCP specialties. Conflict with PR #10 resolved on the contributor branch by merging main and renumbering ids to res-296..res-301; security review: data-only, 6 HTTPS GitHub URLs verified MIT, no HTML/script/odd unicode. Catalog now 302 resources / 487 specialties; 238 empty; validator passes. Contributor CJinTheLoop added to the README thank-you list.
 - **Branch protection.** Enabled on `main`: pull request + 1 approval + Code Owners review + **Validate catalog** status check; force pushes and deletions blocked.
-- **Open data work.** 240/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
+- **Open data work.** 238/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 
 ## Roadmap
 
