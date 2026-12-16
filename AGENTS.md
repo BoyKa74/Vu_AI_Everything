@@ -9,7 +9,7 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 Current state (December 2026):
 
 - 23 fields, 487 specialties (the taxonomy is intentionally larger than current coverage).
-- 303 resources.
+- 305 resources.
 - 25 resource types.
 - 13 filters.
 - 235 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
@@ -131,6 +131,8 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-16 — AutoCat.** Merged PR #10 (AutoCat, read-only Solana token data MCP server) into Blockchain Developer. Security review: data-only, HTTPS GitHub URL verified (MIT), no HTML/script/odd unicode, validator passes. Catalog now 296 resources / 487 specialties; 240 empty. Contributor ij8055563-wq added to the README thank-you list.
 - **2026-12-16 — CancelYourSaas MCPs.** Merged PR #11 (Hookcut, Slidecut, Publishr, SEO, AI Detector and X MCP servers) across video, content, marketing, social and MCP specialties. Conflict with PR #10 resolved on the contributor branch by merging main and renumbering ids to res-296..res-301; security review: data-only, 6 HTTPS GitHub URLs verified MIT, no HTML/script/odd unicode. Catalog now 302 resources / 487 specialties; 238 empty; validator passes. Contributor CJinTheLoop added to the README thank-you list.
 - **2026-12-16 — Health Vietnam.** Merged PR #12 (Health Vietnam 15-language health directory, 41 browser-private clinical calculators, 5 SKILL.md agent skills and a zero-auth Remote MCP) into Healthcare and Medical Research. Security review: data-only, HTTPS GitHub URL verified (CC BY 4.0, content matches), repo scan clean, no HTML/script/odd unicode, validator passes. Catalog now 303 resources / 487 specialties; 235 empty. The commit author email was not linked to pluginmd, so `scripts/update_contributors.py` now also includes merged PR authors; pluginmd added to the README thank-you list.
+- **2026-12-16 — Kleap.** Merged PR #13 (Kleap, plain-language website/app builder with hosting, CLI and MCP server) into Full-Stack Developer, Web Deployment and Web Design. Security review: data-only, HTTPS GitHub URL verified (MIT, kleaphq/cli), no HTML/script/odd unicode, validator passes. Catalog now 304 resources / 487 specialties; 235 empty. Contributor Eliottdupuy added to the README thank-you list.
+- **2026-12-16 — Robot Speed.** Merged PR #14 (hosted read-only SEO audit MCP server) into SEO/GEO and Keyword Research specialties. Conflict with PR #13 resolved on the contributor branch by merging main and renumbering the id to res-304; security review: data-only, HTTPS GitHub URL verified (MIT, robot-speed/mcp), no HTML/script/odd unicode. Catalog now 305 resources / 487 specialties; 235 empty; validator passes.
 - **Branch protection.** Enabled on `main`: pull request + 1 approval + Code Owners review + **Validate catalog** status check; force pushes and deletions blocked.
 - **Open data work.** 235/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 
