@@ -18307,6 +18307,53 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-294"
+    },
+    {
+      "name": "AutoCat",
+      "desc": "MCP server chỉ đọc dữ liệu token Solana: giá, vốn hóa, thanh khoản, holder, quyền mint/freeze, LP lock và điểm rủi ro RugCheck, kèm 50 lỗi Solana đã giải mã.",
+      "descEn": "Read-only Solana token data for AI agents: price, market cap, FDV, liquidity, 24h volume, holders, mint and freeze authority, LP lock, top holder, the Token-2022 transfer fee, and the RugCheck score with its open risk flags, plus 50 decoded Solana errors.",
+      "url": "https://github.com/ij8055563-wq/Autocat-mec",
+      "owner": "ij8055563-wq",
+      "repo": "Autocat-mec",
+      "categories": [
+        "developer-blockchain-developer"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "solana",
+        "crypto",
+        "token-security",
+        "rugcheck",
+        "mcp",
+        "read-only"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli",
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-295"
     }
   ]
 };
