@@ -18987,6 +18987,63 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-306"
+    },
+    {
+      "name": "Magic Hour",
+      "desc": "Nền tảng web tạo và chỉnh sửa video, hình ảnh và âm thanh bằng AI cho nhà sáng tạo và đội ngũ (image-to-video, text-to-video, video-to-video, lip sync, AI image editor, AI voice generator), kèm gói miễn phí có tín dụng hằng ngày và API/SDK chính thức cho lập trình viên.",
+      "descEn": "Browser-based AI video, image, and audio creation and editing platform for creators and teams (image-to-video, text-to-video, video-to-video, lip sync, AI image editor, and AI voice generator), offering a free tier with daily credits plus an official API and SDKs for developers.",
+      "url": "https://magichour.ai/",
+      "owner": "magichourhq",
+      "repo": "magichour",
+      "categories": [
+        "video-ai-video-generation",
+        "video-image-to-video",
+        "video-text-to-video",
+        "video-ai-avatar-talking-head",
+        "image-image-editing",
+        "audio-voice-generation"
+      ],
+      "types": [
+        "ai-tool",
+        "ai-platform",
+        "api"
+      ],
+      "tags": [
+        "ai-video",
+        "image-to-video",
+        "text-to-video",
+        "lip-sync",
+        "ai-image-editor",
+        "video-api"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "MH"
+      },
+      "meta": {
+        "pricing": "freemium",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-307"
     }
   ]
 };
