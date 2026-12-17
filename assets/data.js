@@ -18989,6 +18989,60 @@ window.CATALOG = {
       "id": "res-306"
     },
     {
+      "name": "Google AI Overview MCP",
+      "desc": "Máy chủ MCP lưu trữ trên Apify, trả về đoạn AI Overview mà Google hiển thị cho một truy vấn cùng các nguồn được trích dẫn dưới dạng JSON, giúp theo dõi trang và thương hiệu nào được AI của Google nhắc tới. Công cụ không chính thức, cần tài khoản Apify (có gói miễn phí), tính phí theo truy vấn.",
+      "descEn": "Hosted MCP server on Apify that returns the AI Overview Google shows for a query, with its cited sources, as JSON, for tracking which pages and brands Google's AI answers cite. Unofficial; needs an Apify account (free plan available) and is billed per query.",
+      "url": "https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/google-ai-overview",
+      "owner": "johnisanerd",
+      "repo": "alphaosint-mcp-servers",
+      "categories": [
+        "developer-seo-geo-engineer",
+        "marketing-seo-specialist",
+        "marketing-geo-generative-engine-optimization"
+      ],
+      "types": [
+        "mcp-server",
+        "api",
+        "ai-tool"
+      ],
+      "tags": [
+        "seo",
+        "geo",
+        "ai-overviews",
+        "ai-visibility",
+        "mcp"
+      ],
+      "meta": {
+        "pricing": "freemium",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "ide",
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "cursor",
+          "mcp"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-307"
+    },
+    {
       "name": "Magic Hour",
       "desc": "Nền tảng web tạo và chỉnh sửa video, hình ảnh và âm thanh bằng AI cho nhà sáng tạo và đội ngũ (image-to-video, text-to-video, video-to-video, lip sync, AI image editor, AI voice generator), kèm gói miễn phí có tín dụng hằng ngày và API/SDK chính thức cho lập trình viên.",
       "descEn": "Browser-based AI video, image, and audio creation and editing platform for creators and teams (image-to-video, text-to-video, video-to-video, lip sync, AI image editor, and AI voice generator), offering a free tier with daily credits plus an official API and SDKs for developers.",
@@ -19043,7 +19097,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-307"
+      "id": "res-308"
     }
   ]
 };
