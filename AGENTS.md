@@ -9,10 +9,10 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 Current state (December 2026):
 
 - 23 fields, 487 specialties (the taxonomy is intentionally larger than current coverage).
-- 306 resources.
+- 307 resources.
 - 25 resource types.
 - 13 filters.
-- 235 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
+- 230 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
 - Data lives in `assets/data.js`; the UI is `index.html` + `assets/styles.css` + `assets/app.js`.
 
 ## What the owner asked for (keep these decisions)
@@ -136,9 +136,10 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-16 — Kleap.** Merged PR #13 (Kleap, plain-language website/app builder with hosting, CLI and MCP server) into Full-Stack Developer, Web Deployment and Web Design. Security review: data-only, HTTPS GitHub URL verified (MIT, kleaphq/cli), no HTML/script/odd unicode, validator passes. Catalog now 304 resources / 487 specialties; 235 empty. Contributor Eliottdupuy added to the README thank-you list.
 - **2026-12-16 — Robot Speed.** Merged PR #14 (hosted read-only SEO audit MCP server) into SEO/GEO and Keyword Research specialties. Conflict with PR #13 resolved on the contributor branch by merging main and renumbering the id to res-304; security review: data-only, HTTPS GitHub URL verified (MIT, robot-speed/mcp), no HTML/script/odd unicode. Catalog now 305 resources / 487 specialties; 235 empty; validator passes.
 - **2026-12-16 — MaxGrowth AI Crawler Checker.** Merged PR #16 (free robots.txt/llms.txt audit tool for 22 AI crawlers plus MIT Python CLI) into SEO/GEO specialties. Security review: data-only, HTTPS website URL live and matches description, CLI repo verified MIT, no HTML/script/odd unicode, validator passes. Catalog now 306 resources / 487 specialties; 235 empty. Contributor Pocketaigc added to the README thank-you list. The AutoCat contributor account (ij8055563-wq) is currently unavailable and dropped out of the GitHub contributors API; `scripts/update_contributors.py` now keeps a `REMEMBERED` list so the name and avatar stay in the README, and link-health issue #15 tracks the AutoCat entry.
+- **2026-12-16 — SpokesX.** Merged PR #17 (web AI spokesperson and marketing video workspace with reusable AIGC actors, brand spaces, compliance review and paid plans from $49/mo; free planning tools at spokesx.com/tools) into video talking-head, UGC, character consistency, explainer, asset management and social content planning. Security review: data-only, HTTPS website URL live (200, title/meta match, domain registered 2026-06-18), no HTML/script/odd unicode, validator passes. Catalog now 307 resources / 487 specialties; 230 empty. Contributor LanternW added to the README thank-you list.
 - **2026-12-16 — link health + archived fallback.** Resource dialog now includes a "View archived copy" link to the Wayback Machine and shows a notice when GitHub repo stats fail to load (repo may be deleted or renamed). Added `scripts/check_links.py` (GitHub API checks for repo/archived/rename plus conservative HEAD/GET probes; markdown report; never fails the build) and the weekly `.github/workflows/link-health.yml` workflow (report artifact + opens/comments a tracking issue when dead, renamed or archived links are found). First local run: 305 links — AutoCat repo 404, 13 renamed repos, 4 archived repos, 1 site blocked by bot protection (Midjourney).
 - **Branch protection.** Enabled on `main`: pull request + 1 approval + Code Owners review + **Validate catalog** status check; force pushes and deletions blocked.
-- **Open data work.** 235/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
+- **Open data work.** 230/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 
 ## Roadmap
 
