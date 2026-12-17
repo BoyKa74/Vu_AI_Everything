@@ -25,6 +25,17 @@ START = "<!-- CONTRIBUTORS:START -->"
 END = "<!-- CONTRIBUTORS:END -->"
 PER_ROW = 7
 
+# Contributors whose GitHub account is temporarily unavailable (suspended or
+# deleted) while their merged work is still in the catalog history. They stay
+# in the README; live API entries take precedence when the account returns.
+REMEMBERED = [
+    {
+        "login": "ij8055563-wq",
+        "html_url": "https://github.com/ij8055563-wq",
+        "avatar_url": "https://avatars.githubusercontent.com/u/363346191?v=4",
+    },
+]
+
 
 def api_request(url):
     headers = {
@@ -102,6 +113,13 @@ def main():
                 known.add(author["login"])
     except Exception as exc:
         print(f"WARN: cannot fetch merged PR authors: {exc}")
+
+    known_lower = {str(login).lower() for login in known if login}
+    for person in REMEMBERED:
+        login = person.get("login")
+        if login and login.lower() not in known_lower:
+            contributors.append(person)
+            known_lower.add(login.lower())
 
     block = build_block(contributors)
     readme = README.read_text(encoding="utf-8")
