@@ -64,6 +64,18 @@
         <span class="wordmark">AI Everything</span>
       </a>
 
+      <div class="head-search" id="head-search">
+        <div class="head-search-field">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6" stroke="currentColor" stroke-width="1.7"/><path d="m15.2 15.2 4.3 4.3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <label class="sr-only" for="head-search-input" data-i18n="searchLabel">Tìm skill, tool, MCP</label>
+          <input id="head-search-input" type="search" placeholder="Tìm skill, tool, MCP…" autocomplete="off" spellcheck="false" data-i18n-placeholder="searchPlaceholder" role="combobox" aria-autocomplete="list" aria-controls="head-search-results" aria-expanded="false">
+          <button id="head-search-clear" class="search-clear" type="button" aria-label="Xoá tìm kiếm" data-i18n-aria="clearSearch" hidden>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m4 4 8 8M12 4l-8 8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+        <div id="head-search-results" class="head-search-results" role="listbox" aria-label="Gợi ý tìm kiếm" data-i18n-aria="searchResultsLabel" hidden></div>
+      </div>
+
       <div class="head-actions">
         <button id="lang-toggle" class="icon-btn lang-btn" type="button" aria-label="Switch language" title="Switch language">VI</button>
         <button id="theme-toggle" class="icon-btn theme-toggle" type="button" aria-label="Toggle light and dark theme" title="Toggle light and dark theme">
