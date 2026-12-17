@@ -18987,6 +18987,60 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-306"
+    },
+    {
+      "name": "Google AI Overview MCP",
+      "desc": "Máy chủ MCP lưu trữ trên Apify, trả về đoạn AI Overview mà Google hiển thị cho một truy vấn cùng các nguồn được trích dẫn dưới dạng JSON, giúp theo dõi trang và thương hiệu nào được AI của Google nhắc tới. Công cụ không chính thức, cần tài khoản Apify (có gói miễn phí), tính phí theo truy vấn.",
+      "descEn": "Hosted MCP server on Apify that returns the AI Overview Google shows for a query, with its cited sources, as JSON, for tracking which pages and brands Google's AI answers cite. Unofficial; needs an Apify account (free plan available) and is billed per query.",
+      "url": "https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/google-ai-overview",
+      "owner": "johnisanerd",
+      "repo": "alphaosint-mcp-servers",
+      "categories": [
+        "developer-seo-geo-engineer",
+        "marketing-seo-specialist",
+        "marketing-geo-generative-engine-optimization"
+      ],
+      "types": [
+        "mcp-server",
+        "api",
+        "ai-tool"
+      ],
+      "tags": [
+        "seo",
+        "geo",
+        "ai-overviews",
+        "ai-visibility",
+        "mcp"
+      ],
+      "meta": {
+        "pricing": "freemium",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "ide",
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "cursor",
+          "mcp"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-307"
     }
   ]
 };
