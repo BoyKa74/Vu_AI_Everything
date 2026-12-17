@@ -18931,6 +18931,62 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-305"
+    },
+    {
+      "name": "SpokesX",
+      "desc": "Không gian làm việc web tạo video người phát ngôn AI tái sử dụng (AIGC actors) và video/ảnh theo prompt (Seedance, Veo, Nano Banana 2), quản lý không gian thương hiệu riêng biệt, báo giá tín dụng trước khi tạo, rà soát tuân thủ trước khi đăng và tải MP4 sạch (gói trả phí từ 49 USD/tháng, đi kèm 6 công cụ lập kế hoạch miễn phí không cần đăng nhập tại spokesx.com/tools).",
+      "descEn": "Web-based AI spokesperson and marketing video workspace with isolated brand spaces, reusable AIGC actors, scripted talking-head and prompt-based generation (Seedance, Veo, Nano Banana 2), upfront credit quotes, pre-publish compliance review, and clean local MP4 downloads (paid plans from $49/mo; includes 6 free no-login browser planning & QA tools at spokesx.com/tools).",
+      "url": "https://www.spokesx.com/",
+      "owner": "spokesx",
+      "repo": "spokesx",
+      "categories": [
+        "video-ai-avatar-talking-head",
+        "video-ugc-video-creation",
+        "video-character-consistency",
+        "video-explainer-video-creation",
+        "video-video-asset-management",
+        "social-social-media-content-planning"
+      ],
+      "types": [
+        "ai-tool",
+        "ai-platform"
+      ],
+      "tags": [
+        "ai-spokesperson",
+        "talking-head",
+        "ugc-video",
+        "short-form-video",
+        "brand-marketing",
+        "video-generation"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "SX"
+      },
+      "meta": {
+        "pricing": "paid",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-306"
     }
   ]
 };
