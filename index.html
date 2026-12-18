@@ -77,6 +77,10 @@
       </div>
 
       <div class="head-actions">
+        <button id="trending-btn" class="trending-nav" type="button" aria-pressed="false" title="Đang hot" data-i18n-title="trendingNav">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3c1.8 2.6 2.2 4.5 1.2 6.2-.7 1.2-2.2 1.4-2.2 3.1 0 1.2.9 2 1.8 2.6 2.1-1.1 3.4-3.3 3.4-5.9 2.5 2 4 4.6 4 7.4A8.2 8.2 0 0 1 12 21a8.2 8.2 0 0 1-8.2-6.6c0-3.2 2.1-5.9 5-8.1-.1 2.1.6 3.6 1.6 4.6C10.1 8.8 10.7 5.7 12 3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          <span data-i18n="trendingNav">Đang hot</span>
+        </button>
         <button id="lang-toggle" class="icon-btn lang-btn" type="button" aria-label="Switch language" title="Switch language">VI</button>
         <button id="theme-toggle" class="icon-btn theme-toggle" type="button" aria-label="Toggle light and dark theme" title="Toggle light and dark theme">
           <svg class="icon sun" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -143,6 +147,30 @@
   </section>
 
   <main id="main" class="wrap layout">
+    <section id="trending-view" class="trending-view" aria-labelledby="trending-title" hidden>
+      <div class="trending-head">
+        <div>
+          <p class="eyebrow"><span class="asterisk">*</span> <span data-i18n="trendingEyebrow">GitHub Trending</span></p>
+          <h2 id="trending-title" class="trending-title" data-i18n="trendingTitle">Đang hot trên GitHub</h2>
+          <p class="trending-sub" data-i18n="trendingSub">Top 30 repo AI đang hot theo ngày, tuần, tháng và năm — tự cập nhật mỗi 5 phút.</p>
+        </div>
+        <button id="trending-back" class="btn btn-ghost trending-back" type="button"><span aria-hidden="true">←</span> <span data-i18n="trendingBack">Quay lại danh mục</span></button>
+      </div>
+      <div class="trending-tabs" id="trending-tabs" role="tablist" aria-label="Khoảng thời gian">
+        <button class="trending-tab" type="button" role="tab" data-period="day" aria-selected="true" data-i18n="rangeDay">Hôm nay</button>
+        <button class="trending-tab" type="button" role="tab" data-period="week" aria-selected="false" data-i18n="rangeWeek">Tuần</button>
+        <button class="trending-tab" type="button" role="tab" data-period="month" aria-selected="false" data-i18n="rangeMonth">Tháng</button>
+        <button class="trending-tab" type="button" role="tab" data-period="year" aria-selected="false" data-i18n="rangeYear">Năm</button>
+        <span id="trending-updated" class="trending-updated"></span>
+        <button id="trending-refresh" class="trend-refresh trending-refresh" type="button">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13.2 8a5.2 5.2 0 1 1-1.5-3.7M13.2 2.5v2.8H10.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-i18n="trendRefresh">Làm mới</span>
+        </button>
+      </div>
+      <div id="trending-list" class="trending-list" role="list"></div>
+      <p id="trending-empty" class="trending-empty" hidden></p>
+    </section>
+
     <aside class="rail" aria-label="Bộ lọc chuyên môn" data-i18n-group="railAria">
       <div class="rail-head">
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 7 4 12l5 5M15 7l5 5-5 5M17.5 4l-3 16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>

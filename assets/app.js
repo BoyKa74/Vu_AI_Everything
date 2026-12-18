@@ -58,6 +58,17 @@
       trendError: "Không tải được GitHub trending (có thể bị giới hạn API) · {time}",
       trendRefresh: "Làm mới",
       trendHint: "Tự cập nhật từ GitHub mỗi 5 phút (tuần · tháng · năm) · bấm Làm mới để tải ngay",
+      trendingNav: "Đang hot",
+      trendingEyebrow: "GitHub Trending",
+      trendingTitle: "Đang hot trên GitHub",
+      trendingSub: "Top 30 repo AI đang hot theo ngày, tuần, tháng và năm — tự cập nhật mỗi 5 phút.",
+      trendingBack: "Quay lại danh mục",
+      rangeDay: "Hôm nay",
+      rangeWeek: "Tuần",
+      rangeMonth: "Tháng",
+      rangeYear: "Năm",
+      trendingUpdated: "Cập nhật {time}",
+      trendingEmpty: "Chưa có dữ liệu trending cho khoảng thời gian này.",
       clearSearch: "Xoá tìm kiếm",
       filters: "Bộ lọc",
       activeFilters: "Đang lọc",
@@ -158,6 +169,17 @@
       trendError: "Couldn't load GitHub trending (API may be rate-limited) · {time}",
       trendRefresh: "Refresh",
       trendHint: "Auto-updates from GitHub every 5 minutes (week · month · year) · press Refresh to load now",
+      trendingNav: "Trending",
+      trendingEyebrow: "GitHub Trending",
+      trendingTitle: "Hot on GitHub",
+      trendingSub: "Top 30 hot AI repos by day, week, month and year — auto-updated every 5 minutes.",
+      trendingBack: "Back to catalog",
+      rangeDay: "Today",
+      rangeWeek: "Week",
+      rangeMonth: "Month",
+      rangeYear: "Year",
+      trendingUpdated: "Updated {time}",
+      trendingEmpty: "No trending data for this period yet.",
       clearSearch: "Clear search",
       filters: "Filters",
       activeFilters: "Active filters",
@@ -428,6 +450,16 @@
   var trendBar = document.getElementById("trend-bar");
   var trendStatus = document.getElementById("trend-status");
   var trendRefresh = document.getElementById("trend-refresh");
+  var trendingNav = document.getElementById("trending-btn");
+  var mainEl = document.getElementById("main");
+  var trendingView = document.getElementById("trending-view");
+  var trendingTabsWrap = document.getElementById("trending-tabs");
+  var trendingTabs = document.querySelectorAll(".trending-tab");
+  var trendingUpdated = document.getElementById("trending-updated");
+  var trendingRefresh = document.getElementById("trending-refresh");
+  var trendingList = document.getElementById("trending-list");
+  var trendingEmpty = document.getElementById("trending-empty");
+  var trendingBack = document.getElementById("trending-back");
   var domainList = document.getElementById("domain-list");
   var categoryList = document.getElementById("category-list");
   var catalogTitle = document.getElementById("catalog-title");
@@ -1357,6 +1389,7 @@
     if (lastStats) applyRepoStats(lastStats.stars, lastStats.forks);
     if (!headSearchResults.hidden) renderHeadSearch();
     renderTrendStatus();
+    renderTrending();
   }
 
   grid.addEventListener("click", function (event) {
@@ -1542,6 +1575,7 @@
   }
 
   function applyHeadSearch() {
+    if (trendingOpen) setTrendingOpen(false);
     setSearchValue(headSearchEl.value);
     render();
     ensureSearchVisible();
@@ -1552,6 +1586,7 @@
   function openHeadSuggestion(id) {
     var item = ITEM_BY_ID[id];
     if (!item) return;
+    if (trendingOpen) setTrendingOpen(false);
     var domainId = CAT_DOMAIN[item.categories[0]];
     if (domainId) {
       state.domain = domainId;
@@ -1727,6 +1762,10 @@
         closeHeadSearch();
         return;
       }
+      if (trendingOpen) {
+        setTrendingOpen(false);
+        return;
+      }
       if (document.activeElement === searchEl) {
         if (searchEl.value) {
           searchEl.value = "";
@@ -1746,11 +1785,21 @@
     }
   });
 
-  var TREND_CACHE_KEY = "aie-trending-v1";
+  var TREND_LISTS_KEY = "aie-trending-lists-v1";
+  var TREND_ITEMS_KEY = "aie-trending-items-v1";
   var TREND_REFRESH_MS = 5 * 60 * 1000;
-  var trendState = { status: "loading", added: 0, time: "" };
-  var trendingBusy = false;
+  var TREND_MAX_SAVED = 500;
+  var TREND_TOP_LIMIT = 30;
+  var TREND_ADD_PER_PERIOD = 10;
+  var TREND_PERIODS = ["day", "week", "month", "year"];
   var TREND_AI_RE = /\b(ai|a\.i\.|artificial[\s-]intelligence|llm|llms|gpt|chatgpt|openai|anthropic|claude|gemini|copilot|agent|agents|agentic|mcp|rag|embedding|embeddings|diffusion|flux|neural|machine[\s-]learning|deep[\s-]learning|transformer|transformers|inference|fine[\s-]?tun\w*|prompt|prompts|hugging[\s-]?face|llama|qwen|deepseek|mistral|multimodal|computer[\s-]vision|nlp|genai|generative|speech|tts|transcri\w*|whisper|vllm|ollama|autonomous|langchain|langgraph|semantic[\s-]search|text-to-\w+|image-to-\w+|video-to-\w+|vision|voice)\b/i;
+  var trendingLists = { day: [], week: [], month: [], year: [] };
+  var trendingUpdatedAt = 0;
+  var trendingPeriod = "day";
+  var trendingOpen = false;
+  var trendingBusy = false;
+  var trendState = { status: "loading", added: 0, time: "" };
+  var TREND_HOT_INDEX = {};
 
   function trendTime(date) {
     try {
@@ -1770,7 +1819,7 @@
     else trendStatus.textContent = fmt("trendNoNew", { time: trendState.time || trendTime() });
   }
 
-  function trendText(repo) {
+  function trendRepoText(repo) {
     return ((repo.name || "") + " " + (repo.description || "") + " " + ((repo.topics || []).join(" "))).toLowerCase();
   }
 
@@ -1837,18 +1886,23 @@
     return id;
   }
 
+  function repoKeyFromUrl(url) {
+    try {
+      var parsed = new URL(url);
+      if (parsed.hostname.replace(/^www\./, "") !== "github.com") return "";
+      var parts = parsed.pathname.split("/").filter(Boolean);
+      if (parts.length < 2) return "";
+      return (parts[0] + "/" + parts[1].replace(/\.git$/i, "")).toLowerCase();
+    } catch (error) {
+      return "";
+    }
+  }
+
   function catalogRepoKeys() {
     var keys = {};
     ITEMS.forEach(function (item) {
-      try {
-        var parsed = new URL(item.url);
-        if (parsed.hostname.replace(/^www\./, "") === "github.com") {
-          var parts = parsed.pathname.split("/").filter(Boolean);
-          if (parts.length >= 2) {
-            keys[(parts[0] + "/" + parts[1].replace(/\.git$/i, "")).toLowerCase()] = true;
-          }
-        }
-      } catch (error) {}
+      var key = repoKeyFromUrl(item.url);
+      if (key) keys[key] = true;
       if (item.owner && item.repo) keys[(item.owner + "/" + item.repo).toLowerCase()] = true;
     });
     return keys;
@@ -1883,7 +1937,7 @@
   function buildTrendItem(repo, period) {
     var owner = repo.owner && repo.owner.login;
     if (!owner || !repo.name || !repo.html_url) return null;
-    var text = trendText(repo);
+    var text = trendRepoText(repo);
     if (!TREND_AI_RE.test(text)) return null;
     var fullName = repo.full_name || (owner + "/" + repo.name);
     var license = repo.license && repo.license.spdx_id && repo.license.spdx_id !== "NOASSERTION" ? "open-source" : "proprietary";
@@ -1924,21 +1978,147 @@
     };
   }
 
-  function applyTrendingRepos(entries) {
-    var keys = catalogRepoKeys();
-    var added = 0;
-    (entries || []).forEach(function (entry) {
-      if (!entry || !entry.repo) return;
-      var repo = entry.repo;
-      var fullName = String(repo.full_name || "").toLowerCase();
-      if (!fullName || keys[fullName]) return;
-      keys[fullName] = true;
-      var item = buildTrendItem(repo, entry.period);
-      if (!item) return;
-      registerCatalogItem(item);
-      added += 1;
+  function slimTrendRepo(repo) {
+    var owner = repo.owner && repo.owner.login;
+    return {
+      full_name: repo.full_name || (owner && repo.name ? owner + "/" + repo.name : repo.name),
+      name: repo.name,
+      owner: { login: owner },
+      html_url: repo.html_url,
+      description: repo.description || "",
+      topics: repo.topics || [],
+      stargazers_count: repo.stargazers_count || 0,
+      language: repo.language || "",
+      license: repo.license && repo.license.spdx_id ? { spdx_id: repo.license.spdx_id } : null
+    };
+  }
+
+  function fetchTrendingPeriod(config) {
+    var since = new Date(Date.now() - config.days * 86400000).toISOString().slice(0, 10);
+    var query = "created:>=" + since + " fork:false archived:false";
+    var url = "https://api.github.com/search/repositories?q=" + encodeURIComponent(query) +
+      "&sort=stars&order=desc&per_page=100";
+    return fetch(url, { headers: { Accept: "application/vnd.github+json" } })
+      .then(function (response) {
+        if (!response.ok) throw new Error("GitHub API HTTP " + response.status);
+        return response.json();
+      })
+      .then(function (data) {
+        var entries = [];
+        var items = data.items || [];
+        for (var i = 0; i < items.length && entries.length < TREND_TOP_LIMIT; i += 1) {
+          var repo = items[i];
+          if (!TREND_AI_RE.test(trendRepoText(repo))) continue;
+          entries.push(slimTrendRepo(repo));
+        }
+        return entries;
+      });
+  }
+
+  function fetchTrendingLists() {
+    var configs = [
+      { period: "day", days: 1 },
+      { period: "week", days: 7 },
+      { period: "month", days: 30 },
+      { period: "year", days: 365 }
+    ];
+    var failed = 0;
+    return Promise.all(configs.map(function (config) {
+      return fetchTrendingPeriod(config)
+        .then(function (list) { return { period: config.period, list: list }; })
+        .catch(function () { failed += 1; return { period: config.period, list: null }; });
+    })).then(function (results) {
+      var lists = {};
+      results.forEach(function (entry) { lists[entry.period] = entry.list; });
+      return { lists: lists, failed: failed, total: configs.length };
     });
-    if (added > 0) {
+  }
+
+  function readTrendingLists() {
+    try {
+      var cached = JSON.parse(localStorage.getItem(TREND_LISTS_KEY) || "null");
+      if (cached && cached.t && cached.lists && typeof cached.lists === "object") return cached;
+    } catch (error) {}
+    return null;
+  }
+
+  function writeTrendingLists(lists) {
+    try {
+      localStorage.setItem(TREND_LISTS_KEY, JSON.stringify({ t: Date.now(), lists: lists }));
+    } catch (error) {}
+  }
+
+  function cleanTrendItem(item) {
+    var copy = {};
+    Object.keys(item).forEach(function (key) {
+      if (key !== "_index" && key !== "_search") copy[key] = item[key];
+    });
+    return copy;
+  }
+
+  function readSavedTrendingItems() {
+    try {
+      var list = JSON.parse(localStorage.getItem(TREND_ITEMS_KEY) || "[]");
+      return Array.isArray(list) ? list : [];
+    } catch (error) {
+      return [];
+    }
+  }
+
+  function writeSavedTrendingItems(records) {
+    try {
+      localStorage.setItem(TREND_ITEMS_KEY, JSON.stringify(records));
+    } catch (error) {}
+  }
+
+  function persistTrendItems(items) {
+    if (!items.length) return;
+    var records = readSavedTrendingItems();
+    var now = Date.now();
+    items.forEach(function (item) {
+      records.push({ savedAt: now, item: cleanTrendItem(item) });
+    });
+    if (records.length > TREND_MAX_SAVED) records = records.slice(records.length - TREND_MAX_SAVED);
+    writeSavedTrendingItems(records);
+  }
+
+  function restoreTrendingItems() {
+    var records = readSavedTrendingItems();
+    if (!records.length) return;
+    var keys = catalogRepoKeys();
+    records.forEach(function (record) {
+      var item = record && record.item;
+      if (!item || !item.id || ITEM_BY_ID[item.id]) return;
+      if (!item.name || !item.url || !item.meta || !item.categories || !item.types) return;
+      var key = repoKeyFromUrl(item.url);
+      if (key && keys[key]) return;
+      if (key) keys[key] = true;
+      try {
+        registerCatalogItem(item);
+      } catch (error) {}
+    });
+  }
+
+  function applyTrendingLists(lists) {
+    var keys = catalogRepoKeys();
+    var addedItems = [];
+    TREND_PERIODS.forEach(function (period) {
+      var list = lists[period] || [];
+      var count = 0;
+      for (var i = 0; i < list.length && count < TREND_ADD_PER_PERIOD; i += 1) {
+        var repo = list[i];
+        var fullName = String(repo.full_name || "").toLowerCase();
+        if (!fullName || keys[fullName]) continue;
+        keys[fullName] = true;
+        var item = buildTrendItem(repo, period);
+        if (!item) continue;
+        registerCatalogItem(item);
+        addedItems.push(item);
+        count += 1;
+      }
+    });
+    if (addedItems.length) {
+      persistTrendItems(addedItems);
       var stat = document.getElementById("stat-resources");
       if (stat) stat.textContent = ITEMS.length;
       renderDomains();
@@ -1947,101 +2127,139 @@
       render();
       if (!headSearchResults.hidden) renderHeadSearch();
     }
-    return added;
+    return addedItems.length;
   }
 
-  function slimTrendEntry(entry) {
-    var repo = entry.repo || {};
-    return {
-      period: entry.period,
-      repo: {
-        full_name: repo.full_name,
-        name: repo.name,
-        owner: { login: repo.owner && repo.owner.login },
-        html_url: repo.html_url,
-        description: repo.description || "",
-        topics: repo.topics || [],
-        stargazers_count: repo.stargazers_count || 0,
-        license: repo.license && repo.license.spdx_id ? { spdx_id: repo.license.spdx_id } : null
-      }
-    };
-  }
-
-  function fetchTrendingPeriod(config) {
-    var since = new Date(Date.now() - config.days * 86400000).toISOString().slice(0, 10);
-    var query = "created:>=" + since + " stars:>=" + config.stars + " fork:false archived:false";
-    var url = "https://api.github.com/search/repositories?q=" + encodeURIComponent(query) +
-      "&sort=stars&order=desc&per_page=30";
-    return fetch(url, { headers: { Accept: "application/vnd.github+json" } })
-      .then(function (response) {
-        if (!response.ok) throw new Error("GitHub API HTTP " + response.status);
-        return response.json();
-      })
-      .then(function (data) {
-        var entries = [];
-        (data.items || []).forEach(function (repo) {
-          var text = ((repo.name || "") + " " + (repo.description || "") + " " + ((repo.topics || []).join(" "))).toLowerCase();
-          if (!TREND_AI_RE.test(text)) return;
-          entries.push(slimTrendEntry({ period: config.period, repo: repo }));
-        });
-        return entries.slice(0, 10);
-      });
-  }
-
-  function readTrendCache() {
-    try {
-      var cached = JSON.parse(sessionStorage.getItem(TREND_CACHE_KEY) || "null");
-      if (cached && cached.t && Array.isArray(cached.entries)) return cached;
-    } catch (error) {}
+  function findCatalogItemByRepoKey(fullName) {
+    var key = String(fullName || "").toLowerCase();
+    for (var i = 0; i < ITEMS.length; i += 1) {
+      var item = ITEMS[i];
+      if (repoKeyFromUrl(item.url) === key) return item;
+      if (item.owner && item.repo && (item.owner + "/" + item.repo).toLowerCase() === key) return item;
+    }
     return null;
   }
 
-  function writeTrendCache(entries) {
-    try {
-      sessionStorage.setItem(TREND_CACHE_KEY, JSON.stringify({ t: Date.now(), entries: entries }));
-    } catch (error) {}
+  function findHotRepo(fullName) {
+    var key = String(fullName || "").toLowerCase();
+    for (var p = 0; p < TREND_PERIODS.length; p += 1) {
+      var list = trendingLists[TREND_PERIODS[p]] || [];
+      for (var i = 0; i < list.length; i += 1) {
+        if (String(list[i].full_name || "").toLowerCase() === key) return list[i];
+      }
+    }
+    return null;
+  }
+
+  function openHotRepo(fullName, trigger) {
+    var key = String(fullName || "").toLowerCase();
+    var item = findCatalogItemByRepoKey(fullName) || TREND_HOT_INDEX[key];
+    if (!item) {
+      var repo = findHotRepo(fullName);
+      if (!repo) return;
+      item = buildTrendItem(repo, trendingPeriod);
+      if (!item) return;
+      TREND_HOT_INDEX[key] = item;
+      if (!ITEM_BY_ID[item.id]) ITEM_BY_ID[item.id] = item;
+    }
+    openResource(item.id, trigger);
+  }
+
+  function renderTrending() {
+    if (!trendingList) return;
+    for (var tIndex = 0; tIndex < trendingTabs.length; tIndex += 1) {
+      var tab = trendingTabs[tIndex];
+      tab.setAttribute("aria-selected", tab.getAttribute("data-period") === trendingPeriod ? "true" : "false");
+    }
+    if (trendingUpdated) {
+      trendingUpdated.textContent = trendingUpdatedAt ? fmt("trendingUpdated", { time: trendTime(trendingUpdatedAt) }) : "";
+    }
+    var list = trendingLists[trendingPeriod] || [];
+    if (!list.length) {
+      trendingList.innerHTML = "";
+      if (trendingEmpty) {
+        trendingEmpty.hidden = false;
+        trendingEmpty.textContent = t("trendingEmpty");
+      }
+      return;
+    }
+    if (trendingEmpty) trendingEmpty.hidden = true;
+    trendingList.innerHTML = list.map(function (repo, index) {
+      var num = index + 1;
+      var rank = (num < 10 ? "0" : "") + num;
+      var owner = repo.owner && repo.owner.login ? repo.owner.login : "";
+      var meta = [owner, repo.language || ""].filter(Boolean).join(" · ");
+      var desc = String(repo.description || "").trim();
+      return (
+        '<button class="hot-item" type="button" role="listitem" data-hot-repo="' + esc(repo.full_name) + '">' +
+        '<span class="hot-rank">' + rank + "</span>" +
+        '<span class="hot-main"><span class="hot-name">' + esc(repo.name || repo.full_name) + "</span>" +
+        (meta ? '<span class="hot-meta">' + esc(meta) + "</span>" : "") +
+        (desc ? '<span class="hot-desc">' + esc(desc) + "</span>" : "") +
+        "</span>" +
+        '<span class="hot-stars">★ ' + esc(fmtNumber(repo.stargazers_count || 0)) + "</span>" +
+        '<span class="hot-go" aria-hidden="true">↗</span>' +
+        "</button>"
+      );
+    }).join("");
+  }
+
+  function setTrendingOpen(open) {
+    trendingOpen = !!open;
+    if (trendingNav) {
+      trendingNav.setAttribute("aria-pressed", trendingOpen ? "true" : "false");
+      trendingNav.classList.toggle("is-active", trendingOpen);
+    }
+    if (mainEl) mainEl.classList.toggle("is-trending", trendingOpen);
+    if (trendingView) trendingView.hidden = !trendingOpen;
+    if (trendingOpen) {
+      renderTrending();
+      if (trendingView && trendingView.scrollIntoView) {
+        trendingView.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+  }
+
+  function setTrendingBusy(busy) {
+    trendingBusy = busy;
+    if (trendRefresh) trendRefresh.disabled = busy;
+    if (trendingRefresh) trendingRefresh.disabled = busy;
   }
 
   function loadTrending(force) {
     if (!trendBar || trendingBusy) return;
-    var cached = readTrendCache();
+    var cached = readTrendingLists();
     if (!force && cached && Date.now() - cached.t < TREND_REFRESH_MS) {
-      var cachedAdded = applyTrendingRepos(cached.entries);
-      trendState = { status: "ready", added: cachedAdded, time: trendTime(cached.t) };
+      trendingLists = cached.lists;
+      trendingUpdatedAt = cached.t;
+      renderTrending();
+      trendState = { status: "ready", added: 0, time: trendTime(cached.t) };
       renderTrendStatus();
       return;
     }
-    trendingBusy = true;
+    setTrendingBusy(true);
     trendState = { status: "loading", added: 0, time: "" };
     renderTrendStatus();
-    if (trendRefresh) trendRefresh.disabled = true;
-    var searches = [
-      { period: "week", days: 7, stars: 100 },
-      { period: "month", days: 30, stars: 300 },
-      { period: "year", days: 365, stars: 1000 }
-    ];
-    var failed = 0;
-    Promise.all(searches.map(function (config) {
-      return fetchTrendingPeriod(config).catch(function () {
-        failed += 1;
-        return [];
-      });
-    })).then(function (groups) {
-      var entries = [];
-      groups.forEach(function (list) { entries = entries.concat(list); });
-      if (failed === searches.length) {
+    fetchTrendingLists().then(function (result) {
+      if (result.failed === result.total) {
         trendState = { status: "error", added: 0, time: trendTime() };
       } else {
-        writeTrendCache(entries);
-        var added = applyTrendingRepos(entries);
-        trendState = { status: "ready", added: added, time: trendTime() };
+        var lists = { day: [], week: [], month: [], year: [] };
+        TREND_PERIODS.forEach(function (period) {
+          if (Array.isArray(result.lists[period])) lists[period] = result.lists[period];
+          else if (trendingLists[period]) lists[period] = trendingLists[period];
+        });
+        trendingLists = lists;
+        trendingUpdatedAt = Date.now();
+        writeTrendingLists(trendingLists);
+        var added = applyTrendingLists(trendingLists);
+        renderTrending();
+        trendState = { status: "ready", added: added, time: trendTime(trendingUpdatedAt) };
       }
-      trendingBusy = false;
-      if (trendRefresh) trendRefresh.disabled = false;
+      setTrendingBusy(false);
       renderTrendStatus();
     }).catch(function () {
-      trendingBusy = false;
-      if (trendRefresh) trendRefresh.disabled = false;
+      setTrendingBusy(false);
       trendState = { status: "error", added: 0, time: trendTime() };
       renderTrendStatus();
     });
@@ -2049,8 +2267,29 @@
 
   function initTrending() {
     if (!trendBar) return;
-    if (trendRefresh) {
-      trendRefresh.addEventListener("click", function () { loadTrending(true); });
+    var cached = readTrendingLists();
+    if (cached) {
+      trendingLists = cached.lists;
+      trendingUpdatedAt = cached.t;
+    }
+    renderTrending();
+    if (trendRefresh) trendRefresh.addEventListener("click", function () { loadTrending(true); });
+    if (trendingRefresh) trendingRefresh.addEventListener("click", function () { loadTrending(true); });
+    if (trendingNav) trendingNav.addEventListener("click", function () { setTrendingOpen(!trendingOpen); });
+    if (trendingBack) trendingBack.addEventListener("click", function () { setTrendingOpen(false); scrollToCatalog(); });
+    if (trendingTabsWrap) {
+      trendingTabsWrap.addEventListener("click", function (event) {
+        var tab = event.target.closest("[data-period]");
+        if (!tab) return;
+        trendingPeriod = tab.getAttribute("data-period");
+        renderTrending();
+      });
+    }
+    if (trendingList) {
+      trendingList.addEventListener("click", function (event) {
+        var button = event.target.closest("[data-hot-repo]");
+        if (button) openHotRepo(button.getAttribute("data-hot-repo"), button);
+      });
     }
     loadTrending(false);
     window.setInterval(function () {
@@ -2063,6 +2302,7 @@
 
   applyTheme(theme);
   applyI18n();
+  restoreTrendingItems();
 
   document.getElementById("stat-domains").textContent = DOMAINS.length;
   document.getElementById("stat-categories").textContent = Object.keys(CATEGORY_BY_ID).length;
