@@ -1,0 +1,75 @@
+name: Trending sync
+
+on:
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+    inputs:
+      per_period:
+        description: "Max new repos per period (day/week/month/year)"
+        required: false
+        default: "5"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync-trending:
+    name: Sync trending repos into PR
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.TRENDING_PR_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Fetch trending repos
+        id: sync
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PER_PERIOD: ${{ github.event.inputs.per_period || '5' }}
+        run: python3 scripts/sync_trending.py --per-period "$PER_PERIOD" --report sync-report.md
+
+      - name: Validate catalog
+        if: steps.sync.outputs.added_count != '0' && steps.sync.outputs.added_count != ''
+        run: python3 scripts/validate_catalog.py
+
+      - name: Open or update pull request
+        if: steps.sync.outputs.added_count != '0' && steps.sync.outputs.added_count != ''
+        env:
+          GH_TOKEN: ${{ secrets.TRENDING_PR_TOKEN || secrets.GITHUB_TOKEN }}
+          ADDED_COUNT: ${{ steps.sync.outputs.added_count }}
+        run: |
+          set -euo pipefail
+          BRANCH="bot/trending-sync"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add assets/data.js README.md AGENTS.md index.html llms.txt
+          if git diff --cached --quiet; then
+            echo "No staged changes to commit."
+            exit 0
+          fi
+          git commit -m "content: sync trending GitHub repos ($(date -u +%Y-%m-%d))"
+          git push --force origin HEAD:refs/heads/$BRANCH
+          {
+            echo "Automated trending GitHub sync: **${ADDED_COUNT}** new AI repos added to \`assets/data.js\`."
+            echo
+            echo "Opened or updated automatically by \`.github/workflows/trending-sync.yml\`. Review and merge once satisfied with the **Validate catalog** check."
+            echo "If the check did not start automatically (PR created with \`GITHUB_TOKEN\`), close and reopen the PR, or configure a \`TRENDING_PR_TOKEN\` secret."
+            echo
+            cat sync-report.md
+          } > pr-body.md
+          NUM=$(gh pr list --state open --head "$BRANCH" --json number --jq '.[0].number')
+          if [ -n "$NUM" ]; then
+            gh pr edit "$NUM" --body-file pr-body.md
+          else
+            gh pr create --base main --head "$BRANCH" --title "content: trending GitHub sync ($(date -u +%Y-%m-%d))" --body-file pr-body.md
+          fi
