@@ -19098,6 +19098,61 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-308"
+    },
+    {
+      "name": "Bing Copilot AI Answers MCP",
+      "desc": "Máy chủ MCP lưu trữ trên Apify, trả về câu trả lời mà Microsoft Copilot hiển thị trên Bing cho một truy vấn cùng các nguồn được trích dẫn và thương hiệu được nhắc tới dưới dạng JSON, giúp theo dõi trang và thương hiệu nào được Copilot nhắc tới. Công cụ không chính thức, cần tài khoản Apify (có gói miễn phí), tính phí theo truy vấn.",
+      "descEn": "Hosted MCP server on Apify that returns the answer Microsoft Copilot gives in Bing for a query, with its cited sources and brand mentions, as JSON, for tracking which pages and brands Copilot cites. Unofficial; needs an Apify account (free plan available) and is billed per query.",
+      "url": "https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/bing-copilot",
+      "owner": "johnisanerd",
+      "repo": "alphaosint-mcp-servers",
+      "categories": [
+        "developer-seo-geo-engineer",
+        "marketing-seo-specialist",
+        "marketing-geo-generative-engine-optimization"
+      ],
+      "types": [
+        "mcp-server",
+        "api",
+        "ai-tool"
+      ],
+      "tags": [
+        "seo",
+        "geo",
+        "aeo",
+        "copilot",
+        "ai-visibility",
+        "mcp"
+      ],
+      "meta": {
+        "pricing": "freemium",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "ide",
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "cursor",
+          "mcp"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-309"
     }
   ]
 };
