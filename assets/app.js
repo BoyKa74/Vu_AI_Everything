@@ -766,14 +766,14 @@
     for (var i = 0; i < domains.length; i += 1) {
       domains[i].setAttribute(
         "aria-pressed",
-        domains[i].getAttribute("data-domain") === state.domain ? "true" : "false"
+        !trendingOpen && domains[i].getAttribute("data-domain") === state.domain ? "true" : "false"
       );
     }
     var cats = categoryList.querySelectorAll("[data-category]");
     for (var j = 0; j < cats.length; j += 1) {
       cats[j].setAttribute(
         "aria-pressed",
-        cats[j].getAttribute("data-category") === state.category ? "true" : "false"
+        !trendingOpen && cats[j].getAttribute("data-category") === state.category ? "true" : "false"
       );
     }
   }
@@ -1359,6 +1359,7 @@
 
   function switchDomain(domainId) {
     if (!DOMAIN_BY_ID[domainId]) return;
+    if (trendingOpen) setTrendingOpen(false);
     state.domain = domainId;
     state.category = "all";
     state.types = [];
@@ -2212,6 +2213,7 @@
     }
     if (mainEl) mainEl.classList.toggle("is-trending", trendingOpen);
     if (trendingView) trendingView.hidden = !trendingOpen;
+    updatePressed();
     if (trendingOpen) {
       renderTrending();
       if (trendingView && trendingView.scrollIntoView) {
