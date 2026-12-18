@@ -19153,6 +19153,975 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-309"
+    },
+    {
+      "name": "101-percent-of-astra-6.3",
+      "desc": "Repo GitHub đang hot hôm nay (Tác nhân AI) · ngôn ngữ PowerShell · 898 sao.",
+      "descEn": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "owner": "51bodila",
+      "repo": "101-percent-of-astra-6.3",
+      "categories": [
+        "automation-ai-agent-development",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "trending-day"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-310"
+    },
+    {
+      "name": "uncensored-ai-photo-video-generator",
+      "desc": "Repo GitHub đang hot hôm nay (API) · chủ đề: adult api, ai image generator free, chatbot, chatbot development, chatbots · 671 sao.",
+      "descEn": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompanionsdesk.com",
+      "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+      "owner": "stefaniaeth2",
+      "repo": "uncensored-ai-photo-video-generator",
+      "categories": [
+        "automation-chatbot-development",
+        "video-ai-video-generation",
+        "image-text-to-image",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "api",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "adult-api",
+        "ai-image-generator-free",
+        "chatbot",
+        "chatbot-development",
+        "trending-day"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-311"
+    },
+    {
+      "name": "AnyDive",
+      "desc": "Repo GitHub đang hot hôm nay (Tác nhân AI, Framework) · ngôn ngữ JavaScript · 655 sao.",
+      "descEn": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+      "url": "https://github.com/jd-opensource/AnyDive",
+      "owner": "jd-opensource",
+      "repo": "AnyDive",
+      "categories": [
+        "automation-ai-agent-development",
+        "audio-voice-generation",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-agent",
+        "framework",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "trending-day"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-312"
+    },
+    {
+      "name": "divemakeup",
+      "desc": "Repo GitHub đang hot hôm nay (MCP Server, Tác nhân AI) · chủ đề: ai agent, byok, computer use, computer use agent, desktop agent · ngôn ngữ Go · 650 sao.",
+      "descEn": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "url": "https://github.com/web-casa/divemakeup",
+      "owner": "web-casa",
+      "repo": "divemakeup",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "audio-voice-generation",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "ai-agent",
+        "byok",
+        "computer-use",
+        "computer-use-agent",
+        "trending-day"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-313"
+    },
+    {
+      "name": "AI-Waifu-Generator",
+      "desc": "Repo GitHub đang hot hôm nay (API) · chủ đề: adult api, ai animation generator, ai companion, ai image generator free, anime api · ngôn ngữ Python · 502 sao.",
+      "descEn": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+      "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+      "owner": "arkanapatrick",
+      "repo": "AI-Waifu-Generator",
+      "categories": [
+        "automation-chatbot-development",
+        "image-text-to-image",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "api",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "adult-api",
+        "ai-animation-generator",
+        "ai-companion",
+        "ai-image-generator-free",
+        "trending-day"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-314"
+    },
+    {
+      "name": "freefall",
+      "desc": "Repo GitHub đang hot tuần này (MCP Server, Tác nhân AI) · chủ đề: ai agent, claude, computer use, desktop agent, gemini · ngôn ngữ Python · 29.856 sao.",
+      "descEn": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "owner": "walidboulanouar",
+      "repo": "freefall",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "audio-voice-generation",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "ai-agent",
+        "claude",
+        "computer-use",
+        "desktop-agent",
+        "trending-week"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-315"
+    },
+    {
+      "name": "opensky",
+      "desc": "Repo GitHub đang hot tuần này (Tác nhân AI) · chủ đề: ai agent, chatgpt, codex, computer use, desktop agent · ngôn ngữ JavaScript · 5.547 sao.",
+      "descEn": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "url": "https://github.com/saadkamal/opensky",
+      "owner": "saadkamal",
+      "repo": "opensky",
+      "categories": [
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "audio-voice-generation",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "ai-agent",
+        "chatgpt",
+        "codex",
+        "computer-use",
+        "trending-week"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-316"
+    },
+    {
+      "name": "ACE-Music-V1-Flash",
+      "desc": "Repo GitHub đang hot tuần này (Công cụ AI) · chủ đề: llama cpp, local ai, looped transformer, mlx, music generation · ngôn ngữ Python · 4.608 sao.",
+      "descEn": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "owner": "ACE-Music",
+      "repo": "ACE-Music-V1-Flash",
+      "categories": [
+        "audio-voice-generation",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
+        "mlx",
+        "trending-week"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-317"
+    },
+    {
+      "name": "DeskDive",
+      "desc": "Repo GitHub đang hot tuần này (MCP Server, Tác nhân AI) · chủ đề: codex, computer use, computer use agent, deepseek, desktop agent · ngôn ngữ Rust · 3.079 sao.",
+      "descEn": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. 6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "url": "https://github.com/lymvista/DeskDive",
+      "owner": "lymvista",
+      "repo": "DeskDive",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "audio-voice-generation"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "codex",
+        "computer-use",
+        "computer-use-agent",
+        "deepseek",
+        "trending-week"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-318"
+    },
+    {
+      "name": "siri-llm",
+      "desc": "Repo GitHub đang hot tuần này (Công cụ AI) · ngôn ngữ JavaScript · 2.001 sao.",
+      "descEn": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "url": "https://github.com/SirilLM/siri-llm",
+      "owner": "SirilLM",
+      "repo": "siri-llm",
+      "categories": [
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "trending-week"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-319"
+    },
+    {
+      "name": "sculta",
+      "desc": "Repo GitHub đang hot tháng này (MCP Server, Tác nhân AI) · chủ đề: 3d, 3mf, ai agents, cad, gltf · ngôn ngữ Rust · 32.151 sao.",
+      "descEn": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "owner": "wrong-nebula",
+      "repo": "sculta",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "trending-month"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-320"
+    },
+    {
+      "name": "f-ck_data_brokers",
+      "desc": "Repo GitHub đang hot tháng này (MCP Server) · chủ đề: ccpa, cli, data brokers, data deletion, gdpr · ngôn ngữ Python · 10.612 sao.",
+      "descEn": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "url": "https://github.com/gary23w/f-ck_data_brokers",
+      "owner": "gary23w",
+      "repo": "f-ck_data_brokers",
+      "categories": [
+        "automation-mcp-integration",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "mcp-server",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "ccpa",
+        "cli",
+        "data-brokers",
+        "data-deletion",
+        "trending-month"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-321"
+    },
+    {
+      "name": "llm.asm",
+      "desc": "Repo GitHub đang hot tháng này (Công cụ AI) · chủ đề: assembly, avx2, bare metal, gpu, llm · ngôn ngữ Assembly · 8.909 sao.",
+      "descEn": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "owner": "alesha-pro",
+      "repo": "llm.asm",
+      "categories": [
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "assembly",
+        "avx2",
+        "bare-metal",
+        "gpu",
+        "trending-month"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-322"
+    },
+    {
+      "name": "Game-Anything",
+      "desc": "Repo GitHub đang hot tháng này (Tác nhân AI) · chủ đề: agentic ai, ai agents, browser games, edtech, game based learning · ngôn ngữ JavaScript · 8.361 sao.",
+      "descEn": "Game-Anything: Play Games. Learn Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "owner": "HKUDS",
+      "repo": "Game-Anything",
+      "categories": [
+        "automation-ai-agent-development",
+        "automation-browser-automation",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "trending-month"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-323"
+    },
+    {
+      "name": "all-uncensored-ai",
+      "desc": "Repo GitHub đang hot tháng này (Công cụ AI) · chủ đề: abliterated, cli, gguf, llm, local ai · ngôn ngữ Python · 7.892 sao.",
+      "descEn": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "owner": "51bodila",
+      "repo": "all-uncensored-ai",
+      "categories": [
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "abliterated",
+        "cli",
+        "gguf",
+        "llm",
+        "trending-month"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-324"
+    },
+    {
+      "name": "skills",
+      "desc": "Repo GitHub đang hot năm nay (Kỹ năng AI, Tác nhân AI) · ngôn ngữ Shell · 351.849 sao.",
+      "descEn": "Skills for Real Engineers. Straight from my .agents directory.",
+      "url": "https://github.com/mattpocock/skills",
+      "owner": "mattpocock",
+      "repo": "skills",
+      "categories": [
+        "automation-ai-agent-development",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-skill",
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "trending-year"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-325"
+    },
+    {
+      "name": "ECC",
+      "desc": "Repo GitHub đang hot năm nay (MCP Server, Kỹ năng AI, Tác nhân AI) · chủ đề: ai agents, anthropic, claude, claude code, developer tools · ngôn ngữ JavaScript · 324.655 sao.",
+      "descEn": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "url": "https://github.com/affaan-m/ECC",
+      "owner": "affaan-m",
+      "repo": "ECC",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "cybersecurity-penetration-testing"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-skill",
+        "ai-agent"
+      ],
+      "tags": [
+        "auto-trending",
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "trending-year"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-326"
+    },
+    {
+      "name": "deepseek-harness",
+      "desc": "Repo GitHub đang hot năm nay (Tác nhân AI, Plugin) · chủ đề: ai agents, cordis, dsh, dsh plugin · ngôn ngữ TypeScript · 297.168 sao.",
+      "descEn": "DeepSeek Harness: Everything is a Plugin.",
+      "url": "https://github.com/deepseek-ai/deepseek-harness",
+      "owner": "deepseek-ai",
+      "repo": "deepseek-harness",
+      "categories": [
+        "automation-ai-agent-development",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-agent",
+        "plugin",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "ai-agents",
+        "cordis",
+        "dsh",
+        "dsh-plugin",
+        "trending-year"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-327"
+    },
+    {
+      "name": "andrej-karpathy-skills",
+      "desc": "Repo GitHub đang hot năm nay (Kỹ năng AI) · 241.899 sao.",
+      "descEn": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "owner": "multica-ai",
+      "repo": "andrej-karpathy-skills",
+      "categories": [
+        "automation-ai-coding-agents",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "trending-year"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-328"
+    },
+    {
+      "name": "ponytail",
+      "desc": "Repo GitHub đang hot năm nay (Kỹ năng AI, Tác nhân AI, Plugin) · chủ đề: agent skills, ai agents, claude, claude code, claude code plugin · ngôn ngữ JavaScript · 215.930 sao.",
+      "descEn": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "owner": "DietrichGebert",
+      "repo": "ponytail",
+      "categories": [
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-skill",
+        "ai-agent",
+        "plugin"
+      ],
+      "tags": [
+        "auto-trending",
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "trending-year"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-329"
     }
   ]
 };
