@@ -1789,7 +1789,7 @@
   var TREND_LISTS_KEY = "aie-trending-lists-v1";
   var TREND_ITEMS_KEY = "aie-trending-items-v1";
   var TREND_REFRESH_MS = 5 * 60 * 1000;
-  var TREND_MAX_SAVED = 500;
+  var TREND_MAX_SAVED = 300;
   var TREND_TOP_LIMIT = 30;
   var TREND_ADD_PER_PERIOD = 10;
   var TREND_PERIODS = ["day", "week", "month", "year"];
@@ -1822,6 +1822,30 @@
 
   function trendRepoText(repo) {
     return ((repo.name || "") + " " + (repo.description || "") + " " + ((repo.topics || []).join(" "))).toLowerCase();
+  }
+
+  function trendVietnameseDescription(repo, period, knownTypes) {
+    var text = trendRepoText(repo);
+    var types = (knownTypes && knownTypes.length ? knownTypes : inferTrendTypes(text)).filter(function (tid) {
+      return tid !== "github-repo";
+    });
+    var typeLabels = types.map(function (tid) {
+      var type = TYPE_BY_ID[tid];
+      return type ? type.nameVi || type.name : "";
+    }).filter(Boolean);
+    var periodLabels = { day: "hôm nay", week: "tuần này", month: "tháng này", year: "năm nay" };
+    var periodLabel = periodLabels[period] || "gần đây";
+    var topics = (repo.topics || []).filter(Boolean).slice(0, 5).map(function (topic) {
+      return String(topic).replace(/[-_]+/g, " ");
+    });
+    var parts = [
+      "Repo GitHub đang hot " + periodLabel + " (" + (typeLabels.length ? typeLabels.join(", ") : "AI") + ")"
+    ];
+    if (topics.length) parts.push("chủ đề: " + topics.join(", "));
+    if (repo.language) parts.push("ngôn ngữ " + repo.language);
+    var stars = repo.stargazers_count || 0;
+    if (stars) parts.push(fmtNumber(stars) + " sao");
+    return parts.join(" · ") + ".";
   }
 
   function inferTrendCategories(text) {
@@ -1946,20 +1970,23 @@
     var popularity = stars >= 1000 ? "high" : stars >= 200 ? "medium" : "niche";
     var ai = ["any"];
     if (/\bmcp\b/.test(text)) ai.push("mcp");
-    var description = String(repo.description || "").trim() || (repo.name + " — GitHub trending repository (" + (period || "trending") + ").");
+    var descriptionEn = String(repo.description || "").trim() || (repo.name + " — GitHub trending repository (" + (period || "trending") + ").");
+    var cats = inferTrendCategories(text);
+    var types = inferTrendTypes(text);
+    var descriptionVi = trendVietnameseDescription(repo, period, types);
     var tags = (repo.topics || []).filter(Boolean).slice(0, 4).map(function (topic) { return String(topic).slice(0, 24); });
     if (tags.indexOf("auto-trending") === -1) tags.unshift("auto-trending");
     if (period && tags.indexOf("trending-" + period) === -1) tags.push("trending-" + period);
     return {
       id: uniqueTrendId(fullName),
       name: uniqueTrendName(repo.name, owner),
-      desc: description,
-      descEn: description,
+      desc: descriptionVi,
+      descEn: descriptionEn,
       url: repo.html_url,
       owner: owner,
       repo: repo.name,
-      categories: inferTrendCategories(text),
-      types: inferTrendTypes(text),
+      categories: cats,
+      types: types,
       tags: tags,
       meta: {
         pricing: "free",
@@ -2087,10 +2114,28 @@
     var records = readSavedTrendingItems();
     if (!records.length) return;
     var keys = catalogRepoKeys();
+    var changed = false;
     records.forEach(function (record) {
       var item = record && record.item;
       if (!item || !item.id || ITEM_BY_ID[item.id]) return;
       if (!item.name || !item.url || !item.meta || !item.categories || !item.types) return;
+      if (item.id.indexOf("trend-") === 0 && item.desc && item.desc === item.descEn) {
+        var period = "";
+        (item.tags || []).forEach(function (tag) {
+          if (tag.indexOf("trending-") === 0) period = tag.slice(9);
+        });
+        var topics = (item.tags || []).filter(function (tag) {
+          return tag !== "auto-trending" && tag.indexOf("trending-") !== 0;
+        });
+        item.desc = trendVietnameseDescription({
+          name: item.name,
+          description: item.descEn || "",
+          topics: topics,
+          language: "",
+          stargazers_count: 0
+        }, period, item.types);
+        changed = true;
+      }
       var key = repoKeyFromUrl(item.url);
       if (key && keys[key]) return;
       if (key) keys[key] = true;
@@ -2098,6 +2143,7 @@
         registerCatalogItem(item);
       } catch (error) {}
     });
+    if (changed) writeSavedTrendingItems(records);
   }
 
   function applyTrendingLists(lists) {
@@ -2190,7 +2236,9 @@
       var rank = (num < 10 ? "0" : "") + num;
       var owner = repo.owner && repo.owner.login ? repo.owner.login : "";
       var meta = [owner, repo.language || ""].filter(Boolean).join(" · ");
-      var desc = String(repo.description || "").trim();
+      var desc = lang === "vi"
+        ? trendVietnameseDescription(repo, trendingPeriod)
+        : (String(repo.description || "").trim() || (repo.name + " — GitHub trending repository (" + trendingPeriod + ")."));
       return (
         '<button class="hot-item" type="button" role="listitem" data-hot-repo="' + esc(repo.full_name) + '">' +
         '<span class="hot-rank">' + rank + "</span>" +
