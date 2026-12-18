@@ -186,6 +186,15 @@
         <span class="active-label" data-i18n="activeFilters">Đang lọc</span>
       </div>
 
+      <div class="trend-bar" id="trend-bar" data-i18n-title="trendHint" title="Tự cập nhật từ GitHub mỗi 5 phút (tuần · tháng · năm)">
+        <span class="trend-dot" aria-hidden="true"></span>
+        <span id="trend-status" class="trend-status" aria-live="polite" data-i18n="trendLoading">Đang tải GitHub trending…</span>
+        <button id="trend-refresh" class="trend-refresh" type="button">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13.2 8a5.2 5.2 0 1 1-1.5-3.7M13.2 2.5v2.8H10.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span data-i18n="trendRefresh">Làm mới</span>
+        </button>
+      </div>
+
       <div id="grid" class="grid"></div>
 
       <div id="empty" class="empty" hidden>

@@ -52,6 +52,12 @@
       searchEmpty: "Không tìm thấy gợi ý phù hợp.",
       searchEnter: "Enter để lọc danh mục",
       searchResultsLabel: "Gợi ý tìm kiếm",
+      trendLoading: "Đang tải GitHub trending…",
+      trendAdded: "Đã thêm {n} repo trending mới · {time}",
+      trendNoNew: "Không có repo trending mới · {time}",
+      trendError: "Không tải được GitHub trending (có thể bị giới hạn API) · {time}",
+      trendRefresh: "Làm mới",
+      trendHint: "Tự cập nhật từ GitHub mỗi 5 phút (tuần · tháng · năm) · bấm Làm mới để tải ngay",
       clearSearch: "Xoá tìm kiếm",
       filters: "Bộ lọc",
       activeFilters: "Đang lọc",
@@ -146,6 +152,12 @@
       searchEmpty: "No matching suggestions.",
       searchEnter: "Press Enter to filter the catalog",
       searchResultsLabel: "Search suggestions",
+      trendLoading: "Loading GitHub trending…",
+      trendAdded: "Added {n} new trending repos · {time}",
+      trendNoNew: "No new trending repos · {time}",
+      trendError: "Couldn't load GitHub trending (API may be rate-limited) · {time}",
+      trendRefresh: "Refresh",
+      trendHint: "Auto-updates from GitHub every 5 minutes (week · month · year) · press Refresh to load now",
       clearSearch: "Clear search",
       filters: "Filters",
       activeFilters: "Active filters",
@@ -413,6 +425,9 @@
   var headSearchEl = document.getElementById("head-search-input");
   var headSearchClear = document.getElementById("head-search-clear");
   var headSearchResults = document.getElementById("head-search-results");
+  var trendBar = document.getElementById("trend-bar");
+  var trendStatus = document.getElementById("trend-status");
+  var trendRefresh = document.getElementById("trend-refresh");
   var domainList = document.getElementById("domain-list");
   var categoryList = document.getElementById("category-list");
   var catalogTitle = document.getElementById("catalog-title");
@@ -1341,6 +1356,7 @@
     if (resourceOpen && resourceCurrentItem) renderResource(resourceCurrentItem);
     if (lastStats) applyRepoStats(lastStats.stars, lastStats.forks);
     if (!headSearchResults.hidden) renderHeadSearch();
+    renderTrendStatus();
   }
 
   grid.addEventListener("click", function (event) {
@@ -1730,6 +1746,321 @@
     }
   });
 
+  var TREND_CACHE_KEY = "aie-trending-v1";
+  var TREND_REFRESH_MS = 5 * 60 * 1000;
+  var trendState = { status: "loading", added: 0, time: "" };
+  var trendingBusy = false;
+  var TREND_AI_RE = /\b(ai|a\.i\.|artificial[\s-]intelligence|llm|llms|gpt|chatgpt|openai|anthropic|claude|gemini|copilot|agent|agents|agentic|mcp|rag|embedding|embeddings|diffusion|flux|neural|machine[\s-]learning|deep[\s-]learning|transformer|transformers|inference|fine[\s-]?tun\w*|prompt|prompts|hugging[\s-]?face|llama|qwen|deepseek|mistral|multimodal|computer[\s-]vision|nlp|genai|generative|speech|tts|transcri\w*|whisper|vllm|ollama|autonomous|langchain|langgraph|semantic[\s-]search|text-to-\w+|image-to-\w+|video-to-\w+|vision|voice)\b/i;
+
+  function trendTime(date) {
+    try {
+      return new Date(date || Date.now()).toLocaleTimeString(lang === "vi" ? "vi-VN" : "en-US", { hour: "2-digit", minute: "2-digit" });
+    } catch (error) {
+      return "";
+    }
+  }
+
+  function renderTrendStatus() {
+    if (!trendBar || !trendStatus) return;
+    trendBar.classList.toggle("is-loading", trendState.status === "loading");
+    trendBar.classList.toggle("is-error", trendState.status === "error");
+    if (trendState.status === "loading") trendStatus.textContent = t("trendLoading");
+    else if (trendState.status === "error") trendStatus.textContent = fmt("trendError", { time: trendState.time || trendTime() });
+    else if (trendState.added > 0) trendStatus.textContent = fmt("trendAdded", { n: trendState.added, time: trendState.time || trendTime() });
+    else trendStatus.textContent = fmt("trendNoNew", { time: trendState.time || trendTime() });
+  }
+
+  function trendText(repo) {
+    return ((repo.name || "") + " " + (repo.description || "") + " " + ((repo.topics || []).join(" "))).toLowerCase();
+  }
+
+  function inferTrendCategories(text) {
+    var cats = [];
+    function add(cid) {
+      if (CATEGORY_BY_ID[cid] && cats.indexOf(cid) === -1) cats.push(cid);
+    }
+    if (/\bmcp\b/.test(text)) add("automation-mcp-integration");
+    if (/\b(agent|agents|agentic|autonomous|multi-agent)\b/.test(text)) add("automation-ai-agent-development");
+    if (/\b(coding|coder|code generation|ide|cursor|claude code|codex|copilot)\b/.test(text)) add("automation-ai-coding-agents");
+    if (/\b(chatbot|chat bot|telegram|discord|slack|whatsapp)\b/.test(text)) add("automation-chatbot-development");
+    if (/\b(video|shorts|reels|tiktok|youtube|lip sync)\b/.test(text)) add("video-ai-video-generation");
+    if (/\b(image|photo|diffusion|flux|midjourney|stable diffusion|text-to-image)\b/.test(text)) add("image-text-to-image");
+    if (/\b(voice|speech|tts|audio|music|sound)\b/.test(text)) add("audio-voice-generation");
+    if (/\b(seo|geo|generative engine|search console|ai overview)\b/.test(text)) add("developer-seo-geo-engineer");
+    if (/\b(security|pentest|vulnerability|hack|malware|red team)\b/.test(text)) add("cybersecurity-penetration-testing");
+    if (/\b(browser|scrape|crawler|chrome extension)\b/.test(text)) add("automation-browser-automation");
+    if (/\b(fine-tune|finetune|training|dataset|machine learning|deep learning|model|models|inference|llm)\b/.test(text)) add("developer-ai-engineer");
+    if (cats.indexOf("developer-ai-engineer") === -1) add("developer-ai-engineer");
+    return cats.slice(0, 4);
+  }
+
+  function inferTrendTypes(text) {
+    var types = [];
+    function add(tid) {
+      if (TYPE_BY_ID[tid] && types.indexOf(tid) === -1) types.push(tid);
+    }
+    if (/\bmcp\b/.test(text)) add("mcp-server");
+    if (/\b(skill|skills)\b/.test(text)) add("ai-skill");
+    if (/\b(agent|agents|agentic)\b/.test(text)) add("ai-agent");
+    if (/\b(plugin|plugins)\b/.test(text)) add("plugin");
+    if (/\b(extension|extensions)\b/.test(text)) add("extension");
+    if (/\bsdk\b/.test(text)) add("sdk");
+    if (/\bapi\b/.test(text)) add("api");
+    if (/\blibrary\b/.test(text)) add("library");
+    if (/\bframework\b/.test(text)) add("framework");
+    if (!types.length) add("ai-tool");
+    add("github-repo");
+    return types.slice(0, 3);
+  }
+
+  function uniqueTrendName(base, owner) {
+    var taken = {};
+    ITEMS.forEach(function (entry) { taken[entry.name.toLowerCase()] = true; });
+    var name = base;
+    if (taken[name.toLowerCase()]) name = base + " (" + owner + ")";
+    var n = 2;
+    while (taken[name.toLowerCase()]) {
+      name = base + " (" + owner + " " + n + ")";
+      n += 1;
+    }
+    return name;
+  }
+
+  function uniqueTrendId(fullName) {
+    var base = "trend-" + fullName.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+    var id = base;
+    var n = 2;
+    while (ITEM_BY_ID[id]) {
+      id = base + "-" + n;
+      n += 1;
+    }
+    return id;
+  }
+
+  function catalogRepoKeys() {
+    var keys = {};
+    ITEMS.forEach(function (item) {
+      try {
+        var parsed = new URL(item.url);
+        if (parsed.hostname.replace(/^www\./, "") === "github.com") {
+          var parts = parsed.pathname.split("/").filter(Boolean);
+          if (parts.length >= 2) {
+            keys[(parts[0] + "/" + parts[1].replace(/\.git$/i, "")).toLowerCase()] = true;
+          }
+        }
+      } catch (error) {}
+      if (item.owner && item.repo) keys[(item.owner + "/" + item.repo).toLowerCase()] = true;
+    });
+    return keys;
+  }
+
+  function registerCatalogItem(item) {
+    item._index = ITEMS.length + 1;
+    item._search = buildSearch(item);
+    ITEMS.push(item);
+    ITEM_BY_ID[item.id] = item;
+    var seen = {};
+    item.categories.forEach(function (cid) {
+      CAT_COUNTS[cid] = (CAT_COUNTS[cid] || 0) + 1;
+      var did = CAT_DOMAIN[cid];
+      if (did && !seen[did]) {
+        seen[did] = true;
+        DOMAIN_COUNTS[did] = (DOMAIN_COUNTS[did] || 0) + 1;
+      }
+    });
+    item.types.forEach(function (tid) {
+      if (COUNTS.types[tid] != null) COUNTS.types[tid] += 1;
+    });
+    FACETS.forEach(function (facet) {
+      var raw = item.meta[facet.id];
+      var values = Array.isArray(raw) ? raw : [raw];
+      values.forEach(function (value) {
+        if (value && COUNTS.facets[facet.id][value] != null) COUNTS.facets[facet.id][value] += 1;
+      });
+    });
+  }
+
+  function buildTrendItem(repo, period) {
+    var owner = repo.owner && repo.owner.login;
+    if (!owner || !repo.name || !repo.html_url) return null;
+    var text = trendText(repo);
+    if (!TREND_AI_RE.test(text)) return null;
+    var fullName = repo.full_name || (owner + "/" + repo.name);
+    var license = repo.license && repo.license.spdx_id && repo.license.spdx_id !== "NOASSERTION" ? "open-source" : "proprietary";
+    var stars = repo.stargazers_count || 0;
+    var popularity = stars >= 1000 ? "high" : stars >= 200 ? "medium" : "niche";
+    var ai = ["any"];
+    if (/\bmcp\b/.test(text)) ai.push("mcp");
+    var description = String(repo.description || "").trim() || (repo.name + " — GitHub trending repository (" + (period || "trending") + ").");
+    var tags = (repo.topics || []).filter(Boolean).slice(0, 4).map(function (topic) { return String(topic).slice(0, 24); });
+    if (tags.indexOf("auto-trending") === -1) tags.unshift("auto-trending");
+    if (period && tags.indexOf("trending-" + period) === -1) tags.push("trending-" + period);
+    return {
+      id: uniqueTrendId(fullName),
+      name: uniqueTrendName(repo.name, owner),
+      desc: description,
+      descEn: description,
+      url: repo.html_url,
+      owner: owner,
+      repo: repo.name,
+      categories: inferTrendCategories(text),
+      types: inferTrendTypes(text),
+      tags: tags,
+      meta: {
+        pricing: "free",
+        license: license,
+        provider: "community",
+        platforms: ["cross-platform"],
+        ai: ai,
+        deployment: ["local"],
+        popularity: popularity,
+        verification: "official",
+        security: "unaudited",
+        difficulty: "intermediate",
+        languages: ["en"],
+        status: "active",
+        updated: "2026-12"
+      }
+    };
+  }
+
+  function applyTrendingRepos(entries) {
+    var keys = catalogRepoKeys();
+    var added = 0;
+    (entries || []).forEach(function (entry) {
+      if (!entry || !entry.repo) return;
+      var repo = entry.repo;
+      var fullName = String(repo.full_name || "").toLowerCase();
+      if (!fullName || keys[fullName]) return;
+      keys[fullName] = true;
+      var item = buildTrendItem(repo, entry.period);
+      if (!item) return;
+      registerCatalogItem(item);
+      added += 1;
+    });
+    if (added > 0) {
+      var stat = document.getElementById("stat-resources");
+      if (stat) stat.textContent = ITEMS.length;
+      renderDomains();
+      renderCategories();
+      renderFilterControls();
+      render();
+      if (!headSearchResults.hidden) renderHeadSearch();
+    }
+    return added;
+  }
+
+  function slimTrendEntry(entry) {
+    var repo = entry.repo || {};
+    return {
+      period: entry.period,
+      repo: {
+        full_name: repo.full_name,
+        name: repo.name,
+        owner: { login: repo.owner && repo.owner.login },
+        html_url: repo.html_url,
+        description: repo.description || "",
+        topics: repo.topics || [],
+        stargazers_count: repo.stargazers_count || 0,
+        license: repo.license && repo.license.spdx_id ? { spdx_id: repo.license.spdx_id } : null
+      }
+    };
+  }
+
+  function fetchTrendingPeriod(config) {
+    var since = new Date(Date.now() - config.days * 86400000).toISOString().slice(0, 10);
+    var query = "created:>=" + since + " stars:>=" + config.stars + " fork:false archived:false";
+    var url = "https://api.github.com/search/repositories?q=" + encodeURIComponent(query) +
+      "&sort=stars&order=desc&per_page=30";
+    return fetch(url, { headers: { Accept: "application/vnd.github+json" } })
+      .then(function (response) {
+        if (!response.ok) throw new Error("GitHub API HTTP " + response.status);
+        return response.json();
+      })
+      .then(function (data) {
+        var entries = [];
+        (data.items || []).forEach(function (repo) {
+          var text = ((repo.name || "") + " " + (repo.description || "") + " " + ((repo.topics || []).join(" "))).toLowerCase();
+          if (!TREND_AI_RE.test(text)) return;
+          entries.push(slimTrendEntry({ period: config.period, repo: repo }));
+        });
+        return entries.slice(0, 10);
+      });
+  }
+
+  function readTrendCache() {
+    try {
+      var cached = JSON.parse(sessionStorage.getItem(TREND_CACHE_KEY) || "null");
+      if (cached && cached.t && Array.isArray(cached.entries)) return cached;
+    } catch (error) {}
+    return null;
+  }
+
+  function writeTrendCache(entries) {
+    try {
+      sessionStorage.setItem(TREND_CACHE_KEY, JSON.stringify({ t: Date.now(), entries: entries }));
+    } catch (error) {}
+  }
+
+  function loadTrending(force) {
+    if (!trendBar || trendingBusy) return;
+    var cached = readTrendCache();
+    if (!force && cached && Date.now() - cached.t < TREND_REFRESH_MS) {
+      var cachedAdded = applyTrendingRepos(cached.entries);
+      trendState = { status: "ready", added: cachedAdded, time: trendTime(cached.t) };
+      renderTrendStatus();
+      return;
+    }
+    trendingBusy = true;
+    trendState = { status: "loading", added: 0, time: "" };
+    renderTrendStatus();
+    if (trendRefresh) trendRefresh.disabled = true;
+    var searches = [
+      { period: "week", days: 7, stars: 100 },
+      { period: "month", days: 30, stars: 300 },
+      { period: "year", days: 365, stars: 1000 }
+    ];
+    var failed = 0;
+    Promise.all(searches.map(function (config) {
+      return fetchTrendingPeriod(config).catch(function () {
+        failed += 1;
+        return [];
+      });
+    })).then(function (groups) {
+      var entries = [];
+      groups.forEach(function (list) { entries = entries.concat(list); });
+      if (failed === searches.length) {
+        trendState = { status: "error", added: 0, time: trendTime() };
+      } else {
+        writeTrendCache(entries);
+        var added = applyTrendingRepos(entries);
+        trendState = { status: "ready", added: added, time: trendTime() };
+      }
+      trendingBusy = false;
+      if (trendRefresh) trendRefresh.disabled = false;
+      renderTrendStatus();
+    }).catch(function () {
+      trendingBusy = false;
+      if (trendRefresh) trendRefresh.disabled = false;
+      trendState = { status: "error", added: 0, time: trendTime() };
+      renderTrendStatus();
+    });
+  }
+
+  function initTrending() {
+    if (!trendBar) return;
+    if (trendRefresh) {
+      trendRefresh.addEventListener("click", function () { loadTrending(true); });
+    }
+    loadTrending(false);
+    window.setInterval(function () {
+      if (!document.hidden) loadTrending(true);
+    }, TREND_REFRESH_MS);
+    document.addEventListener("visibilitychange", function () {
+      if (!document.hidden) loadTrending(false);
+    });
+  }
+
   applyTheme(theme);
   applyI18n();
 
@@ -1744,4 +2075,5 @@
   render();
   initPresence();
   setFetchStats();
+  initTrending();
 })();
