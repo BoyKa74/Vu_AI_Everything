@@ -19600,16 +19600,16 @@ window.CATALOG = {
     },
     {
       "name": "DeskDive",
-      "desc": "Repo GitHub đang hot tuần này (MCP Server, Tác nhân AI) · chủ đề: codex, computer use, computer use agent, deepseek, desktop agent · ngôn ngữ Rust · 3.079 sao.",
-      "descEn": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. 6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "desc": "Ứng dụng desktop mã nguồn mở viết bằng Rust (~10–17 MB) thay thế OpenAI Skydive trên Linux, Windows và macOS: chụp màn hình dưới 6 ms, cho phép model AI (DeepSeek, Gemini Live, Ollama...) nhìn màn hình và điều khiển chuột, bàn phím; hỗ trợ stdio MCP.",
+      "descEn": "Open-source ~10–17 MB Rust desktop alternative to OpenAI Skydive for Linux, Windows and macOS: under-6 ms screen capture lets DeepSeek, Gemini Live, Ollama or any model see the screen and control mouse and keyboard, with stdio MCP.",
       "url": "https://github.com/lymvista/DeskDive",
       "owner": "lymvista",
       "repo": "DeskDive",
       "categories": [
-        "automation-mcp-integration",
+        "automation-computer-use-agents",
         "automation-ai-agent-development",
-        "automation-ai-coding-agents",
-        "audio-voice-generation"
+        "automation-mcp-integration",
+        "automation-ai-coding-agents"
       ],
       "types": [
         "mcp-server",
@@ -19617,19 +19617,21 @@ window.CATALOG = {
         "github-repo"
       ],
       "tags": [
-        "auto-trending",
-        "codex",
+        "desktop-agent",
         "computer-use",
         "computer-use-agent",
-        "deepseek",
-        "trending-week"
+        "rust",
+        "mcp",
+        "local-ai"
       ],
       "meta": {
         "pricing": "free",
         "license": "open-source",
         "provider": "community",
         "platforms": [
-          "cross-platform"
+          "windows",
+          "macos",
+          "linux"
         ],
         "ai": [
           "any",
@@ -20175,6 +20177,282 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-330"
+    },
+    {
+      "name": "Awesome GameDev Agent Skills",
+      "desc": "Bộ 82 Agent Skills phát triển game mã nguồn mở cho Claude Code, Codex, Cursor, GitHub Copilot và Gemini CLI: hỗ trợ 12 game engine (Unity, Unreal, Godot, Bevy, Phaser, three.js, Roblox...), router tự chọn skill theo dự án và Game Loop biến ý tưởng thành game chơi được rồi tinh chỉnh qua playtest.",
+      "descEn": "Open-source pack of 82 game development Agent Skills for Claude Code, Codex, Cursor, GitHub Copilot and Gemini CLI across 12 engines (Unity, Unreal, Godot, Bevy, Phaser, three.js, Roblox and more), with a router that picks skills for your project and a Game Loop that turns a rough idea into a playable game refined through playtests.",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "owner": "gamedev-skills",
+      "repo": "awesome-gamedev-agent-skills",
+      "categories": [
+        "developer-game-developer",
+        "developer-ai-engineer",
+        "automation-ai-coding-agents"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "game-dev",
+        "agent-skills",
+        "godot",
+        "unity",
+        "unreal",
+        "claude-code",
+        "codex"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini",
+          "copilot"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-331"
+    },
+    {
+      "name": "MengTo Skills",
+      "desc": "Bộ Agent Skills mã nguồn mở cho nhà thiết kế và lập trình viên dùng Codex, Claude Code, Cursor... để dựng landing page, cảnh 3D, hiệu ứng và game; gồm các skill tác giả đã dùng để làm game Alderford (ARPG isometric) và nhiều dự án thực tế khác.",
+      "descEn": "Open-source Agent Skills for designers and builders using Codex, Claude Code, Cursor and other AI coding agents to build landing pages, 3D scenes, effects and games, including the skills behind the isometric ARPG Alderford.",
+      "url": "https://github.com/MengTo/Skills",
+      "owner": "MengTo",
+      "repo": "Skills",
+      "categories": [
+        "developer-frontend-developer",
+        "developer-ui-ux-designer",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "agent-skills",
+        "design",
+        "frontend",
+        "three.js",
+        "game-dev",
+        "claude-code",
+        "codex"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "codex",
+          "cursor"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-332"
+    },
+    {
+      "name": "Fast Anything",
+      "desc": "CLI, MCP server và plugin cho coding agent giúp tìm đoạn code chạy chậm: tự profile, thử bản sửa trong bản sao riêng rồi chứng minh thời gian tiết kiệm được kèm diff và chi phí bộ nhớ.",
+      "descEn": "CLI, MCP server and coding-agent plugin that finds what's slow: profiles the run, tests a fix in a private copy and proves the time saved with the diff and the memory cost.",
+      "url": "https://github.com/EL4CTEO/fast-anything",
+      "owner": "EL4CTEO",
+      "repo": "fast-anything",
+      "categories": [
+        "developer-performance-engineer",
+        "developer-ai-engineer",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "performance",
+        "profiler",
+        "mcp",
+        "cli",
+        "coding-agents",
+        "benchmark"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli",
+          "ide",
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "codex",
+          "cursor"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-333"
+    },
+    {
+      "name": "OpenCreator",
+      "desc": "Không gian làm việc AI mã nguồn mở cho nhà sáng tạo (trước là KrillinAI), chạy bằng Codex: tải video, chuyển giọng nói thành văn bản, dịch và lồng tiếng 120+ ngôn ngữ, tạo video/ảnh/âm thanh, phụ đề và ảnh bìa trong một chỗ.",
+      "descEn": "Open-source AI workspace for creators (formerly KrillinAI) powered by Codex: download videos, transcribe speech, translate and dub in 120+ languages, and generate video, images, voice, subtitles and covers in one place.",
+      "url": "https://github.com/krillinai/OpenCreator",
+      "owner": "krillinai",
+      "repo": "OpenCreator",
+      "categories": [
+        "video-video-translation",
+        "video-video-dubbing",
+        "video-video-editing",
+        "audio-voice-generation",
+        "video-subtitle-caption-generation"
+      ],
+      "types": [
+        "ai-platform",
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "video-translation",
+        "dubbing",
+        "video-editing",
+        "tts",
+        "subtitles",
+        "codex",
+        "content-creation"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "windows",
+          "macos"
+        ],
+        "ai": [
+          "any",
+          "codex"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-334"
+    },
+    {
+      "name": "Stickman Video Director",
+      "desc": "AI Agent Skill biến kịch bản thành video hoạt hình người que (stickman) cho kênh YouTube/Shorts/TikTok không lộ mặt: hơn 20 phong cách, có giọng đọc, phụ đề, nhạc và hiệu ứng; hai chế độ Model Engine (dùng model video) và Code Engine (dựng local bằng code).",
+      "descEn": "AI Agent Skill that turns a script into animated stickman videos for faceless YouTube, Shorts and TikTok channels: 20+ styles with voiceover, captions, music and SFX, in two modes — Model Engine (video models) and Code Engine (local code-rendered animation).",
+      "url": "https://github.com/doorlessai/stickman-video-director",
+      "owner": "doorlessai",
+      "repo": "stickman-video-director",
+      "categories": [
+        "video-faceless-video-creation",
+        "video-ai-animation",
+        "video-short-form-video-creation",
+        "video-explainer-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "stickman",
+        "animation",
+        "faceless-youtube",
+        "shorts",
+        "tiktok",
+        "agent-skills",
+        "claude-code",
+        "codex"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "codex",
+          "cursor"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-335"
     }
   ]
 };
