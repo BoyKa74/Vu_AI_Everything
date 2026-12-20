@@ -19155,6 +19155,59 @@ window.CATALOG = {
       "id": "res-309"
     },
     {
+      "name": "YouTube Transcripts MCP",
+      "desc": "Máy chủ MCP lưu trữ trên Apify, trả về bản ghi lời thoại (transcript) của một hoặc nhiều video YouTube hoặc Shorts, có mốc thời gian và chọn ngôn ngữ, kèm siêu dữ liệu video tùy chọn, dưới dạng JSON, giúp tóm tắt, tìm kiếm hoặc trích dẫn nội dung video. Công cụ không chính thức, cần tài khoản Apify (có gói miễn phí), tính phí theo video.",
+      "descEn": "Hosted MCP server on Apify that returns the transcript of one or many YouTube videos or Shorts, with timestamps and language choice plus optional video metadata, as JSON, for summarizing, searching or quoting videos. Unofficial; needs an Apify account (free plan available) and is billed per video.",
+      "url": "https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/youtube-transcripts",
+      "owner": "johnisanerd",
+      "repo": "alphaosint-mcp-servers",
+      "categories": [
+        "translation-transcription",
+        "video-youtube-video-production"
+      ],
+      "types": [
+        "mcp-server",
+        "api",
+        "ai-tool"
+      ],
+      "tags": [
+        "youtube",
+        "transcript",
+        "captions",
+        "video",
+        "mcp"
+      ],
+      "meta": {
+        "pricing": "freemium",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "ide",
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "cursor",
+          "mcp"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-310"
+    },
+    {
       "name": "101-percent-of-astra-6.3",
       "desc": "Repo GitHub đang hot hôm nay (Tác nhân AI) · ngôn ngữ PowerShell · 898 sao.",
       "descEn": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
@@ -19196,7 +19249,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-310"
+      "id": "res-311"
     },
     {
       "name": "uncensored-ai-photo-video-generator",
@@ -19246,7 +19299,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-311"
+      "id": "res-312"
     },
     {
       "name": "AnyDive",
@@ -19292,7 +19345,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-312"
+      "id": "res-313"
     },
     {
       "name": "divemakeup",
@@ -19344,7 +19397,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-313"
+      "id": "res-314"
     },
     {
       "name": "AI-Waifu-Generator",
@@ -19393,7 +19446,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-314"
+      "id": "res-315"
     },
     {
       "name": "freefall",
@@ -19445,7 +19498,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-315"
+      "id": "res-316"
     },
     {
       "name": "opensky",
@@ -19495,7 +19548,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-316"
+      "id": "res-317"
     },
     {
       "name": "ACE-Music-V1-Flash",
@@ -19543,7 +19596,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-317"
+      "id": "res-318"
     },
     {
       "name": "DeskDive",
@@ -19595,7 +19648,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-318"
+      "id": "res-319"
     },
     {
       "name": "siri-llm",
@@ -19638,7 +19691,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-319"
+      "id": "res-320"
     },
     {
       "name": "sculta",
@@ -19689,7 +19742,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-320"
+      "id": "res-321"
     },
     {
       "name": "f-ck_data_brokers",
@@ -19738,7 +19791,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-321"
+      "id": "res-322"
     },
     {
       "name": "llm.asm",
@@ -19785,7 +19838,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-322"
+      "id": "res-323"
     },
     {
       "name": "Game-Anything",
@@ -19834,7 +19887,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-323"
+      "id": "res-324"
     },
     {
       "name": "all-uncensored-ai",
@@ -19881,7 +19934,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-324"
+      "id": "res-325"
     },
     {
       "name": "skills",
@@ -19926,7 +19979,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-325"
+      "id": "res-326"
     },
     {
       "name": "ECC",
@@ -19978,7 +20031,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-326"
+      "id": "res-327"
     },
     {
       "name": "deepseek-harness",
@@ -20027,7 +20080,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-327"
+      "id": "res-328"
     },
     {
       "name": "andrej-karpathy-skills",
@@ -20071,7 +20124,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-328"
+      "id": "res-329"
     },
     {
       "name": "ponytail",
@@ -20121,7 +20174,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-329"
+      "id": "res-330"
     }
   ]
 };
