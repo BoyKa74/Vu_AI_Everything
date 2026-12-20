@@ -19153,6 +19153,59 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-309"
+    },
+    {
+      "name": "YouTube Transcripts MCP",
+      "desc": "Máy chủ MCP lưu trữ trên Apify, trả về bản ghi lời thoại (transcript) của một hoặc nhiều video YouTube hoặc Shorts, có mốc thời gian và chọn ngôn ngữ, kèm siêu dữ liệu video tùy chọn, dưới dạng JSON, giúp tóm tắt, tìm kiếm hoặc trích dẫn nội dung video. Công cụ không chính thức, cần tài khoản Apify (có gói miễn phí), tính phí theo video.",
+      "descEn": "Hosted MCP server on Apify that returns the transcript of one or many YouTube videos or Shorts, with timestamps and language choice plus optional video metadata, as JSON, for summarizing, searching or quoting videos. Unofficial; needs an Apify account (free plan available) and is billed per video.",
+      "url": "https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/youtube-transcripts",
+      "owner": "johnisanerd",
+      "repo": "alphaosint-mcp-servers",
+      "categories": [
+        "translation-transcription",
+        "video-youtube-video-production"
+      ],
+      "types": [
+        "mcp-server",
+        "api",
+        "ai-tool"
+      ],
+      "tags": [
+        "youtube",
+        "transcript",
+        "captions",
+        "video",
+        "mcp"
+      ],
+      "meta": {
+        "pricing": "freemium",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "ide",
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "cursor",
+          "mcp"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-310"
     }
   ]
 };
