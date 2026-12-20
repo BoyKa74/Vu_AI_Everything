@@ -9,7 +9,7 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 Current state (December 2026):
 
 - 23 fields, 487 specialties (the taxonomy is intentionally larger than current coverage).
-- 336 resources.
+- 338 resources.
 - 25 resource types.
 - 13 filters.
 - 229 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
@@ -150,6 +150,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-20 — YouTube Transcripts MCP.** Merged PR #22 (hosted Apify MCP server returning YouTube/Shorts transcripts with timestamps, language choice and metadata as JSON) into Translation and YouTube Video Production. Security review: data-only, HTTPS GitHub subdirectory URL verified (200, content matches, repo MIT), no HTML/script/odd unicode, validator passes. Catalog now 311 resources / 487 specialties; 230 empty. Contributor johnisanerd already listed.
 - **2026-12-20 — trending sync PR #21.** Merged the first automation PR from the `.github/workflows/trending-sync.yml` workflow: 20 AI GitHub repos selected from the day/week/month/year lists, with auto-classified categories/types/meta and generated VI + original EN descriptions. Conflict with PR #22 resolved on the `bot/trending-sync` branch by merging main and renumbering ids to res-311..res-330 (PR #22 occupies res-310); static counts updated to 331. Final catalog 331 resources / 487 specialties; 230 empty; validator passes. Note: some auto-selected trending repo names are NSFW/profane; review future bot PRs before merging.
 - **2026-12-20 — Messenger video batch.** Extracted shared post/video/reel links from the Facebook E2EE chat with Mai Văn Anh Vủ (Chrome AppleScript JS, read-only) and verified/added 5 GitHub repos: Awesome GameDev Agent Skills, MengTo Skills, Fast Anything, OpenCreator, Stickman Video Director, each with bilingual descriptions and full meta. Also curated the existing DeskDive entry (res-319) from the same batch (proper VI/EN description, computer-use categories, Linux/Windows/macOS platforms). Catalog now 336 resources / 487 specialties; 229 empty; validator passes. The plain-text "pi-refuseless" matches three same-named repos so it was left unresolved; two deleted chat messages were unreadable. No chat messages were sent or deleted.
+- **2026-12-20 — video character-replacement models.** Added Wan2.2-Animate-14B (in official Wan-Video/Wan2.2 repo, Apache-2.0) and MoCha (Orange-3DV-Team/MoCha, CVPR 2026, AGPL-3.0 model card) into video character consistency, video-to-video and editing specialties; enriched the existing VACE entry (res-218) with character/object replacement, reference image + source video + mask details. Catalog now 338 resources / 487 specialties; 229 empty; validator passes.
 - **Branch protection.** Enabled on `main`: pull request + 1 approval + Code Owners review + **Validate catalog** status check; force pushes and deletions blocked.
 - **Open data work.** 229/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 

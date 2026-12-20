@@ -14486,8 +14486,8 @@ window.CATALOG = {
     },
     {
       "name": "VACE",
-      "desc": "Model tạo và chỉnh video all-in-one: tạo theo tham chiếu, inpainting và hơn thế.",
-      "descEn": "All-in-one video creation and editing model for reference-based generation, inpainting and more.",
+      "desc": "Model tạo và chỉnh sửa video all-in-one (ICCV 2025): thay thế nhân vật hoặc đồ vật, tạo/chỉnh theo ảnh tham chiếu, video gốc và mask; có thể mở rộng thành hệ thống chỉnh sửa video đa chức năng (reference-to-video, inpainting, extension...).",
+      "descEn": "All-in-one video creation and editing model (ICCV 2025): replaces characters or objects and edits with reference images, source video and masks; extends into a multi-function video editing system (reference-to-video, inpainting, extension and more).",
       "url": "https://github.com/ali-vilab/VACE",
       "owner": "ali-vilab",
       "repo": "VACE",
@@ -14495,7 +14495,8 @@ window.CATALOG = {
         "video-video-to-video",
         "video-video-editing",
         "video-video-inpainting",
-        "video-reference-to-video"
+        "video-reference-to-video",
+        "video-character-consistency"
       ],
       "types": [
         "ai-model"
@@ -14503,7 +14504,10 @@ window.CATALOG = {
       "tags": [
         "video-generation",
         "editing",
-        "inpainting"
+        "inpainting",
+        "character-replacement",
+        "object-replacement",
+        "mask"
       ],
       "meta": {
         "pricing": "free",
@@ -20453,6 +20457,104 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-335"
+    },
+    {
+      "name": "Wan2.2-Animate-14B",
+      "desc": "Model hợp nhất của Wan cho hoạt hình và thay thế nhân vật: tái tạo chuyển động và biểu cảm từ video gốc theo ảnh nhân vật tham chiếu ở hai chế độ Animate (Move) và Replacement (Mix), giữ ánh sáng và bối cảnh; hỗ trợ ComfyUI, Diffusers và Python.",
+      "descEn": "Wan's unified character animation and replacement model: replicates motion and facial expressions from a driving video onto a reference character image in Animate (Move) and Replacement (Mix) modes while keeping lighting and scene; supports ComfyUI, Diffusers and Python.",
+      "url": "https://github.com/Wan-Video/Wan2.2",
+      "owner": "Wan-Video",
+      "repo": "Wan2.2",
+      "categories": [
+        "video-ai-video-generation",
+        "video-character-consistency",
+        "video-video-to-video",
+        "video-video-editing"
+      ],
+      "types": [
+        "ai-model"
+      ],
+      "tags": [
+        "wan2.2",
+        "animate",
+        "character-replacement",
+        "character-animation",
+        "comfyui",
+        "video-generation"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "alibaba",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-336"
+    },
+    {
+      "name": "MoCha",
+      "desc": "Framework thay thế nhân vật trong video đầu-cuối (CVPR 2026): dùng nhiều ảnh tham chiếu nhân vật, video gốc và mask ở khung hình đầu tiên, không cần structural guidance (pose/depth) từng khung, tái dựng nhân vật qua một token stream thống nhất.",
+      "descEn": "End-to-end video character replacement framework (CVPR 2026): uses multiple character reference images, the source video and a first-frame mask without per-frame structural guidance (pose/depth), re-rendering the character through a unified token stream.",
+      "url": "https://github.com/Orange-3DV-Team/MoCha",
+      "owner": "Orange-3DV-Team",
+      "repo": "MoCha",
+      "categories": [
+        "video-character-consistency",
+        "video-video-to-video",
+        "video-video-editing",
+        "video-ai-video-generation"
+      ],
+      "types": [
+        "ai-model"
+      ],
+      "tags": [
+        "character-replacement",
+        "video-editing",
+        "cvpr-2026",
+        "video-generation",
+        "comfyui"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-337"
     }
   ]
 };
