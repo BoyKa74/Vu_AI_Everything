@@ -20555,6 +20555,994 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-337"
+    },
+    {
+      "name": "robotic",
+      "desc": "Repo GitHub đang hot hôm nay (Công cụ AI) · 805 sao.",
+      "descEn": "Block known Anthropic source networks",
+      "url": "https://github.com/LEXUGE/robotic",
+      "owner": "LEXUGE",
+      "repo": "robotic",
+      "categories": [
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "trending-day"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-338"
+    },
+    {
+      "name": "vector-search-rag-kit",
+      "desc": "Repo GitHub đang hot hôm nay (MCP Server, Kỹ năng AI, Tác nhân AI) · chủ đề: agent skills, ai agents, anthropic, cheerio, chrome extension mv3 · ngôn ngữ JavaScript · 371 sao.",
+      "descEn": "Hybrid Vector Search, Reranking, pgvector & Qdrant Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+      "url": "https://github.com/falconer1340/vector-search-rag-kit",
+      "owner": "falconer1340",
+      "repo": "vector-search-rag-kit",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-skill",
+        "ai-agent"
+      ],
+      "tags": [
+        "auto-trending",
+        "agent-skills",
+        "ai-agents",
+        "anthropic",
+        "cheerio",
+        "trending-day"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-339"
+    },
+    {
+      "name": "nextjs-app-router-kit",
+      "desc": "Repo GitHub đang hot hôm nay (MCP Server, Kỹ năng AI, Tác nhân AI) · chủ đề: agent skills, ai, ai agents, ai avatar video, ai image generation · ngôn ngữ JavaScript · 370 sao.",
+      "descEn": "Next.js App Router, Server Components & Edge Middleware Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.",
+      "url": "https://github.com/lock2049/nextjs-app-router-kit",
+      "owner": "lock2049",
+      "repo": "nextjs-app-router-kit",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "video-ai-video-generation"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-skill",
+        "ai-agent"
+      ],
+      "tags": [
+        "auto-trending",
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-avatar-video",
+        "trending-day"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-340"
+    },
+    {
+      "name": "blockchain-openai-api-kit",
+      "desc": "Repo GitHub đang hot hôm nay (MCP Server, Kỹ năng AI, Tác nhân AI) · chủ đề: agent skills, ai agents, anthropic, auth patterns, blockchain · ngôn ngữ JavaScript · 370 sao.",
+      "descEn": "Production Agent Skills for Blockchain & Openai Api Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "url": "https://github.com/butteremacs14/blockchain-openai-api-kit",
+      "owner": "butteremacs14",
+      "repo": "blockchain-openai-api-kit",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "developer-seo-geo-engineer"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-skill",
+        "ai-agent"
+      ],
+      "tags": [
+        "auto-trending",
+        "agent-skills",
+        "ai-agents",
+        "anthropic",
+        "auth-patterns",
+        "trending-day"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-341"
+    },
+    {
+      "name": "terminal-web-scraping-kit",
+      "desc": "Repo GitHub đang hot hôm nay (MCP Server, Kỹ năng AI, Tác nhân AI) · chủ đề: agent skills, ai agents, anthropic, claude code, claude skills · ngôn ngữ JavaScript · 370 sao.",
+      "descEn": "Production Agent Skills for Terminal & Web Scraping Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+      "url": "https://github.com/timeseriesbalancer7807/terminal-web-scraping-kit",
+      "owner": "timeseriesbalancer7807",
+      "repo": "terminal-web-scraping-kit",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-skill",
+        "ai-agent"
+      ],
+      "tags": [
+        "auto-trending",
+        "agent-skills",
+        "ai-agents",
+        "anthropic",
+        "claude-code",
+        "trending-day"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-342"
+    },
+    {
+      "name": "mitnc",
+      "desc": "Repo GitHub đang hot tuần này (Công cụ AI) · 18.677 sao.",
+      "descEn": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "url": "https://github.com/the-shop/mitnc",
+      "owner": "the-shop",
+      "repo": "mitnc",
+      "categories": [
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "trending-week"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-343"
+    },
+    {
+      "name": "bob",
+      "desc": "Repo GitHub đang hot tuần này (MCP Server, Tác nhân AI) · chủ đề: 3d, agents, ai agents, cad, llm tools · ngôn ngữ Python · 2.715 sao.",
+      "descEn": "3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.",
+      "url": "https://github.com/Bndrwe/bob",
+      "owner": "Bndrwe",
+      "repo": "bob",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "trending-week"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-344"
+    },
+    {
+      "name": "Anime-AI-Image-Video-Generator",
+      "desc": "Repo GitHub đang hot tuần này (API) · chủ đề: ai futa generator, ai futanari generator, ai girl, ai waifu, aigirl · ngôn ngữ Python · 2.086 sao.",
+      "descEn": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
+      "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
+      "owner": "julianpatrick73",
+      "repo": "Anime-AI-Image-Video-Generator",
+      "categories": [
+        "video-ai-video-generation",
+        "image-text-to-image",
+        "automation-browser-automation",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "api",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-girl",
+        "ai-waifu",
+        "trending-week"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-345"
+    },
+    {
+      "name": "opentv",
+      "desc": "Repo GitHub đang hot tuần này (MCP Server, Kỹ năng AI, Tác nhân AI) · chủ đề: agent skills, ai agents, ai video, claude code, codex · ngôn ngữ TypeScript · 1.957 sao.",
+      "descEn": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "url": "https://github.com/nexu-io/opentv",
+      "owner": "nexu-io",
+      "repo": "opentv",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "video-ai-video-generation"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-skill",
+        "ai-agent"
+      ],
+      "tags": [
+        "auto-trending",
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "claude-code",
+        "trending-week"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-346"
+    },
+    {
+      "name": "Uncensored-AI-Image-Video-Generator",
+      "desc": "Repo GitHub đang hot tuần này (API) · chủ đề: ai animation generator, ai chatbot, ai futa generator, ai futanari generator, ai generated futa · 1.897 sao.",
+      "descEn": "Uncensored AI image & video generator for adults (18+). Design a realistic or anime character, then get photos and short videos of them right in the chat. No GPU, no setup. Start free: https://dchai.in/g/github.com/sn",
+      "url": "https://github.com/kesnsandi/Uncensored-AI-Image-Video-Generator",
+      "owner": "kesnsandi",
+      "repo": "Uncensored-AI-Image-Video-Generator",
+      "categories": [
+        "automation-chatbot-development",
+        "video-ai-video-generation",
+        "image-text-to-image",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "api",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "ai-animation-generator",
+        "ai-chatbot",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "trending-week"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-347"
+    },
+    {
+      "name": "opengame",
+      "desc": "Repo GitHub đang hot tháng này (MCP Server, Kỹ năng AI, Tác nhân AI) · chủ đề: agent skills, ai agents, ai game generator, claude code, codex · ngôn ngữ TypeScript · 7.383 sao.",
+      "descEn": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
+      "url": "https://github.com/nexu-io/opengame",
+      "owner": "nexu-io",
+      "repo": "opengame",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "automation-chatbot-development"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-skill",
+        "ai-agent"
+      ],
+      "tags": [
+        "auto-trending",
+        "agent-skills",
+        "ai-agents",
+        "ai-game-generator",
+        "claude-code",
+        "trending-month"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-348"
+    },
+    {
+      "name": "papercraft",
+      "desc": "Repo GitHub đang hot tháng này (Kỹ năng AI, Tác nhân AI) · ngôn ngữ JavaScript · 5.072 sao.",
+      "descEn": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
+      "url": "https://github.com/xikhar/papercraft",
+      "owner": "xikhar",
+      "repo": "papercraft",
+      "categories": [
+        "automation-ai-agent-development",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-skill",
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "trending-month"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-349"
+    },
+    {
+      "name": "explainer-video",
+      "desc": "Repo GitHub đang hot tháng này (MCP Server, Kỹ năng AI, Tác nhân AI) · chủ đề: agent skills, claude code, claude skills, code animation, codex · ngôn ngữ HTML · 4.916 sao.",
+      "descEn": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "owner": "doorlessai",
+      "repo": "explainer-video",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "video-ai-video-generation"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-skill",
+        "ai-agent"
+      ],
+      "tags": [
+        "auto-trending",
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "code-animation",
+        "trending-month"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-350"
+    },
+    {
+      "name": "clipy",
+      "desc": "Repo GitHub đang hot tháng này (MCP Server, Tác nhân AI, Plugin) · chủ đề: agent readable, ai agents, ai screen recorder, arec, claude code · ngôn ngữ Rust · 4.905 sao.",
+      "descEn": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "owner": "clipy-recorder",
+      "repo": "clipy",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "video-ai-video-generation"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-agent",
+        "plugin"
+      ],
+      "tags": [
+        "auto-trending",
+        "agent-readable",
+        "ai-agents",
+        "ai-screen-recorder",
+        "arec",
+        "trending-month"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-351"
+    },
+    {
+      "name": "zword",
+      "desc": "Repo GitHub đang hot tháng này (Tác nhân AI) · ngôn ngữ Rust · 4.782 sao.",
+      "descEn": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "url": "https://github.com/sai2fast/zword",
+      "owner": "sai2fast",
+      "repo": "zword",
+      "categories": [
+        "automation-ai-agent-development",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "trending-month"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-352"
+    },
+    {
+      "name": "claw-code",
+      "desc": "Repo GitHub đang hot năm nay (Tác nhân AI) · ngôn ngữ Rust · 194.218 sao.",
+      "descEn": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "url": "https://github.com/ultraworkers/claw-code",
+      "owner": "ultraworkers",
+      "repo": "claw-code",
+      "categories": [
+        "automation-ai-agent-development",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "trending-year"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-353"
+    },
+    {
+      "name": "graphify",
+      "desc": "Repo GitHub đang hot năm nay (MCP Server, Kỹ năng AI, Tác nhân AI) · chủ đề: ai agents, antigravity, ast, claude code, code analysis · ngôn ngữ Python · 163.496 sao.",
+      "descEn": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "owner": "Graphify-Labs",
+      "repo": "graphify",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-skill",
+        "ai-agent"
+      ],
+      "tags": [
+        "auto-trending",
+        "ai-agents",
+        "antigravity",
+        "ast",
+        "claude-code",
+        "trending-year"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-354"
+    },
+    {
+      "name": "gstack",
+      "desc": "Repo GitHub đang hot năm nay (Kỹ năng AI, Tác nhân AI) · chủ đề: agent skills, ai agents, claude code, code review, codex · ngôn ngữ TypeScript · 145.240 sao.",
+      "descEn": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "url": "https://github.com/garrytan/gstack",
+      "owner": "garrytan",
+      "repo": "gstack",
+      "categories": [
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-skill",
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "code-review",
+        "trending-year"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-355"
+    },
+    {
+      "name": "VoiceStudio",
+      "desc": "Repo GitHub đang hot năm nay (Công cụ AI) · chủ đề: ai, audiobook, cuda, dubbing, elevenlabs alternative · ngôn ngữ Python · 132.708 sao.",
+      "descEn": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "owner": "debpalash",
+      "repo": "VoiceStudio",
+      "categories": [
+        "video-ai-video-generation",
+        "audio-voice-generation",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "trending-year"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-356"
+    },
+    {
+      "name": "taste-skill",
+      "desc": "Repo GitHub đang hot năm nay (Kỹ năng AI, Tác nhân AI) · chủ đề: agent skills, ai agents, anti slop, claude code, codex · ngôn ngữ JavaScript · 131.984 sao.",
+      "descEn": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "owner": "Leonxlnx",
+      "repo": "taste-skill",
+      "categories": [
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "automation-browser-automation",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-skill",
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "claude-code",
+        "trending-year"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-357"
     }
   ]
 };
