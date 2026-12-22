@@ -19212,6 +19212,60 @@ window.CATALOG = {
       "id": "res-310"
     },
     {
+      "name": "Google Scholar MCP",
+      "desc": "Máy chủ MCP lưu trữ trên Apify để tìm bài báo trên Google Scholar, lấy định dạng trích dẫn (MLA, APA, Chicago, BibTeX), hồ sơ tác giả với chỉ số h-index và i10-index, danh sách công bố, lịch sử trích dẫn theo bài và mạng lưới đồng tác giả, trả về dạng JSON cho trợ lý nghiên cứu và tổng quan tài liệu. Công cụ không chính thức, cần tài khoản Apify (có gói miễn phí), tính phí theo truy vấn.",
+      "descEn": "Hosted MCP server on Apify that searches Google Scholar papers and returns citation formats (MLA, APA, Chicago, BibTeX), author profiles with h-index and i10-index, an author's publications, per-article citation history and co-author networks as JSON, for research assistants and literature reviews. Unofficial; needs an Apify account (free plan available) and is billed per query.",
+      "url": "https://github.com/johnisanerd/alphaosint-mcp-servers/tree/main/servers/google-scholar",
+      "owner": "johnisanerd",
+      "repo": "alphaosint-mcp-servers",
+      "categories": [
+        "research-academic-research",
+        "research-literature-review",
+        "research-citation-management"
+      ],
+      "types": [
+        "mcp-server",
+        "api",
+        "ai-tool"
+      ],
+      "tags": [
+        "google-scholar",
+        "citations",
+        "academic",
+        "research",
+        "mcp"
+      ],
+      "meta": {
+        "pricing": "freemium",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "ide",
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "cursor",
+          "mcp"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-338"
+    },
+    {
       "name": "101-percent-of-astra-6.3",
       "desc": "Repo GitHub đang hot hôm nay (Tác nhân AI) · ngôn ngữ PowerShell · 898 sao.",
       "descEn": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
