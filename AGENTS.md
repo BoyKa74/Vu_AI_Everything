@@ -9,10 +9,10 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 Current state (December 2026):
 
 - 23 fields, 487 specialties (the taxonomy is intentionally larger than current coverage).
-- 358 resources.
+- 359 resources.
 - 25 resource types.
 - 13 filters.
-- 229 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
+- 228 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
 - Data lives in `assets/data.js`; the UI is `index.html` + `assets/styles.css` + `assets/app.js`.
 
 ## What the owner asked for (keep these decisions)
@@ -152,7 +152,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-20 — Messenger video batch.** Extracted shared post/video/reel links from the Facebook E2EE chat with Mai Văn Anh Vủ (Chrome AppleScript JS, read-only) and verified/added 5 GitHub repos: Awesome GameDev Agent Skills, MengTo Skills, Fast Anything, OpenCreator, Stickman Video Director, each with bilingual descriptions and full meta. Also curated the existing DeskDive entry (res-319) from the same batch (proper VI/EN description, computer-use categories, Linux/Windows/macOS platforms). Catalog now 336 resources / 487 specialties; 229 empty; validator passes. The plain-text "pi-refuseless" matches three same-named repos so it was left unresolved; two deleted chat messages were unreadable. No chat messages were sent or deleted.
 - **2026-12-20 — video character-replacement models.** Added Wan2.2-Animate-14B (in official Wan-Video/Wan2.2 repo, Apache-2.0) and MoCha (Orange-3DV-Team/MoCha, CVPR 2026, AGPL-3.0 model card) into video character consistency, video-to-video and editing specialties; enriched the existing VACE entry (res-218) with character/object replacement, reference image + source video + mask details. Catalog now 338 resources / 487 specialties; 229 empty; validator passes.
 - **Branch protection.** Enabled on `main`: pull request + 1 approval + Code Owners review + **Validate catalog** status check; force pushes and deletions blocked.
-- **Open data work.** 229/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
+- **Open data work.** 228/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 
 ## Roadmap
 
