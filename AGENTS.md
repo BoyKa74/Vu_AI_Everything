@@ -9,7 +9,7 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 Current state (December 2026):
 
 - 23 fields, 487 specialties (the taxonomy is intentionally larger than current coverage).
-- 359 resources.
+- 364 resources.
 - 25 resource types.
 - 13 filters.
 - 228 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
@@ -153,6 +153,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-20 — video character-replacement models.** Added Wan2.2-Animate-14B (in official Wan-Video/Wan2.2 repo, Apache-2.0) and MoCha (Orange-3DV-Team/MoCha, CVPR 2026, AGPL-3.0 model card) into video character consistency, video-to-video and editing specialties; enriched the existing VACE entry (res-218) with character/object replacement, reference image + source video + mask details. Catalog now 338 resources / 487 specialties; 229 empty; validator passes.
 - **2026-12-21 — Google Scholar MCP.** Merged PR #24 (hosted Apify MCP server returning Google Scholar papers, citation formats, author metrics, publication lists, citation history and co-author networks as JSON) into Research specialties. Security review: data-only, HTTPS GitHub subdirectory URL verified (200, content matches, repo MIT), no HTML/script/odd unicode, validator passes. Catalog now 339 resources / 487 specialties; 228 empty. Contributor johnisanerd already listed.
 - **2026-12-21 — trending sync PR #23.** Merged the second automation PR from `.github/workflows/trending-sync.yml`: 20 AI GitHub repos from the day/week/month/year lists. Conflict with PR #24 resolved on the `bot/trending-sync` branch by merging main and renumbering the 20 items to res-339..res-358 (PR #24 is res-338); static counts updated to 359. Final catalog 359 resources / 487 specialties; 228 empty; validator passes. Auto-selected names again include adult/NSFW-style repos (e.g. Uncensored-AI-Image-Video-Generator, Anime-AI-Image-Video-Generator); review future bot PRs.
+- **2026-12-21 — stickman skills batch.** Added 5 stick-figure video skills: Stickman Video (nispa/stickman-video, MIT, Remotion), Stick Figure Shorts (deenukhan/stick-figure-shorts; no license file, marked proprietary), Stick Motion (cafermutluozkan/stick-motion, MIT, FK/IK 2D rig), Stick Figure Explainer (thiernoyunus/stick-figure-explainer, MIT) and Stickman Animation Agent (chrisaswain/stickman-animation-agent, MIT per README). Stickman Video Director (doorlessai/stickman-video-director) was already present at res-335 from the Messenger batch. Catalog now 364 resources / 487 specialties; 228 empty; validator passes.
 - **Branch protection.** Enabled on `main`: pull request + 1 approval + Code Owners review + **Validate catalog** status check; force pushes and deletions blocked.
 - **Open data work.** 228/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 

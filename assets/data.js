@@ -21597,6 +21597,263 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-358"
+    },
+    {
+      "name": "Stickman Video",
+      "desc": "Agent skill mã nguồn mở (MIT) dựng video giải thích người que bằng Remotion từ chủ đề, kịch bản, file SRT hoặc link YouTube: nhân vật có keyframe, chu kỳ chạy/đi bộ, vệt chuyển động, tiêu đề động, hiệu ứng va chạm, thẻ chương và bong bóng thoại.",
+      "descEn": "Open-source Agent Skill (MIT) that builds stick-figure explainer videos with Remotion from a topic, script, SRT or YouTube link: posable character keyframes, walk/run cycles, smear trails, animated titles, impact effects, chapter cards and speech bubbles.",
+      "url": "https://github.com/nispa/stickman-video",
+      "owner": "nispa",
+      "repo": "stickman-video",
+      "categories": [
+        "video-explainer-video-creation",
+        "video-ai-animation",
+        "video-motion-graphics",
+        "video-subtitle-caption-generation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "stickman",
+        "remotion",
+        "explainer-video",
+        "animation",
+        "subtitles",
+        "claude-code"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-359"
+    },
+    {
+      "name": "Stick Figure Shorts",
+      "desc": "Claude Code skill tạo video kể chuyện người que ngắn 20–60 giây (16:9 hoặc 9:16): Claude viết truyện, ElevenLabs lồng tiếng và dựng từng khung hình bằng code với Remotion.",
+      "descEn": "Claude Code skill that makes 20–60 second stick-figure story videos (16:9 or 9:16): Claude writes the story, ElevenLabs voices it, and every frame is drawn in code with Remotion.",
+      "url": "https://github.com/deenukhan/stick-figure-shorts",
+      "owner": "deenukhan",
+      "repo": "stick-figure-shorts",
+      "categories": [
+        "video-short-form-video-creation",
+        "video-faceless-video-creation",
+        "video-ai-animation",
+        "video-explainer-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "stick-figure",
+        "shorts",
+        "storytelling",
+        "remotion",
+        "elevenlabs",
+        "claude-code"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-360"
+    },
+    {
+      "name": "Stick Motion",
+      "desc": "Agent skill tạo chuyển động nhân vật người que trong trình duyệt bằng bộ xương 2D có khớp: tay dùng FK, chân dùng IK với bàn chân bám đất, hỗ trợ đi bộ, chạy, vẫy tay, nhảy và xuất một file HTML + GSAP duy nhất.",
+      "descEn": "Agent skill for browser stick-figure character animation with a jointed 2D rig: FK arms, IK legs with foot-locked walk cycles, walking, running, waving and jumping; outputs a single HTML + GSAP file.",
+      "url": "https://github.com/cafermutluozkan/stick-motion",
+      "owner": "cafermutluozkan",
+      "repo": "stick-motion",
+      "categories": [
+        "video-ai-animation",
+        "video-motion-graphics",
+        "video-character-consistency"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "stick-figure",
+        "animation",
+        "motion",
+        "gsap",
+        "svg",
+        "agent-skill"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-361"
+    },
+    {
+      "name": "Stick Figure Explainer",
+      "desc": "Agent skill mã nguồn mở MIT biến chủ đề thành video giải thích người que có giọng đọc và phụ đề, cảnh vẽ tay có thể chỉnh sửa, xem trước trong trình duyệt và xuất MP4 dọc cho Reels/Shorts.",
+      "descEn": "Open-source Agent Skill (MIT) that turns a topic into a narrated stick-figure explainer video with captions, editable scenes, browser preview and vertical MP4 export for Reels/Shorts.",
+      "url": "https://github.com/thiernoyunus/stick-figure-explainer",
+      "owner": "thiernoyunus",
+      "repo": "stick-figure-explainer",
+      "categories": [
+        "video-explainer-video-creation",
+        "video-ai-animation",
+        "video-subtitle-caption-generation",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "stick-figure",
+        "explainer",
+        "captions",
+        "narration",
+        "reels",
+        "agent-skill"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-362"
+    },
+    {
+      "name": "Stickman Animation Agent",
+      "desc": "Pipeline agent tự động cho Claude Code CLI biến chủ đề thành video hoàn chỉnh có giọng đọc, nhân vật nhất quán, nhạc nền và phụ đề: HyperFrames SVG/GSAP render bằng Chrome headless, Gemini Media tạo nhạc/thumbnail và TTS local.",
+      "descEn": "Automated agent pipeline for Claude Code CLI that turns a topic into a complete narrated video with consistent characters, background music and subtitles: HyperFrames SVG/GSAP rendered via headless Chrome, Gemini Media for music/thumbnails and local TTS.",
+      "url": "https://github.com/chrisaswain/stickman-animation-agent",
+      "owner": "chrisaswain",
+      "repo": "stickman-animation-agent",
+      "categories": [
+        "video-faceless-video-creation",
+        "video-ai-animation",
+        "automation-agent-orchestration",
+        "video-subtitle-caption-generation"
+      ],
+      "types": [
+        "ai-agent",
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "stickman",
+        "animation",
+        "agent-pipeline",
+        "tts",
+        "subtitles",
+        "claude-code",
+        "hyperframes"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-363"
     }
   ]
 };
