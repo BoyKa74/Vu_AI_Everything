@@ -21854,6 +21854,810 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-363"
+    },
+    {
+      "name": "PS2",
+      "desc": "Skill Claude Code dựng cảnh game thời PS2 cho reel: đồ họa 3D độ phân giải thấp, nhân vật và xe low-poly, phố đêm neon ướt, sương dày, đường quét interlace và HUD game (radar, sao truy nã, MISSION PASSED).",
+      "descEn": "Claude Code skill that renders a PlayStation-2-era game scene for reels: soft low-res 3D, low-poly people and cars, wet neon streets, thick night fog, interlace lines and a game HUD (radar, wanted stars, MISSION PASSED).",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/ps2",
+      "owner": "artemnovitckii",
+      "repo": "claude-animation-skills",
+      "categories": [
+        "video-ai-animation",
+        "video-motion-graphics",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "game-style",
+        "ps2",
+        "threejs",
+        "hyperframes"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-364"
+    },
+    {
+      "name": "Sims",
+      "desc": "Skill dựng cảnh game mô phỏng đời sống kiểu The Sims 2004: ngôi nhà nhìn từ trên cắt bỏ tường, nhân vật hơi cứng, viên pha lê lơ lửng trên đầu, thanh nhu cầu xanh bóng và caption.",
+      "descEn": "Skill that renders a 2004 life-sim scene in The Sims style: cut-away house from above, slightly stiff game person, hovering crystal over the head, glossy blue need bars and captions.",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/sims",
+      "owner": "artemnovitckii",
+      "repo": "claude-animation-skills",
+      "categories": [
+        "video-ai-animation",
+        "video-motion-graphics",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "game-style",
+        "sims",
+        "threejs",
+        "hyperframes"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-365"
+    },
+    {
+      "name": "Roblox",
+      "desc": "Skill tạo hoạt hình 3D phong cách Roblox với nhân vật khối hộp, bề mặt nhựa bo tròn, mặt vẽ đơn giản, phòng sạch màu tươi và caption một từ cho reel.",
+      "descEn": "Skill that makes a Roblox-style 3D animation with blocky characters, soft rounded plastic, simple drawn faces, bright clean rooms and one-word captions for reels.",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/roblox",
+      "owner": "artemnovitckii",
+      "repo": "claude-animation-skills",
+      "categories": [
+        "video-ai-animation",
+        "video-motion-graphics",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "game-style",
+        "roblox",
+        "threejs",
+        "hyperframes"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-366"
+    },
+    {
+      "name": "Minecraft",
+      "desc": "Skill dựng công trình voxel kiểu Minecraft tự lắp từng khối (nhà cottage, ống khói, cửa sổ sáng đèn, khói bốc lên) cho video dọc.",
+      "descEn": "Skill that builds a Minecraft-style voxel scene block by block (a cottage assembling itself, chimney, lit windows, rising smoke) for vertical video.",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/minecraft",
+      "owner": "artemnovitckii",
+      "repo": "claude-animation-skills",
+      "categories": [
+        "video-ai-animation",
+        "video-motion-graphics",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "game-style",
+        "minecraft",
+        "voxel",
+        "hyperframes"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-367"
+    },
+    {
+      "name": "Low-Poly",
+      "desc": "Skill tạo hoạt hình 3D thời PS1/N64 với pixel thô, đỉnh hơi rung, dithering, ánh sáng ấm phẳng và caption vàng viền đen.",
+      "descEn": "Skill that makes a PS1/N64-era low-poly 3D animation with chunky pixels, wobbly vertices, dithering, flat warm lighting and yellow outlined captions.",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/low-poly",
+      "owner": "artemnovitckii",
+      "repo": "claude-animation-skills",
+      "categories": [
+        "video-ai-animation",
+        "video-motion-graphics",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "game-style",
+        "low-poly",
+        "threejs",
+        "hyperframes"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-368"
+    },
+    {
+      "name": "Vox",
+      "desc": "Skill dựng video giải thích phong cách Vox: bàn giấy thật, bản đồ giấy gấp, ảnh cắt halftone viền kéo, sợi len đỏ, nhãn màu và tiêu đề serif.",
+      "descEn": "Skill that makes a Vox-style paper-collage explainer shot: a real desk, folded paper map, halftone cut-outs with white scissor edges, red yarn, label strips and a serif headline.",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/vox",
+      "owner": "artemnovitckii",
+      "repo": "claude-animation-skills",
+      "categories": [
+        "video-explainer-video-creation",
+        "video-motion-graphics",
+        "video-ai-animation",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "explainer-style",
+        "vox",
+        "hyperframes"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-369"
+    },
+    {
+      "name": "Kurzgesagt",
+      "desc": "Skill dựng cảnh không gian phẳng kiểu Kurzgesagt cho reel: vũ trụ xanh tím, sao lấp lánh, hành tinh phẳng sáng một phía, nhãn bo tròn và caption trắng.",
+      "descEn": "Skill that renders a Kurzgesagt-style flat-vector space shot: navy-purple space, twinkling stars, flat planets lit from one side, rounded label tags and a white caption.",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/kurzgesagt",
+      "owner": "artemnovitckii",
+      "repo": "claude-animation-skills",
+      "categories": [
+        "video-explainer-video-creation",
+        "video-motion-graphics",
+        "video-ai-animation",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "explainer-style",
+        "kurzgesagt",
+        "hyperframes"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-370"
+    },
+    {
+      "name": "Stick Figure",
+      "desc": "Skill dựng reel giải thích người que 9:16 (30–45 giây) từ câu hỏi hoặc chủ đề: thế giới hoạt hình viền dày, nhân vật đầu trắng, camera chuyển động liên tục, chuyển cảnh whip, caption 1–2 từ kèm voiceover và timing.",
+      "descEn": "Skill that makes a 9:16 (30–45s) code-animated stick-figure explainer reel from a question or topic: thick-outline cartoon world, white-headed stick people, constant camera motion, whip transitions and 1–2 word captions with voiceover timings.",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/stick-figure",
+      "owner": "artemnovitckii",
+      "repo": "claude-animation-skills",
+      "categories": [
+        "video-explainer-video-creation",
+        "video-ai-animation",
+        "video-subtitle-caption-generation",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "explainer-style",
+        "stick-figure",
+        "captions",
+        "voiceover"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-371"
+    },
+    {
+      "name": "Zach 3D Films",
+      "desc": "Skill dựng video giải thích 'what if' hoạt hình 3D 9:16 hoàn toàn bằng code với three.js: nhân vật và đạo cụ thủ tục, hiệu ứng va chạm slow-motion, ripple lực đỏ kiểu Zack D. Films.",
+      "descEn": "Skill that makes a 9:16 3D cartoon 'what if' explainer short entirely in code with three.js: procedural cartoon people and props, slow-motion impacts and a red force-ripple overlay in the Zack D. Films style.",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/zach-3d-films",
+      "owner": "artemnovitckii",
+      "repo": "claude-animation-skills",
+      "categories": [
+        "video-explainer-video-creation",
+        "video-ai-animation",
+        "video-subtitle-caption-generation",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "explainer-style",
+        "zach-3d-films",
+        "threejs",
+        "voiceover"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-372"
+    },
+    {
+      "name": "Zach D Films",
+      "desc": "Cùng skill với /zach-3d-films (engine three.js, phong cách video 'what if' của Zack D. Films) nhưng có bộ cài PowerShell riêng cho Windows.",
+      "descEn": "The same skill as /zach-3d-films (three.js engine, Zack D. Films-style 'what if' cartoon explainer) with its own Windows PowerShell setup.",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/zach-d-films",
+      "owner": "artemnovitckii",
+      "repo": "claude-animation-skills",
+      "categories": [
+        "video-explainer-video-creation",
+        "video-ai-animation",
+        "video-subtitle-caption-generation",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "explainer-style",
+        "zach-d-films",
+        "threejs",
+        "windows"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-373"
+    },
+    {
+      "name": "Anthropic",
+      "desc": "Skill dựng phim giới thiệu yên tĩnh kiểu launch film của Anthropic: một đường chân trời cong đứng yên trên cùng pixel trong khi các thế giới cắt cảnh quanh nó và một lữ khách nhỏ tiếp tục bước.",
+      "descEn": "Skill that makes a quiet, film-like Anthropic launch-style intro: one curved horizon stays locked on the same pixels while whole worlds hard-cut around it and a tiny traveller keeps walking.",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/anthropic",
+      "owner": "artemnovitckii",
+      "repo": "claude-animation-skills",
+      "categories": [
+        "video-motion-graphics",
+        "video-product-video-creation",
+        "video-ai-animation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "minimal-style",
+        "anthropic",
+        "launch-film",
+        "hyperframes"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-374"
+    },
+    {
+      "name": "Dan Koe",
+      "desc": "Skill tạo hoạt hình line-art đen trắng tối giản kiểu Dan Koe: một chấm trắng trên nền đen mọc thành cây nét mảnh, mỗi bước tách hai nhánh, đầu nhánh sáng lên kèm vòng xung và tia lửa.",
+      "descEn": "Skill that makes Dan Koe style minimal black-and-white line art: one white dot on black grows into a hairline tree splitting at every step, tips lighting up with pulse rings and sparks.",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/dan-koe",
+      "owner": "artemnovitckii",
+      "repo": "claude-animation-skills",
+      "categories": [
+        "video-motion-graphics",
+        "video-ai-animation",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "minimal-style",
+        "dan-koe",
+        "line-art",
+        "hyperframes"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-375"
+    },
+    {
+      "name": "Minimalistic Graphics",
+      "desc": "Skill dựng hoạt hình line-art trắng đen tối giản: các bậc thang mảnh mọc lên, một chấm trắng nhảy qua, vòng orbit vẽ quanh đỉnh và một dòng chữ thường nhỏ phía trên.",
+      "descEn": "Skill that makes a minimal black-and-white line-art animation: thin outlined steps rise, a white dot hops up, an orbit draws around the top and one quiet lowercase line sits above.",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/minimalistic-graphics",
+      "owner": "artemnovitckii",
+      "repo": "claude-animation-skills",
+      "categories": [
+        "video-motion-graphics",
+        "video-ai-animation",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "minimal-style",
+        "minimalistic-graphics",
+        "line-art",
+        "hyperframes"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-376"
+    },
+    {
+      "name": "Graph",
+      "desc": "Skill dựng hoạt hình biểu đồ đường tối giản cho reel: đường vẽ dần trong khi con số lớn chạy theo đầu mút và dừng ở giá trị cuối (vd 0 → 100K followers).",
+      "descEn": "Skill that makes a minimal line-graph animation for reels: a smooth line draws itself while one big number counts up with the tip and lands on the final value (e.g. 0 to 100K followers).",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/graph",
+      "owner": "artemnovitckii",
+      "repo": "claude-animation-skills",
+      "categories": [
+        "video-motion-graphics",
+        "video-explainer-video-creation",
+        "data-data-visualization"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "data-product-style",
+        "graph",
+        "data-visualization",
+        "hyperframes"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-377"
+    },
+    {
+      "name": "Map Route",
+      "desc": "Skill dựng bản đồ thành phố 3D: tuyến đường tự vẽ từ điểm đầu đến điểm cuối, camera bám theo, ghim đỏ rơi xuống, thẻ ETA đếm ngược và thẻ điểm đến.",
+      "descEn": "Skill that makes a 3D city map animation: a coloured route draws itself from start to destination while the camera follows, a red pin drops, and ETA and destination cards animate.",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/map-route",
+      "owner": "artemnovitckii",
+      "repo": "claude-animation-skills",
+      "categories": [
+        "video-motion-graphics",
+        "video-ai-animation",
+        "video-explainer-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "data-product-style",
+        "map-route",
+        "threejs",
+        "hyperframes"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-378"
+    },
+    {
+      "name": "Breakdown",
+      "desc": "Skill dựng hoạt hình exploded-view 3D cho reel: chiếc điện thoại nổi trên nền studio tối tự tách từng lớp (kính, màn hình, khung, bo mạch, pin, nắp) kèm đường dóng và nhãn từng bộ phận.",
+      "descEn": "Skill that makes a 3D exploded-view animation for reels: a phone floats on a dark studio backdrop and comes apart layer by layer (glass, screen, frame, board, battery, back) with leader lines and labels.",
+      "url": "https://github.com/artemnovitckii/claude-animation-skills/tree/main/skills/breakdown",
+      "owner": "artemnovitckii",
+      "repo": "claude-animation-skills",
+      "categories": [
+        "video-motion-graphics",
+        "video-product-demo-video",
+        "video-ai-animation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "data-product-style",
+        "breakdown",
+        "exploded-view",
+        "hyperframes"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-379"
     }
   ]
 };
