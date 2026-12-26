@@ -9,7 +9,7 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 Current state (December 2026):
 
 - 23 fields, 487 specialties (the taxonomy is intentionally larger than current coverage).
-- 380 resources.
+- 394 resources.
 - 25 resource types.
 - 13 filters.
 - 227 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
@@ -155,6 +155,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-21 — trending sync PR #23.** Merged the second automation PR from `.github/workflows/trending-sync.yml`: 20 AI GitHub repos from the day/week/month/year lists. Conflict with PR #24 resolved on the `bot/trending-sync` branch by merging main and renumbering the 20 items to res-339..res-358 (PR #24 is res-338); static counts updated to 359. Final catalog 359 resources / 487 specialties; 228 empty; validator passes. Auto-selected names again include adult/NSFW-style repos (e.g. Uncensored-AI-Image-Video-Generator, Anime-AI-Image-Video-Generator); review future bot PRs.
 - **2026-12-21 — stickman skills batch.** Added 5 stick-figure video skills: Stickman Video (nispa/stickman-video, MIT, Remotion), Stick Figure Shorts (deenukhan/stick-figure-shorts; no license file, marked proprietary), Stick Motion (cafermutluozkan/stick-motion, MIT, FK/IK 2D rig), Stick Figure Explainer (thiernoyunus/stick-figure-explainer, MIT) and Stickman Animation Agent (chrisaswain/stickman-animation-agent, MIT per README). Stickman Video Director (doorlessai/stickman-video-director) was already present at res-335 from the Messenger batch. Catalog now 364 resources / 487 specialties; 228 empty; validator passes.
 - **2026-12-21 — animation skills batch (16).** Added 16 MIT Claude Code animation skills from artemnovitckii/claude-animation-skills, each with its own subdirectory URL and grouped by folder/tag: game-style (PS2, Sims, Roblox, Minecraft, Low-Poly), explainer-style (Vox, Kurzgesagt, Stick Figure, Zach 3D Films, Zach D Films), minimal-style (Anthropic, Dan Koe, Minimalistic Graphics) and data-product-style (Graph, Map Route, Breakdown). Categories span Visual Effects & Animation, Content Production, Product/Demo and Data Visualization. Catalog now 380 resources / 487 specialties; 227 empty; validator passes.
+- **2026-12-21 — mobile review skills batch.** Added 14 mobile app review/release entries: Play Policy Insights (official android/skills subdir, provider Google), App Store Review Skill (devsemih and ElxMaj variants), Google Play Store Toolkit, Awesome Mobile Agent Skills, Appstore Review Guard, App Store Preflight Skills, App Store Review Risk, Claude Code Apple Skills, Greenlight, StoreReady, Review Ready, gstack Mobile and SkillMe Skills. Existing entries Android Skills (res-026, contains Play Policy Insights), App Store Compliance (res-210), App Store Review Skill (safaiyeh, res-211) and Expo Skills (res-027) already covered. Catalog now 394 resources / 487 specialties; 227 empty; validator passes.
 - **Branch protection.** Enabled on `main`: pull request + 1 approval + Code Owners review + **Validate catalog** status check; force pushes and deletions blocked.
 - **Open data work.** 227/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 

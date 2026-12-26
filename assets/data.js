@@ -22658,6 +22658,721 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-379"
+    },
+    {
+      "name": "Play Policy Insights",
+      "desc": "Skill chính thức từ Google (trong repo android/skills) rà soát chính sách Google Play, quyền truy cập, bảo mật và Data Safety cho ứng dụng Android trước khi phát hành.",
+      "descEn": "Official Google skill (in the android/skills repo) that reviews Google Play policies, permissions, security and Data Safety for Android apps before release.",
+      "url": "https://github.com/android/skills/tree/main/play/play-policy-insights",
+      "owner": "android",
+      "repo": "skills",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-mobile-developer",
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "google-play",
+        "play-policy",
+        "android",
+        "compliance",
+        "review",
+        "agent-skills"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "google",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini",
+          "copilot"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-380"
+    },
+    {
+      "name": "App Store Review Skill (devsemih)",
+      "desc": "Plugin Claude Code kiểm tra ứng dụng iOS và Android theo App Review Guidelines của Apple và chính sách Google Play trước khi submit: soi file .ipa/.aab, áp dụng bản sửa an toàn và soạn thư trả lời khi bị từ chối.",
+      "descEn": "Claude Code plugin that checks iOS and Android apps against Apple's App Review Guidelines and Google Play policies before submission: inspects .ipa/.aab builds, applies safe fixes and drafts replies to rejections.",
+      "url": "https://github.com/devsemih/appstore-review-skill",
+      "owner": "devsemih",
+      "repo": "appstore-review-skill",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-mobile-developer",
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "app-store",
+        "google-play",
+        "ios",
+        "android",
+        "flutter",
+        "react-native",
+        "claude-code"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-381"
+    },
+    {
+      "name": "Google Play Store Toolkit",
+      "desc": "Plugin Claude Code gồm 8 agent chuyên trách rà soát mức độ sẵn sàng phát hành Google Play cho ứng dụng native Android (Kotlin/Java), React Native và Expo.",
+      "descEn": "Claude Code plugin with 8 specialized review agents that check Google Play Store readiness for native Android (Kotlin/Java), React Native and Expo apps.",
+      "url": "https://github.com/crgeee/google-playstore-toolkit",
+      "owner": "crgeee",
+      "repo": "google-playstore-toolkit",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-mobile-developer",
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "ai-skill",
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "google-play",
+        "android",
+        "review",
+        "compliance",
+        "react-native",
+        "expo",
+        "claude-code"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-382"
+    },
+    {
+      "name": "Awesome Mobile Agent Skills",
+      "desc": "Bộ 20 agent skill không phụ thuộc framework cho iOS, Android, Flutter, React Native và KMP: lập kế hoạch, kiến trúc, vòng đời ứng dụng, offline, kiểm thử, phát hành và vận hành.",
+      "descEn": "Collection of 20 framework-agnostic mobile agent skills for iOS, Android, Flutter, React Native and KMP covering planning, architecture, app lifecycle, offline, testing, release and operations.",
+      "url": "https://github.com/almasumdev/awesome-mobile-agent-skills",
+      "owner": "almasumdev",
+      "repo": "awesome-mobile-agent-skills",
+      "categories": [
+        "developer-mobile-developer",
+        "developer-mobile-app-deployment",
+        "developer-software-architect"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "mobile",
+        "agent-skills",
+        "ios",
+        "android",
+        "flutter",
+        "react-native",
+        "kmp"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini",
+          "copilot"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-383"
+    },
+    {
+      "name": "App Store Review Skill (ElxMaj)",
+      "desc": "Skill chỉ đọc cho Codex và Claude Code kiểm tra bản build iOS/iPadOS trước App Review, truy vết lỗi về đúng file và soạn thư trả lời khi bị từ chối.",
+      "descEn": "Read-only skill for Codex and Claude Code that checks iOS/iPadOS builds before App Review, traces issues to the files involved and drafts replies to rejections.",
+      "url": "https://github.com/ElxMaj/app-store-review-skill",
+      "owner": "ElxMaj",
+      "repo": "app-store-review-skill",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-mobile-developer",
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "app-store",
+        "ios",
+        "ipados",
+        "review",
+        "codex",
+        "claude-code"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "codex"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-384"
+    },
+    {
+      "name": "Appstore Review Guard",
+      "desc": "AI agent skill chạy các kiểm tra trước khi submit để phát hiện sớm các lỗi thường khiến Apple từ chối ứng dụng.",
+      "descEn": "AI agent skill that runs pre-submission checks to catch common App Store rejection patterns before submission.",
+      "url": "https://github.com/SethCalkins/appstore-review-guard",
+      "owner": "SethCalkins",
+      "repo": "appstore-review-guard",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "app-store",
+        "pre-submission",
+        "rejection",
+        "review",
+        "agent-skill"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-385"
+    },
+    {
+      "name": "App Store Preflight Skills",
+      "desc": "AI agent skill quét dự án iOS/macOS để tìm các mẫu lỗi có thể bị App Store từ chối trước khi submit.",
+      "descEn": "AI agent skill that scans iOS/macOS projects for App Store rejection patterns before submission.",
+      "url": "https://github.com/truongduy2611/app-store-preflight-skills",
+      "owner": "truongduy2611",
+      "repo": "app-store-preflight-skills",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-mobile-developer",
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "app-store",
+        "ios",
+        "macos",
+        "preflight",
+        "review",
+        "agent-skill"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "codex",
+          "cursor"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-386"
+    },
+    {
+      "name": "App Store Review Risk",
+      "desc": "Agent skill phát hiện nguy cơ bị App Store từ chối ngay trong repo Xcode và pull request, kiểm tra theo target, có dẫn chứng file và hỗ trợ GitHub Actions.",
+      "descEn": "Agent skill that catches likely App Store rejection risks in Xcode repositories and pull requests with target-aware, file-backed checks and GitHub Actions support.",
+      "url": "https://github.com/Kofiloski/app-store-review-risk",
+      "owner": "Kofiloski",
+      "repo": "app-store-review-risk",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "app-store",
+        "ios",
+        "macos",
+        "xcode",
+        "risk",
+        "github-actions"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-387"
+    },
+    {
+      "name": "Claude Code Apple Skills",
+      "desc": "Bộ Claude Code skill cho phát triển ứng dụng Apple (iOS, macOS, iPadOS, watchOS, visionOS): kiểm chứng sản phẩm, sinh code, tối ưu App Store (ASO) và hơn thế.",
+      "descEn": "Claude Code skills for Apple platform development (iOS, macOS, iPadOS, watchOS, visionOS): product validation, code generation, App Store optimization (ASO) and more.",
+      "url": "https://github.com/rshankras/claude-code-apple-skills",
+      "owner": "rshankras",
+      "repo": "claude-code-apple-skills",
+      "categories": [
+        "developer-mobile-developer",
+        "developer-mobile-app-deployment",
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "apple",
+        "ios",
+        "macos",
+        "swift",
+        "swiftui",
+        "claude-code",
+        "aso"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-388"
+    },
+    {
+      "name": "Greenlight",
+      "desc": "Trình quét tuân thủ trước khi submit cho App Store và Google Play: đọc source code, privacy manifest, Android manifest, Gradle, IPA/APK/AAB và metadata rồi đối chiếu guideline; chạy offline, không cần tài khoản.",
+      "descEn": "Pre-submission compliance scanner for the Apple App Store and Google Play: checks source code, privacy manifests, Android manifests, Gradle builds, IPA/APK/AAB binaries and metadata against review guidelines; offline, no account.",
+      "url": "https://github.com/RevylAI/greenlight",
+      "owner": "RevylAI",
+      "repo": "greenlight",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-mobile-developer",
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "compliance",
+        "app-store",
+        "google-play",
+        "cli",
+        "static-analysis",
+        "mobile"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli",
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-389"
+    },
+    {
+      "name": "StoreReady",
+      "desc": "Công cụ kiểm tra mức độ sẵn sàng phát hành cho ứng dụng mobile trên Google Play và Apple App Store trước khi submit.",
+      "descEn": "Pre-submission checkup tool for mobile apps on Google Play and the Apple App Store before release.",
+      "url": "https://github.com/MaTriXy/StoreReady",
+      "owner": "MaTriXy",
+      "repo": "StoreReady",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "mobile",
+        "compliance",
+        "pre-submission",
+        "google-play",
+        "app-store"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli",
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-390"
+    },
+    {
+      "name": "Review Ready",
+      "desc": "Plugin cho Claude Code, Cursor, Codex kèm CLI `review-ready` giúp audit ứng dụng theo chính sách Apple và Google, tìm lỗi có thể bị từ chối khi còn trong code.",
+      "descEn": "Plugin for Claude Code, Cursor and Codex plus a `review-ready` CLI that audits apps against Apple and Google policies, finding likely review rejections while still in code.",
+      "url": "https://github.com/manthanmk66/review-ready",
+      "owner": "manthanmk66",
+      "repo": "review-ready",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "ai-skill",
+        "plugin",
+        "github-repo"
+      ],
+      "tags": [
+        "app-store",
+        "google-play",
+        "review",
+        "cli",
+        "plugin",
+        "claude-code"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cli",
+          "ide",
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "codex",
+          "cursor"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-391"
+    },
+    {
+      "name": "gstack Mobile",
+      "desc": "Bản fork gstack của Garry Tan thêm hỗ trợ mobile: 5 skill cho vòng đời ứng dụng gồm khởi tạo dự án mobile, kiểm tra tuân thủ App Store/Google Play, build & submit lên TestFlight/Play Console và kiểm tra HIG/Material.",
+      "descEn": "Fork of Garry Tan's gstack adding mobile app support: five skills for the mobile lifecycle including project scaffolding, App Store/Google Play compliance checks, signed release builds submitted to TestFlight/Play Console and HIG/Material checks.",
+      "url": "https://github.com/OrenSegal/gstack-mobile",
+      "owner": "OrenSegal",
+      "repo": "gstack-mobile",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-mobile-developer"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "gstack",
+        "mobile",
+        "app-store",
+        "google-play",
+        "deployment",
+        "claude-code"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-392"
+    },
+    {
+      "name": "SkillMe Skills",
+      "desc": "Danh mục mở các skill Skill Me dưới dạng SKILL.md chuẩn MIT (482 skill), gồm các skill kiểm tra signing, versioning và release pipeline cho mobile; dùng được với Claude Code, Cursor, Gemini CLI và Codex.",
+      "descEn": "Open Skill Me catalog of portable MIT-licensed SKILL.md files (482 skills), including signing, versioning and release-pipeline checks for mobile; works with Claude Code, Cursor, Gemini CLI and Codex.",
+      "url": "https://github.com/SkillMedev/skills",
+      "owner": "SkillMedev",
+      "repo": "skills",
+      "categories": [
+        "developer-mobile-app-deployment",
+        "developer-mobile-developer",
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "skillme",
+        "skills-catalog",
+        "mobile",
+        "signing",
+        "versioning",
+        "release"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "codex",
+          "cursor",
+          "gemini"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-393"
     }
   ]
 };
