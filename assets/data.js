@@ -23373,6 +23373,262 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-393"
+    },
+    {
+      "name": "Animate",
+      "desc": "Claude Code skill làm hoạt hình procedural hoàn toàn bằng code trên một canvas: 7 style dựng sẵn (cut paper, crosshatch, riso, sketchbook, math, pixel, isometric) hoặc style mới đo từ ảnh/video tham chiếu; có check-in story, look và storyboard trước khi render MP4 bằng trình duyệt headless + ffmpeg.",
+      "descEn": "Claude Code skill for procedural animation in any style: short single-file canvas videos with 7 built-in looks (cut paper, crosshatch, riso, sketchbook, math, pixel, isometric) or a new look matched from references, with story, look and storyboard check-ins before rendering MP4 via headless Chromium and ffmpeg.",
+      "url": "https://github.com/cth9191/animate",
+      "owner": "cth9191",
+      "repo": "animate",
+      "categories": [
+        "video-ai-animation",
+        "video-explainer-video-creation",
+        "video-motion-graphics",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "animation-skill",
+        "claude-code",
+        "procedural-animation",
+        "canvas",
+        "explainer-video",
+        "ffmpeg"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-394"
+    },
+    {
+      "name": "OpenToonz",
+      "desc": "Phần mềm hoạt hình 2D mã nguồn mở đầy đủ từ DWANGO (dựa trên Toonz Studio): vẽ, cut-out, hoạt hình theo khung hình, compositing, hiệu ứng và render cho phim hoạt hình 2D.",
+      "descEn": "Open-source full-featured 2D animation software from DWANGO (based on Toonz Studio): drawing, cut-out animation, frame-by-frame animation, compositing, effects and rendering for 2D animation.",
+      "url": "https://github.com/opentoonz/opentoonz",
+      "owner": "opentoonz",
+      "repo": "opentoonz",
+      "categories": [
+        "animation-2d-animation",
+        "animation-character-animation",
+        "video-visual-effects-vfx"
+      ],
+      "types": [
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "2d-animation",
+        "animation",
+        "cut-out",
+        "toonz",
+        "open-source"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en",
+          "zh"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-395"
+    },
+    {
+      "name": "WanGP",
+      "desc": "Ứng dụng tạo sinh mã nguồn mở tất-cả-trong-một (trước là Wan2GP): chạy local với tối thiểu ~4 GB VRAM, hỗ trợ video, ảnh, nhạc, giọng nói, 3D và các model Minimax H3, LTX-2.3/2.5, Wan 2.1/2.2, Hunyuan Video, LTX Video, Flux, Qwen Image, Krea 2; có giao diện web, agent Deepy Prime và MCP.",
+      "descEn": "One-stop open-source generative app (formerly Wan2GP): runs locally with as little as ~4 GB VRAM and supports video, image, music, speech, 3D and models like Minimax H3, LTX-2.3/2.5, Wan 2.1/2.2, Hunyuan Video, LTX Video, Flux, Qwen Image and Krea 2, with a browser UI, Deepy Prime agent and MCP.",
+      "url": "https://github.com/deepbeepmeep/WanGP",
+      "owner": "deepbeepmeep",
+      "repo": "WanGP",
+      "categories": [
+        "video-ai-video-generation",
+        "video-text-to-video",
+        "image-text-to-image",
+        "audio-voice-generation"
+      ],
+      "types": [
+        "ai-platform",
+        "ai-tool"
+      ],
+      "tags": [
+        "video-generation",
+        "local-ai",
+        "low-vram",
+        "wan",
+        "ltx-2",
+        "hunyuan-video",
+        "flux"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "linux"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-396"
+    },
+    {
+      "name": "LTX-2",
+      "desc": "Gói suy luận Python chính thức và LoRA trainer cho LTX-2 — model nền tảng audio–video dựa trên DiT tạo video kèm âm thanh đồng bộ, độ trung thực cao.",
+      "descEn": "Official Python inference and LoRA trainer package for LTX-2, a DiT-based audio–video foundation model generating synchronized audio and video with high fidelity.",
+      "url": "https://github.com/Lightricks/LTX-2",
+      "owner": "Lightricks",
+      "repo": "LTX-2",
+      "categories": [
+        "video-ai-video-generation",
+        "video-text-to-video",
+        "video-image-to-video"
+      ],
+      "types": [
+        "ai-model",
+        "library"
+      ],
+      "tags": [
+        "ltx-2",
+        "video-generation",
+        "audio-video",
+        "lora",
+        "lightricks"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "advanced",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-397"
+    },
+    {
+      "name": "YouTube Agent Skill",
+      "desc": "11 Claude skill vận hành kênh YouTube: viết script theo 21 công thức hook kèm chấm điểm hook, lint tiêu đề + thumbnail như một cặp, phân tích retention để biết khán giả rời ở giây nào, tạo edit decision list từ transcript, tách Shorts từ video dài và nghiên cứu niche — không cần API key.",
+      "descEn": "Eleven Claude skills that run a YouTube channel: scripts from 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, retention analysis, an edit decision list from the transcript, finding Shorts inside long videos and niche research — no API key or signup.",
+      "url": "https://github.com/Jakeschincariol/youtube-agent-skill",
+      "owner": "Jakeschincariol",
+      "repo": "youtube-agent-skill",
+      "categories": [
+        "video-youtube-video-production",
+        "video-video-script-generation",
+        "video-video-analytics",
+        "video-video-thumbnail-generation",
+        "video-short-form-video-creation"
+      ],
+      "types": [
+        "ai-skill",
+        "github-repo"
+      ],
+      "tags": [
+        "youtube",
+        "agent-skills",
+        "script",
+        "retention",
+        "thumbnail",
+        "shorts",
+        "claude-code"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-398"
     }
   ]
 };
