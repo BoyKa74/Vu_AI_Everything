@@ -23629,6 +23629,62 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-398"
+    },
+    {
+      "name": "BulkPublish",
+      "desc": "Công cụ lên lịch và đăng bài lên 15 mạng xã hội từ một nơi, kèm MCP server để trợ lý AI soạn nháp, lên lịch, đăng bài và đọc số liệu phân tích. Có gói miễn phí.",
+      "descEn": "Schedules and publishes posts to 15 social networks from one place, with an MCP server that lets AI assistants draft, schedule and publish posts and read analytics. Free plan available.",
+      "url": "https://www.bulkpublish.com",
+      "owner": "bulkpublish",
+      "repo": "bulkpublish-ai-toolkit",
+      "categories": [
+        "social-social-media-manager",
+        "social-content-scheduling",
+        "social-automated-posting",
+        "social-social-media-analytics",
+        "social-social-media-content-planning",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-platform"
+      ],
+      "tags": [
+        "mcp",
+        "social-media",
+        "scheduling",
+        "publishing",
+        "analytics"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "BP"
+      },
+      "meta": {
+        "pricing": "freemium",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "web"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-419"
     }
   ]
 };
