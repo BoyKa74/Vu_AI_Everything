@@ -9,10 +9,10 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 Current state (December 2026):
 
 - 23 fields, 487 specialties (the taxonomy is intentionally larger than current coverage).
-- 399 resources.
+- 414 resources.
 - 25 resource types.
 - 13 filters.
-- 224 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
+- 223 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
 - Data lives in `assets/data.js`; the UI is `index.html` + `assets/styles.css` + `assets/app.js`.
 
 ## What the owner asked for (keep these decisions)
@@ -158,7 +158,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-21 — mobile review skills batch.** Added 14 mobile app review/release entries: Play Policy Insights (official android/skills subdir, provider Google), App Store Review Skill (devsemih and ElxMaj variants), Google Play Store Toolkit, Awesome Mobile Agent Skills, Appstore Review Guard, App Store Preflight Skills, App Store Review Risk, Claude Code Apple Skills, Greenlight, StoreReady, Review Ready, gstack Mobile and SkillMe Skills. Existing entries Android Skills (res-026, contains Play Policy Insights), App Store Compliance (res-210), App Store Review Skill (safaiyeh, res-211) and Expo Skills (res-027) already covered. Catalog now 394 resources / 487 specialties; 227 empty; validator passes.
 - **2026-12-21 — animation/video batch 2.** Added Animate (cth9191/animate, MIT; procedural canvas animation skill with 7 built-in styles), OpenToonz (opentoonz/opentoonz, open-source 2D animation software), WanGP (deepbeepmeep/WanGP, formerly Wan2GP; custom WanGP Community License 2.0, marked proprietary/source-available), LTX-2 (Lightricks/LTX-2, Apache-2.0 audio–video model + LoRA trainer) and YouTube Agent Skill (Jakeschincariol/youtube-agent-skill, MIT, 11 Claude YouTube channel skills). Catalog now 399 resources / 487 specialties; 224 empty; validator passes. Note: doorlessai/explainer-video is already res-351; other top repos from github.com/topics/explainer-video are not yet added.
 - **Branch protection.** Enabled on `main`: pull request + 1 approval + Code Owners review + **Validate catalog** status check; force pushes and deletions blocked.
-- **Open data work.** 224/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
+- **Open data work.** 223/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 
 ## Roadmap
 

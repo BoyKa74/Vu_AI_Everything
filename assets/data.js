@@ -23631,6 +23631,695 @@ window.CATALOG = {
       "id": "res-398"
     },
     {
+      "name": "not-just-x",
+      "desc": "Repo GitHub đang hot hôm nay (MCP Server, Kỹ năng AI, Tác nhân AI) · chủ đề: agent skills, ai writing, anti slop, chinese, claude code plugin · ngôn ngữ JavaScript · 631 sao.",
+      "descEn": "Anti-slop and humanizer skill for every medium, in English, Indonesian and Mandarin (beta). Detects machine-made habits, keeps facts and voice. No frontier model required.",
+      "url": "https://github.com/farrashaykar/not-just-x",
+      "owner": "farrashaykar",
+      "repo": "not-just-x",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "audio-voice-generation",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-skill",
+        "ai-agent"
+      ],
+      "tags": [
+        "auto-trending",
+        "agent-skills",
+        "ai-writing",
+        "anti-slop",
+        "chinese",
+        "trending-day"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-399"
+    },
+    {
+      "name": "daacoo",
+      "desc": "Repo GitHub đang hot hôm nay (Công cụ AI) · ngôn ngữ TypeScript · 208 sao.",
+      "descEn": "Realtime Voice AI with 100+ Models on Arduino ESP32 with Secure Websockets and Edge Functions for AI Toys, Companions, and Devices",
+      "url": "https://github.com/deepopen-com/daacoo",
+      "owner": "deepopen-com",
+      "repo": "daacoo",
+      "categories": [
+        "audio-voice-generation",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "trending-day"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "medium",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-400"
+    },
+    {
+      "name": "alma",
+      "desc": "Repo GitHub đang hot tuần này (Tác nhân AI) · ngôn ngữ Go · 7.628 sao.",
+      "descEn": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "url": "https://github.com/yetone/alma",
+      "owner": "yetone",
+      "repo": "alma",
+      "categories": [
+        "automation-ai-agent-development",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "trending-week"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-401"
+    },
+    {
+      "name": "blood-browser",
+      "desc": "Repo GitHub đang hot tuần này (MCP Server) · chủ đề: automation, blood, browser, cdp, headless browser · ngôn ngữ JavaScript · 4.047 sao.",
+      "descEn": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "url": "https://github.com/context-dot-dev/blood-browser",
+      "owner": "context-dot-dev",
+      "repo": "blood-browser",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-browser-automation",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "mcp-server",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "automation",
+        "blood",
+        "browser",
+        "cdp",
+        "trending-week"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-402"
+    },
+    {
+      "name": "omega",
+      "desc": "Repo GitHub đang hot tháng này (MCP Server, Tác nhân AI, Framework) · chủ đề: agent framework, ai agents, autonomous agents, mcp, multi agent · ngôn ngữ TypeScript · 7.176 sao.",
+      "descEn": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "url": "https://github.com/future-agi/omega",
+      "owner": "future-agi",
+      "repo": "omega",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-agent",
+        "framework"
+      ],
+      "tags": [
+        "auto-trending",
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "trending-month"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-403"
+    },
+    {
+      "name": "OpenUltron",
+      "desc": "Repo GitHub đang hot tháng này (Tác nhân AI) · chủ đề: ai agent, ai assistant, android, computer use, jarvis · ngôn ngữ Python · 5.804 sao.",
+      "descEn": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
+      "url": "https://github.com/codeWithNitish01/OpenUltron",
+      "owner": "codeWithNitish01",
+      "repo": "OpenUltron",
+      "categories": [
+        "automation-ai-agent-development",
+        "audio-voice-generation",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "ai-agent",
+        "ai-assistant",
+        "android",
+        "computer-use",
+        "trending-month"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-404"
+    },
+    {
+      "name": "awesome-claude-trading",
+      "desc": "Repo GitHub đang hot tháng này (Công cụ AI) · chủ đề: algorithmic trading, claude · ngôn ngữ Python · 4.852 sao.",
+      "descEn": "Curated list of awesome Claude trading resources.",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "owner": "RitOnchain",
+      "repo": "awesome-claude-trading",
+      "categories": [
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-tool",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "algorithmic-trading",
+        "claude",
+        "trending-month"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-405"
+    },
+    {
+      "name": "MRNote",
+      "desc": "Repo GitHub đang hot tháng này (MCP Server) · chủ đề: ai, app, crdt, docx, editor · ngôn ngữ TypeScript · 4.702 sao.",
+      "descEn": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "owner": "mrnote-ai",
+      "repo": "MRNote",
+      "categories": [
+        "automation-mcp-integration",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "mcp-server",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "ai",
+        "app",
+        "crdt",
+        "docx",
+        "trending-month"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-406"
+    },
+    {
+      "name": "nanolize",
+      "desc": "Repo GitHub đang hot tháng này (MCP Server, Tác nhân AI) · chủ đề: ai agents, claude code, code2video, codex, coding agents · ngôn ngữ Python · 4.323 sao.",
+      "descEn": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
+      "url": "https://github.com/NVlabs/nanolize",
+      "owner": "NVlabs",
+      "repo": "nanolize",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "automation-chatbot-development"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "ai-agents",
+        "claude-code",
+        "code2video",
+        "codex",
+        "trending-month"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-407"
+    },
+    {
+      "name": "caveman",
+      "desc": "Repo GitHub đang hot năm nay (Kỹ năng AI, Tác nhân AI) · chủ đề: ai, anthropic, caveman, claude, claude code · ngôn ngữ Go · 129.182 sao.",
+      "descEn": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "url": "https://github.com/JuliusBrussee/caveman",
+      "owner": "JuliusBrussee",
+      "repo": "caveman",
+      "categories": [
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-skill",
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "ai",
+        "anthropic",
+        "caveman",
+        "claude",
+        "trending-year"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-408"
+    },
+    {
+      "name": "Agent-Reach",
+      "desc": "Repo GitHub đang hot năm nay (MCP Server, Tác nhân AI, API) · chủ đề: agent infrastructure, ai agent, ai search, automation, bilibili · ngôn ngữ Python · 128.296 sao.",
+      "descEn": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "owner": "Panniantong",
+      "repo": "Agent-Reach",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "video-ai-video-generation"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-agent",
+        "api"
+      ],
+      "tags": [
+        "auto-trending",
+        "agent-infrastructure",
+        "ai-agent",
+        "ai-search",
+        "automation",
+        "trending-year"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-409"
+    },
+    {
+      "name": "agent-skills",
+      "desc": "Repo GitHub đang hot năm nay (Kỹ năng AI, Tác nhân AI) · chủ đề: agent skills, antigravity, claude code, codex, cursor · ngôn ngữ JavaScript · 127.147 sao.",
+      "descEn": "Production-grade engineering skills for AI coding agents.",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "owner": "addyosmani",
+      "repo": "agent-skills",
+      "categories": [
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-skill",
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "trending-year"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-410"
+    },
+    {
+      "name": "paperclip",
+      "desc": "Repo GitHub đang hot năm nay (MCP Server, Kỹ năng AI, Tác nhân AI) · chủ đề: acpx, agent orchestration, agent skills, agentic ai, ai agents · ngôn ngữ TypeScript · 124.968 sao.",
+      "descEn": "The open-source app everyone uses to manage agents at work",
+      "url": "https://github.com/paperclipai/paperclip",
+      "owner": "paperclipai",
+      "repo": "paperclip",
+      "categories": [
+        "automation-mcp-integration",
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-skill",
+        "ai-agent"
+      ],
+      "tags": [
+        "auto-trending",
+        "acpx",
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-ai",
+        "trending-year"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-411"
+    },
+    {
+      "name": "t3code",
+      "desc": "Repo GitHub đang hot năm nay (Tác nhân AI) · chủ đề: agent orchestration, agents, ai, chatgpt, claude · ngôn ngữ TypeScript · 115.226 sao.",
+      "descEn": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "url": "https://github.com/pingdotgg/t3code",
+      "owner": "pingdotgg",
+      "repo": "t3code",
+      "categories": [
+        "automation-ai-agent-development",
+        "automation-ai-coding-agents",
+        "developer-ai-engineer"
+      ],
+      "types": [
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "auto-trending",
+        "agent-orchestration",
+        "agents",
+        "ai",
+        "chatgpt",
+        "trending-year"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "any"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-412"
+    },
+    {
       "name": "BulkPublish",
       "desc": "Công cụ lên lịch và đăng bài lên 15 mạng xã hội từ một nơi, kèm MCP server để trợ lý AI soạn nháp, lên lịch, đăng bài và đọc số liệu phân tích. Có gói miễn phí.",
       "descEn": "Schedules and publishes posts to 15 social networks from one place, with an MCP server that lets AI assistants draft, schedule and publish posts and read analytics. Free plan available.",
@@ -23684,7 +24373,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-419"
+      "id": "res-413"
     }
   ]
 };
