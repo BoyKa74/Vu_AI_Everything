@@ -29,6 +29,13 @@ USER_AGENT = "ai-everything-trending-sync"
 PERIODS = [("day", 1), ("week", 7), ("month", 30), ("year", 365)]
 PERIOD_VI = {"day": "hôm nay", "week": "tuần này", "month": "tháng này", "year": "năm nay"}
 
+BLOCK_RE = re.compile(
+    r"\b(nsfw|porn\w*|xxx|hentai|futanari|futa|onlyfans|nude|nudes|nudi\w*|aimbot|wallhack|"
+    r"mod[\s-]?menu|jailbreak|anti[\s-]?detect\w*|keylogger|stealer|malware|phishing|"
+    r"fuck\w*|f-ck|sex)\b",
+    re.I,
+)
+
 AI_RE = re.compile(
     r"\b(ai|a\.i\.|artificial[\s-]intelligence|llm|llms|gpt|chatgpt|openai|anthropic|claude|gemini|copilot|"
     r"agent|agents|agentic|mcp|rag|embedding|embeddings|diffusion|flux|neural|machine[\s-]learning|"
@@ -68,6 +75,13 @@ def is_ai_repo(repo):
     return bool(AI_RE.search(repo_text(repo)))
 
 
+def is_blocked_repo(repo):
+    name = str(repo.get("name") or "")
+    if not name or name.startswith("."):
+        return True
+    return bool(BLOCK_RE.search(repo_text(repo)))
+
+
 def api_get_json(url):
     headers = {"Accept": "application/vnd.github+json", "User-Agent": USER_AGENT}
     if TOKEN:
@@ -90,6 +104,8 @@ def fetch_period(days):
     for repo in data.get("items", []):
         if len(matches) >= 30:
             break
+        if is_blocked_repo(repo):
+            continue
         if is_ai_repo(repo):
             matches.append(repo)
     return matches
