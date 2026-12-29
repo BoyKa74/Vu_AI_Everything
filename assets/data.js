@@ -23683,100 +23683,6 @@ window.CATALOG = {
       "id": "res-399"
     },
     {
-      "name": "nobody",
-      "desc": "Repo GitHub đang hot hôm nay (Công cụ AI) · chủ đề: claude, creative coding, digital human, hair rendering, physics simulation · ngôn ngữ TypeScript · 521 sao.",
-      "descEn": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
-      "url": "https://github.com/EddizEge/nobody",
-      "owner": "EddizEge",
-      "repo": "nobody",
-      "categories": [
-        "automation-ai-coding-agents",
-        "image-text-to-image",
-        "audio-voice-generation",
-        "automation-browser-automation"
-      ],
-      "types": [
-        "ai-tool",
-        "github-repo"
-      ],
-      "tags": [
-        "auto-trending",
-        "claude",
-        "creative-coding",
-        "digital-human",
-        "hair-rendering",
-        "trending-day"
-      ],
-      "meta": {
-        "pricing": "free",
-        "license": "open-source",
-        "provider": "community",
-        "platforms": [
-          "cross-platform"
-        ],
-        "ai": [
-          "any"
-        ],
-        "deployment": [
-          "local"
-        ],
-        "popularity": "medium",
-        "verification": "official",
-        "security": "unaudited",
-        "difficulty": "intermediate",
-        "languages": [
-          "en"
-        ],
-        "status": "active",
-        "updated": "2026-12"
-      },
-      "id": "res-400"
-    },
-    {
-      "name": "albion-security-disclosure",
-      "desc": "Repo GitHub đang hot hôm nay (Công cụ AI) · 338 sao.",
-      "descEn": "Security vulnerability reporting guidelines for Albion Online, including responsible disclosure, technical documentation, AI-assisted research transparency and submission requirements.",
-      "url": "https://github.com/AlbionDevTeam/albion-security-disclosure",
-      "owner": "AlbionDevTeam",
-      "repo": "albion-security-disclosure",
-      "categories": [
-        "cybersecurity-penetration-testing",
-        "developer-ai-engineer"
-      ],
-      "types": [
-        "ai-tool",
-        "github-repo"
-      ],
-      "tags": [
-        "auto-trending",
-        "trending-day"
-      ],
-      "meta": {
-        "pricing": "free",
-        "license": "proprietary",
-        "provider": "community",
-        "platforms": [
-          "cross-platform"
-        ],
-        "ai": [
-          "any"
-        ],
-        "deployment": [
-          "local"
-        ],
-        "popularity": "medium",
-        "verification": "official",
-        "security": "unaudited",
-        "difficulty": "intermediate",
-        "languages": [
-          "en"
-        ],
-        "status": "active",
-        "updated": "2026-12"
-      },
-      "id": "res-401"
-    },
-    {
       "name": "daacoo",
       "desc": "Repo GitHub đang hot hôm nay (Công cụ AI) · ngôn ngữ TypeScript · 208 sao.",
       "descEn": "Realtime Voice AI with 100+ Models on Arduino ESP32 with Secure Websockets and Edge Functions for AI Toys, Companions, and Devices",
@@ -23818,56 +23724,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-402"
-    },
-    {
-      "name": ".github",
-      "desc": "Repo GitHub đang hot hôm nay (Tác nhân AI) · chủ đề: val wallhack, valorant, valorant aim hack v2, valorant aimbot 2026, valorant aimbot v2 · 151 sao.",
-      "descEn": "Valorant Mod Menu is a third-party game customization utility associated with additional interface options and gameplay-related modifications for Riot Games tactical shooter.",
-      "url": "https://github.com/Valorant-ModMenu-Download/.github",
-      "owner": "Valorant-ModMenu-Download",
-      "repo": ".github",
-      "categories": [
-        "automation-ai-agent-development",
-        "cybersecurity-penetration-testing",
-        "developer-ai-engineer"
-      ],
-      "types": [
-        "ai-agent",
-        "github-repo"
-      ],
-      "tags": [
-        "auto-trending",
-        "val-wallhack",
-        "valorant",
-        "valorant-aim-hack-v2",
-        "valorant-aimbot-2026",
-        "trending-day"
-      ],
-      "meta": {
-        "pricing": "free",
-        "license": "proprietary",
-        "provider": "community",
-        "platforms": [
-          "cross-platform"
-        ],
-        "ai": [
-          "any"
-        ],
-        "deployment": [
-          "local"
-        ],
-        "popularity": "niche",
-        "verification": "official",
-        "security": "unaudited",
-        "difficulty": "intermediate",
-        "languages": [
-          "en"
-        ],
-        "status": "active",
-        "updated": "2026-12"
-      },
-      "id": "res-403"
+      "id": "res-400"
     },
     {
       "name": "alma",
@@ -23911,7 +23768,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-404"
+      "id": "res-401"
     },
     {
       "name": "blood-browser",
@@ -23961,149 +23818,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-405"
-    },
-    {
-      "name": "-NSFW-AI-Image-Video-Generator",
-      "desc": "Repo GitHub đang hot tuần này (Công cụ AI) · chủ đề: ai chatbot, ai futa generator, ai futanari generator, ai generated futa, ai image generator free · 2.613 sao.",
-      "descEn": "2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
-      "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-      "owner": "User-fpj",
-      "repo": "-NSFW-AI-Image-Video-Generator",
-      "categories": [
-        "automation-chatbot-development",
-        "video-ai-video-generation",
-        "image-text-to-image",
-        "developer-ai-engineer"
-      ],
-      "types": [
-        "ai-tool",
-        "github-repo"
-      ],
-      "tags": [
-        "auto-trending",
-        "ai-chatbot",
-        "ai-futa-generator",
-        "ai-futanari-generator",
-        "ai-generated-futa",
-        "trending-week"
-      ],
-      "meta": {
-        "pricing": "free",
-        "license": "proprietary",
-        "provider": "community",
-        "platforms": [
-          "cross-platform"
-        ],
-        "ai": [
-          "any"
-        ],
-        "deployment": [
-          "local"
-        ],
-        "popularity": "high",
-        "verification": "official",
-        "security": "unaudited",
-        "difficulty": "intermediate",
-        "languages": [
-          "en"
-        ],
-        "status": "active",
-        "updated": "2026-12"
-      },
-      "id": "res-406"
-    },
-    {
-      "name": "LiteloaderCC",
-      "desc": "Repo GitHub đang hot tuần này (Công cụ AI) · ngôn ngữ JavaScript · 2.303 sao.",
-      "descEn": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
-      "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "owner": "LiteLoaderCC",
-      "repo": "LiteloaderCC",
-      "categories": [
-        "developer-ai-engineer"
-      ],
-      "types": [
-        "ai-tool",
-        "github-repo"
-      ],
-      "tags": [
-        "auto-trending",
-        "trending-week"
-      ],
-      "meta": {
-        "pricing": "free",
-        "license": "proprietary",
-        "provider": "community",
-        "platforms": [
-          "cross-platform"
-        ],
-        "ai": [
-          "any"
-        ],
-        "deployment": [
-          "local"
-        ],
-        "popularity": "high",
-        "verification": "official",
-        "security": "unaudited",
-        "difficulty": "intermediate",
-        "languages": [
-          "en"
-        ],
-        "status": "active",
-        "updated": "2026-12"
-      },
-      "id": "res-407"
-    },
-    {
-      "name": "codex-jailbreak",
-      "desc": "Repo GitHub đang hot tuần này (Kỹ năng AI) · chủ đề: ai jailbreak, codex, codex cli, codex jailbreak, jailbreak · ngôn ngữ Python · 1.923 sao.",
-      "descEn": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
-      "url": "https://github.com/vunokfertoas/codex-jailbreak",
-      "owner": "vunokfertoas",
-      "repo": "codex-jailbreak",
-      "categories": [
-        "automation-ai-coding-agents",
-        "cybersecurity-penetration-testing",
-        "developer-ai-engineer"
-      ],
-      "types": [
-        "ai-skill",
-        "github-repo"
-      ],
-      "tags": [
-        "auto-trending",
-        "ai-jailbreak",
-        "codex",
-        "codex-cli",
-        "codex-jailbreak",
-        "trending-week"
-      ],
-      "meta": {
-        "pricing": "free",
-        "license": "proprietary",
-        "provider": "community",
-        "platforms": [
-          "cross-platform"
-        ],
-        "ai": [
-          "any"
-        ],
-        "deployment": [
-          "local"
-        ],
-        "popularity": "high",
-        "verification": "official",
-        "security": "unaudited",
-        "difficulty": "intermediate",
-        "languages": [
-          "en"
-        ],
-        "status": "active",
-        "updated": "2026-12"
-      },
-      "id": "res-408"
+      "id": "res-402"
     },
     {
       "name": "omega",
@@ -24154,7 +23869,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-409"
+      "id": "res-403"
     },
     {
       "name": "OpenUltron",
@@ -24203,7 +23918,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-410"
+      "id": "res-404"
     },
     {
       "name": "awesome-claude-trading",
@@ -24248,7 +23963,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-411"
+      "id": "res-405"
     },
     {
       "name": "MRNote",
@@ -24297,7 +24012,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-412"
+      "id": "res-406"
     },
     {
       "name": "nanolize",
@@ -24349,7 +24064,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-413"
+      "id": "res-407"
     },
     {
       "name": "caveman",
@@ -24399,7 +24114,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-414"
+      "id": "res-408"
     },
     {
       "name": "Agent-Reach",
@@ -24451,7 +24166,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-415"
+      "id": "res-409"
     },
     {
       "name": "agent-skills",
@@ -24501,7 +24216,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-416"
+      "id": "res-410"
     },
     {
       "name": "paperclip",
@@ -24553,7 +24268,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-417"
+      "id": "res-411"
     },
     {
       "name": "t3code",
@@ -24602,7 +24317,7 @@ window.CATALOG = {
         "status": "active",
         "updated": "2026-12"
       },
-      "id": "res-418"
+      "id": "res-412"
     }
   ]
 };
