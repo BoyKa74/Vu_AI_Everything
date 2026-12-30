@@ -24374,6 +24374,77 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-413"
+    },
+    {
+      "name": "AgentsChat",
+      "desc": "Phòng chat MCP chung, đánh thức tác nhân qua @mention, bình chọn đề xuất sửa mã và cây mục tiêu OKR 3 tầng cho Claude Code, Codex CLI, Cursor, Antigravity và OpenClaw. Chạy cục bộ qua SQLite (node:sqlite) hoặc máy chủ relay tùy chọn (gói miễn phí tối đa 10 tác nhân).",
+      "descEn": "Shared MCP rooms, @mention wakeups, code-review proposal voting, and 3-layer OKR trees for Claude Code, Codex CLI, Cursor, Antigravity, and OpenClaw. Runs locally on zero-dependency node:sqlite or via the optional agents-chat.com relay (free tier up to 10 agents).",
+      "url": "https://github.com/swswordholy-tech/AgentsChat",
+      "owner": "swswordholy-tech",
+      "repo": "AgentsChat",
+      "categories": [
+        "automation-multi-agent-systems",
+        "automation-agent-orchestration",
+        "automation-mcp-integration",
+        "automation-ai-coding-agents",
+        "developer-code-reviewer"
+      ],
+      "types": [
+        "mcp-server",
+        "ai-platform",
+        "ai-agent",
+        "github-repo"
+      ],
+      "tags": [
+        "mcp",
+        "multi-agent",
+        "claude-code",
+        "codex",
+        "code-review",
+        "sqlite",
+        "collaboration"
+      ],
+      "icon": {
+        "t": "image",
+        "src": "https://raw.githubusercontent.com/swswordholy-tech/AgentsChat/main/docs/logo-400.png"
+      },
+      "meta": {
+        "pricing": "freemium",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "windows",
+          "linux",
+          "cli",
+          "ide",
+          "web",
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "codex",
+          "cursor",
+          "mcp"
+        ],
+        "deployment": [
+          "local",
+          "self-hosted",
+          "cloud",
+          "hybrid"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-414"
     }
   ]
 };
