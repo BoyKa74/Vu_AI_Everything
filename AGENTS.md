@@ -9,10 +9,10 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 Current state (December 2026):
 
 - 23 fields, 487 specialties (the taxonomy is intentionally larger than current coverage).
-- 414 resources.
+- 416 resources.
 - 25 resource types.
 - 13 filters.
-- 223 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
+- 222 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
 - Data lives in `assets/data.js`; the UI is `index.html` + `assets/styles.css` + `assets/app.js`.
 
 ## What the owner asked for (keep these decisions)
@@ -160,7 +160,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-29 — trending sync PR #25.** Merged the third automation PR after curating: removed 6 unsafe/off-topic auto-selected entries (`.github` Valorant mod-menu/aimbot repo, `-NSFW-AI-Image-Video-Generator`, `LiteloaderCC` anti-detection plugin, `codex-jailbreak`, `nobody`, `albion-security-disclosure`); kept 14 valid AI repos renumbered res-399..res-412. Added `BLOCK_RE` filter to `scripts/sync_trending.py` (skips NSFW/porn, aimbot/wallhack/mod-menu, jailbreak, anti-detection, malware/keylogger/stealer/phishing, profanity and dot-prefixed repo names) so future sync PRs skip them. Catalog was 413 resources / 224 empty after this PR.
 - **2026-12-29 — BulkPublish.** Merged PR #26 (BulkPublish, social media scheduler/publisher for 15 networks with MCP server and analytics, freemium) into Social Media Management and MCP Integration. Security review: data-only, website URL live (200, title/meta match), owner/repo bulkpublish/bulkpublish-ai-toolkit exists, no HTML/script/odd unicode, validator passes. Conflict with PR #25 resolved on the contributor branch by merging main and renumbering the id to res-413; static counts updated to 414. Catalog now 414 resources / 487 specialties; 223 empty. Contributor azeemkafridi added to the README thank-you list.
 - **Branch protection.** Enabled on `main`: pull request + 1 approval + Code Owners review + **Validate catalog** status check; force pushes and deletions blocked.
-- **Open data work.** 223/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
+- **Open data work.** 222/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 
 ## Roadmap
 
