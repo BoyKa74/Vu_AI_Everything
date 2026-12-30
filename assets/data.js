@@ -24374,6 +24374,59 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-413"
+    },
+    {
+      "name": "Altworthy MCP",
+      "desc": "Tìm dịch vụ thay thế các ứng dụng của Big Tech như Gmail. So sánh chủ sở hữu, giá và giấy phép của tối đa bốn sản phẩm kèm nguồn có ghi ngày.",
+      "descEn": "Find alternatives to Big Tech apps such as Gmail. Compare ownership, prices and licenses for up to four products with dated sources.",
+      "url": "https://github.com/robertkeus/altworthy-mcp",
+      "owner": "robertkeus",
+      "repo": "altworthy-mcp",
+      "categories": [
+        "business-competitive-intelligence",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "mcp-server"
+      ],
+      "tags": [
+        "mcp",
+        "software",
+        "alternatives",
+        "ownership",
+        "licensing"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "A"
+      },
+      "meta": {
+        "pricing": "free",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "cross-platform"
+        ],
+        "ai": [
+          "mcp",
+          "claude",
+          "codex",
+          "gemini"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unknown",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-414"
     }
   ]
 };
