@@ -34,6 +34,11 @@ REMEMBERED = [
         "html_url": "https://github.com/ij8055563-wq",
         "avatar_url": "https://avatars.githubusercontent.com/u/363346191?v=4",
     },
+    {
+        "login": "pluginmd",
+        "html_url": "https://github.com/pluginmd",
+        "avatar_url": "https://avatars.githubusercontent.com/u/249755733?v=4",
+    },
 ]
 
 
