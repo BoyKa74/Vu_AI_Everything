@@ -24566,6 +24566,77 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-416"
+    },
+    {
+      "name": "FFmpeg Skill",
+      "desc": "Skill video mã nguồn mở (MIT, Rust) cho AI agent chỉnh video local bằng FFmpeg: cắt ghép, bỏ khoảng lặng, phụ đề động, chuyển ngang sang dọc 9:16, chống rung, chỉnh màu, khử nhiễu, lọc ồn và chuẩn hóa âm lượng. Hơn 40 công cụ, tự kiểm tra thông số trước/sau khi sửa, có MCP server (4 tool) và tùy chọn Whisper local để nhận diện lời nói; dùng với Claude Code, Codex, Cursor, Gemini CLI và Copilot.",
+      "descEn": "Open-source (MIT, Rust) video editing skill that lets AI agents cut, caption and finish videos locally with FFmpeg: trim, remove silences and filler words, dynamic subtitles, reframe landscape to vertical 9:16, stabilize, color grade, denoise, clean audio and normalize loudness. 40+ tools, before/after checks, a 4-tool MCP server and optional local Whisper transcription; works with Claude Code, Codex, Cursor, Gemini CLI and Copilot.",
+      "url": "https://github.com/kajisho5/ffmpeg-skill",
+      "owner": "kajisho5",
+      "repo": "ffmpeg-skill",
+      "categories": [
+        "video-video-editing",
+        "video-automatic-video-cutting",
+        "video-subtitle-caption-generation",
+        "video-video-reframing",
+        "video-video-color-grading",
+        "video-video-stabilization",
+        "video-video-denoising",
+        "video-motion-graphics",
+        "video-short-form-video-creation",
+        "video-podcast-video-production",
+        "video-video-compression",
+        "audio-audio-editing",
+        "audio-noise-removal",
+        "audio-audio-mastering",
+        "automation-mcp-integration"
+      ],
+      "types": [
+        "ai-skill",
+        "mcp-server",
+        "github-repo"
+      ],
+      "tags": [
+        "ffmpeg",
+        "video-editing",
+        "captions",
+        "subtitles",
+        "mcp",
+        "local-first",
+        "whisper",
+        "skill"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "windows",
+          "macos",
+          "linux"
+        ],
+        "ai": [
+          "claude",
+          "codex",
+          "cursor",
+          "gemini",
+          "copilot",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "high",
+        "verification": "community",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-417"
     }
   ]
 };

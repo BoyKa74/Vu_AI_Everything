@@ -9,10 +9,10 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 Current state (December 2026):
 
 - 23 fields, 487 specialties (the taxonomy is intentionally larger than current coverage).
-- 417 resources.
+- 418 resources.
 - 25 resource types.
 - 13 filters.
-- 221 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
+- 217 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
 - Data lives in `assets/data.js`; the UI is `index.html` + `assets/styles.css` + `assets/app.js`.
 
 ## What the owner asked for (keep these decisions)
@@ -163,7 +163,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-30 — Altworthy MCP.** Merged PR #28 (Altworthy MCP, find alternatives to Big Tech apps and compare ownership, prices and licenses for up to four products with dated sources) into competitive intelligence and MCP Integration. Security review: data-only, no HTML/script/odd unicode, GitHub repo robertkeus/altworthy-mcp verified (proprietary/no license, description matches, homepage altworthy.com/agents), validator passes. Conflict with PR #27 resolved on the contributor branch by merging main and renumbering the id to res-415; static counts updated to 416. Catalog now 416 resources / 487 specialties; 222 empty. Contributor robertkeus added to the README thank-you list.
 - **2026-12-31 — MartLLM.** Merged PR #29 (MartLLM, remote MCP server + one API key for video/image/music/speech/text models on a prepaid balance with free quote tool, max_cost guard and keyless /mcp/public pricing endpoint) into video/image/audio generation and MCP Integration. Security review: data-only + static counts, no HTML/script/odd unicode, repository AL-Global-Org/martllm verified (MIT, description matches; hosted service paid/proprietary), validator passes. Catalog now 417 resources / 487 specialties; 221 empty. Contributor al-global-tech added to the README thank-you list. Note: Eliottdupuy renamed to kleap-team; unavailable pluginmd retained via the script's REMEMBERED list.
 - **Branch protection.** Enabled on `main`: pull request + 1 approval + Code Owners review + **Validate catalog** status check; force pushes and deletions blocked.
-- **Open data work.** 221/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
+- **Open data work.** 217/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 
 ## Roadmap
 
