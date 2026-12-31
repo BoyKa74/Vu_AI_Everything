@@ -24498,6 +24498,74 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-415"
+    },
+    {
+      "name": "MartLLM",
+      "desc": "Máy chủ MCP từ xa và một khóa API cho các mô hình tạo video, hình ảnh, nhạc, giọng nói và văn bản, dùng chung một số dư trả trước. Công cụ quote miễn phí báo giá một yêu cầu trước khi chạy, và max_cost từ chối mọi tác vụ có thể tốn hơn mức đặt. Điểm cuối /mcp/public không cần khóa để xem mô hình và giá.",
+      "descEn": "Remote MCP server and one API key for video, picture, music, speech and text models on one prepaid balance. The free quote tool prices a request before it runs, and max_cost refuses any job that would cost more. A keyless /mcp/public endpoint reads the models and prices.",
+      "url": "https://github.com/AL-Global-Org/martllm",
+      "owner": "AL-Global-Org",
+      "repo": "martllm",
+      "categories": [
+        "video-ai-video-generation",
+        "video-text-to-video",
+        "video-image-to-video",
+        "image-text-to-image",
+        "image-image-editing",
+        "audio-music-generation",
+        "audio-text-to-speech",
+        "automation-mcp-integration",
+        "automation-api-automation",
+        "developer-api-developer"
+      ],
+      "types": [
+        "mcp-server",
+        "api",
+        "ai-platform",
+        "github-repo"
+      ],
+      "tags": [
+        "mcp",
+        "video-generation",
+        "image-generation",
+        "text-to-speech",
+        "music-generation",
+        "api",
+        "claude"
+      ],
+      "icon": {
+        "t": "letter",
+        "text": "M"
+      },
+      "meta": {
+        "pricing": "paid",
+        "license": "proprietary",
+        "provider": "community",
+        "platforms": [
+          "web",
+          "cross-platform"
+        ],
+        "ai": [
+          "any",
+          "claude",
+          "codex",
+          "cursor",
+          "mcp"
+        ],
+        "deployment": [
+          "cloud"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "beginner",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-416"
     }
   ]
 };

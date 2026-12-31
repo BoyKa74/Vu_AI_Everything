@@ -9,10 +9,10 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 Current state (December 2026):
 
 - 23 fields, 487 specialties (the taxonomy is intentionally larger than current coverage).
-- 416 resources.
+- 417 resources.
 - 25 resource types.
 - 13 filters.
-- 222 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
+- 221 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
 - Data lives in `assets/data.js`; the UI is `index.html` + `assets/styles.css` + `assets/app.js`.
 
 ## What the owner asked for (keep these decisions)
@@ -162,7 +162,7 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-30 — AgentsChat.** Merged PR #27 (AgentsChat, shared MCP rooms with @mention wakes, code-review proposal voting and 3-layer OKR trees for Claude Code, Codex CLI, Cursor, Antigravity and OpenClaw; local node:sqlite or optional relay, freemium) into multi-agent, orchestration, MCP and code review specialties. Security review: data-only + static count updates, no HTML/script/odd unicode, GitHub repo verified Apache-2.0, icon PNG URL live (200 image/png), validator passes. Catalog now 415 resources / 487 specialties; 223 empty. Contributor swswordholy-tech added to the README thank-you list.
 - **2026-12-30 — Altworthy MCP.** Merged PR #28 (Altworthy MCP, find alternatives to Big Tech apps and compare ownership, prices and licenses for up to four products with dated sources) into competitive intelligence and MCP Integration. Security review: data-only, no HTML/script/odd unicode, GitHub repo robertkeus/altworthy-mcp verified (proprietary/no license, description matches, homepage altworthy.com/agents), validator passes. Conflict with PR #27 resolved on the contributor branch by merging main and renumbering the id to res-415; static counts updated to 416. Catalog now 416 resources / 487 specialties; 222 empty. Contributor robertkeus added to the README thank-you list.
 - **Branch protection.** Enabled on `main`: pull request + 1 approval + Code Owners review + **Validate catalog** status check; force pushes and deletions blocked.
-- **Open data work.** 222/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
+- **Open data work.** 221/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 
 ## Roadmap
 
