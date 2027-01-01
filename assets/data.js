@@ -24637,6 +24637,72 @@ window.CATALOG = {
         "updated": "2026-12"
       },
       "id": "res-417"
+    },
+    {
+      "name": "Voice Studio Pro Max",
+      "desc": "Ứng dụng desktop mã nguồn mở (Apache-2.0, Tauri + Rust) thay thế ElevenLabs, chạy local/offline: nhân bản giọng, tạo giọng từ mô tả, lồng tiếng video theo SRT, làm audiobook có chương, chuyển giọng nói thành văn bản và tạo nhạc. 70 model cài 1-click (52 TTS, 13 STT, 3 nhạc, 1 tách nhạc, 1 đổi giọng), 215+ giọng mẫu, 600+ ngôn ngữ và 11 worker Rust native gồm TinyASR (tới 155× realtime, tiếng Việt tốt); kèm REST API tương thích OpenAI, MCP server và chế độ chạy nền tray.",
+      "descEn": "Open-source (Apache-2.0, Tauri + Rust) local-first ElevenLabs alternative desktop app: clone voices, design personas from text, dub videos from SRT, make chaptered audiobooks, transcribe long media and generate music. 70 one-click models (52 TTS, 13 STT, 3 music, 1 stem separation, 1 voice conversion), 215+ preset voices, 600+ languages and 11 native Rust workers including TinyASR (up to 155× realtime, strong Vietnamese); plus OpenAI-compatible REST API, native MCP server and background tray mode.",
+      "url": "https://github.com/nasa8x/voice-studio",
+      "owner": "nasa8x",
+      "repo": "voice-studio",
+      "categories": [
+        "audio-text-to-speech",
+        "audio-speech-to-text",
+        "audio-voice-cloning",
+        "audio-voice-generation",
+        "audio-voice-changing",
+        "audio-music-generation",
+        "audio-audio-separation",
+        "audio-audiobook-production",
+        "audio-voiceover-production",
+        "audio-audio-dubbing",
+        "video-video-dubbing",
+        "automation-mcp-integration",
+        "automation-api-automation",
+        "developer-api-developer"
+      ],
+      "types": [
+        "ai-tool",
+        "mcp-server",
+        "github-repo"
+      ],
+      "tags": [
+        "voice-cloning",
+        "tts",
+        "stt",
+        "local-first",
+        "mcp",
+        "dubbing",
+        "audiobook",
+        "rust"
+      ],
+      "meta": {
+        "pricing": "free",
+        "license": "open-source",
+        "provider": "community",
+        "platforms": [
+          "macos",
+          "windows",
+          "linux"
+        ],
+        "ai": [
+          "any",
+          "mcp"
+        ],
+        "deployment": [
+          "local"
+        ],
+        "popularity": "niche",
+        "verification": "official",
+        "security": "unaudited",
+        "difficulty": "intermediate",
+        "languages": [
+          "en"
+        ],
+        "status": "active",
+        "updated": "2026-12"
+      },
+      "id": "res-418"
     }
   ]
 };

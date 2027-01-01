@@ -9,10 +9,10 @@ AI Everything is a **static, open catalog of AI resources** for 23 fields. It is
 Current state (December 2026):
 
 - 23 fields, 487 specialties (the taxonomy is intentionally larger than current coverage).
-- 418 resources.
+- 419 resources.
 - 25 resource types.
 - 13 filters.
-- 217 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
+- 215 specialties are still empty and display an “updating” state; they are part of the roadmap and invite contributions.
 - Data lives in `assets/data.js`; the UI is `index.html` + `assets/styles.css` + `assets/app.js`.
 
 ## What the owner asked for (keep these decisions)
@@ -163,8 +163,9 @@ The validator checks required fields, unique names/URLs, category/type IDs, face
 - **2026-12-30 — Altworthy MCP.** Merged PR #28 (Altworthy MCP, find alternatives to Big Tech apps and compare ownership, prices and licenses for up to four products with dated sources) into competitive intelligence and MCP Integration. Security review: data-only, no HTML/script/odd unicode, GitHub repo robertkeus/altworthy-mcp verified (proprietary/no license, description matches, homepage altworthy.com/agents), validator passes. Conflict with PR #27 resolved on the contributor branch by merging main and renumbering the id to res-415; static counts updated to 416. Catalog now 416 resources / 487 specialties; 222 empty. Contributor robertkeus added to the README thank-you list.
 - **2026-12-31 — MartLLM.** Merged PR #29 (MartLLM, remote MCP server + one API key for video/image/music/speech/text models on a prepaid balance with free quote tool, max_cost guard and keyless /mcp/public pricing endpoint) into video/image/audio generation and MCP Integration. Security review: data-only + static counts, no HTML/script/odd unicode, repository AL-Global-Org/martllm verified (MIT, description matches; hosted service paid/proprietary), validator passes. Catalog now 417 resources / 487 specialties; 221 empty. Contributor al-global-tech added to the README thank-you list. Note: Eliottdupuy renamed to kleap-team; unavailable pluginmd retained via the script's REMEMBERED list.
 - **2026-12-31 — FFmpeg Skill.** Added kajisho5/ffmpeg-skill (MIT, Rust, ~19.6k stars): local FFmpeg video-editing AI skill with 40+ tools, before/after checks, a 4-tool MCP server and optional local Whisper for captions and silence removal; supports Claude Code, Codex, Cursor, Gemini CLI and Copilot. Covers video editing, automatic cutting, captions, vertical reframing, color grading, stabilization, denoising, motion graphics, short-form and podcast video, compression, audio editing/noise removal/mastering and MCP Integration. Security review: repo, npm package and site verified (MIT, active), no HTML/script in data; runs FFmpeg locally and needs Node 18 for npx, with no sandbox for untrusted media (marked unaudited). Filled the empty Video Reframing, Podcast Video Production, Audio Editing and Audio Mastering specialties. Catalog now 418 resources / 487 specialties; 217 empty.
+- **2027-01-01 — Voice Studio Pro Max.** Added nasa8x/voice-studio (Apache-2.0, Rust/Tauri, 128 stars, release v1.1.5 with macOS/Windows/Linux installers): local-first ElevenLabs alternative desktop app with voice cloning, text-to-speech/speech-to-text, SRT video dubbing, chaptered audiobooks, music generation and stem separation; 70 one-click models, 215+ preset voices, 600+ languages, 11 native Rust workers including TinyASR (up to 155× realtime), plus OpenAI-compatible REST API and native MCP server. It is an AI tool/app, not an agent skill. Security review: repo, license and release assets verified (Apache-2.0, active), no HTML/script in data; runs models locally and is unaudited. Filled the empty Voice Changing and Audiobook Production specialties. Catalog now 419 resources / 487 specialties; 215 empty.
 - **Branch protection.** Enabled on `main`: pull request + 1 approval + Code Owners review + **Validate catalog** status check; force pushes and deletions blocked.
-- **Open data work.** 217/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
+- **Open data work.** 215/487 specialties have no resources yet. Add real, linked resources only; keep the “updating” state visible.
 
 ## Roadmap
 
